@@ -24,6 +24,7 @@ jobs:
           node scripts/patch-manifest.js
           npx cap sync android
           cd android && chmod +x gradlew && ./gradlew assembleDebug
+          echo "IMZA:" && keytool -printcert -jarfile app/build/outputs/apk/debug/app-debug.apk | grep -i 'SHA256:' || true
       - uses: actions/upload-artifact@v4
         with:
           name: Kuran-APK
