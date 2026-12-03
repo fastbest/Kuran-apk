@@ -26,16 +26,16 @@ jobs:
           npx cap add android
           node scripts/patch-manifest.js
           npx cap sync android
-          TASKS="assembleDebug"
+          TASKS="assembleDebug bundleRelease"
           if [ -n "$UPLOAD_KS_B64" ] && [ -n "$UPLOAD_PASS" ]; then
             printf '%s' "$UPLOAD_KS_B64" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/upload.jks"
             export UPLOAD_KS="$RUNNER_TEMP/upload.jks" UPLOAD_ALIAS=upload
-            TASKS="assembleDebug bundleRelease"
             echo "Play Store anahtari bulundu: AAB de derlenecek"
           else
             echo "Play Store anahtari (UPLOAD_KS_B64, UPLOAD_PASS) yok: sadece APK derleniyor"
           fi
           cd android && chmod +x gradlew && ./gradlew $TASKS
+          if [ -z "$UPLOAD_KS" ]; then rm -f app/build/outputs/bundle/release/app-release.aab; fi
           echo "IMZA:" && keytool -printcert -jarfile app/build/outputs/apk/debug/app-debug.apk | grep -i 'SHA256:' || true
           grep -h "targetSdk\|compileSdk" variables.gradle || true
       - uses: actions/upload-artifact@v4
