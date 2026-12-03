@@ -1,0 +1,44 @@
+name: Kelime zamanlari
+on:
+  push:
+    branches: [timings]
+permissions:
+  contents: write
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p raw && cd raw
+          gh release view release-2016-11-24 -R cpfair/quran-align --json assets -q '.assets[] | .name + " " + (.size|tostring)'
+          gh release download release-2016-11-24 -R cpfair/quran-align
+          ls -la
+          for f in *.zip; do unzip -o -q "$f" -d "x_${f%.zip}"; done
+          for f in *.tar.gz *.tgz; do [ -f "$f" ] && mkdir -p x_t && tar xzf "$f" -C x_t; done || true
+          find . -type f | head -100
+      - name: Sikistir
+        run: |
+          python3 - <<'PY'
+          import json,os,gzip,glob
+          out='data/timings';os.makedirs(out,exist_ok=True)
+          for p in glob.glob('raw/**/*.json',recursive=True):
+              try: d=json.load(open(p))
+              except Exception as e: print('skip',p,e);continue
+              if not isinstance(d,list) or not d or 'segments' not in d[0]: print('skip',p);continue
+              m={}
+              for r in d:
+                  m['%d:%d'%(r['surah'],r['ayah'])]=[x for sg in r['segments'] for x in sg[:4]]
+              name=os.path.splitext(os.path.basename(p))[0]
+              b=json.dumps(m,separators=(',',':')).encode()
+              with gzip.open(f'{out}/{name}.json.gz','wb',9) as g:g.write(b)
+              print('ok',name,len(d),len(b),os.path.getsize(f'{out}/{name}.json.gz'))
+          PY
+          ls -la data/timings
+      - name: Kaydet
+        run: |
+          git config user.name "build" && git config user.email "build@users.noreply.github.com"
+          git add data/timings && git commit -m "kelime zamanlari [skip ci]" && git push origin HEAD:timings
