@@ -21,7 +21,7 @@ jobs:
           UPLOAD_KS_B64: ${{ secrets.UPLOAD_KS_B64 }}
           UPLOAD_PASS: ${{ secrets.UPLOAD_PASS }}
         run: |
-          npm install
+          npm install --onnxruntime-node-install-cuda=skip
           node scripts/prepare.js
           npx cap add android
           node scripts/patch-manifest.js
