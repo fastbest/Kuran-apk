@@ -26,12 +26,15 @@ jobs:
           import json,os,gzip,glob
           out='data/timings';os.makedirs(out,exist_ok=True)
           for p in glob.glob('raw/**/*.json',recursive=True):
-              try: d=json.load(open(p))
-              except Exception as e: print('skip',p,e);continue
-              if not isinstance(d,list) or not d or 'segments' not in d[0]: print('skip',p);continue
+              t=open(p,encoding='utf-8',errors='replace').read().strip()
+              try: d=json.loads(t)
+              except Exception as e:
+                  try: d=[json.loads(l) for l in t.splitlines() if l.strip().startswith('{')]
+                  except Exception as e2: print('skip',p,e2,t[:200]);continue
+              if not isinstance(d,list) or not d: print('skip',p);continue
               m={}
               for r in d:
-                  m['%d:%d'%(r['surah'],r['ayah'])]=[x for sg in r['segments'] for x in sg[:4]]
+                  m['%d:%d'%(r['surah'],r['ayah'])]=[x for sg in r.get('segments',[]) for x in sg[:4]]
               name=os.path.splitext(os.path.basename(p))[0]
               b=json.dumps(m,separators=(',',':')).encode()
               with gzip.open(f'{out}/{name}.json.gz','wb',9) as g:g.write(b)
