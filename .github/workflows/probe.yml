@@ -1,0 +1,12 @@
+name: probe
+on:
+  push:
+    branches: [probe]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "https://api.qurancdn.com/api/qdc/verses/by_chapter/1?words=true&per_page=300&word_translation_language=ur" "https://api.quran.com/api/v4/verses/by_chapter/1?words=true&per_page=300&word_translation_language=ur"; do
+            echo "== $u"; curl -s -o /dev/null -D - -H "Origin: https://localhost" "$u" | grep -i -E "^HTTP|access-control|content-length|content-encoding"; 
+            curl -s -o /dev/null -D - -X OPTIONS -H "Origin: https://localhost" -H "Access-Control-Request-Method: GET" "$u" | grep -i -E "^HTTP|access-control"; done
