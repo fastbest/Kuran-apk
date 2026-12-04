@@ -6,14 +6,21 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          for L in eng ar tr ru; do echo "== lang $L"; curl -s "https://mp3quran.net/api/v3/reciters?language=$L" | python3 -c "
-          import json,sys;d=json.load(sys.stdin);R=d['reciters'];M=sum(len(r['moshaf']) for r in R);print('reciters',len(R),'moshafs',M);print(json.dumps(R[0],ensure_ascii=False)[:700])
-          full=sum(1 for r in R for m in r['moshaf'] if m.get('surah_total')==114);print('full114',full)"; done
-          echo "== cors mp3quran api"; curl -s -o /dev/null -D - -H "Origin: https://localhost" "https://mp3quran.net/api/v3/reciters?language=eng" | grep -i -E "^HTTP|access-control|content-length"
-          echo "== languages"; curl -s "https://mp3quran.net/api/v3/languages" | head -c 1500; echo
-          echo "== rewayat"; curl -s "https://mp3quran.net/api/v3/riwayat?language=eng" | head -c 800; echo
-          echo "== quranicaudio"; curl -s "https://quranicaudio.com/api/qaris" | python3 -c "import json,sys;d=json.load(sys.stdin);print(len(d));print(json.dumps(d[0])[:500])"; curl -s -o /dev/null -D - -H "Origin: https://localhost" "https://quranicaudio.com/api/qaris" | grep -i -E "^HTTP|access-control"
-          echo "== qdc chapter reciters"; curl -s "https://api.quran.com/api/v4/resources/chapter_reciters?language=en" | python3 -c "import json,sys;d=json.load(sys.stdin);print(len(d['reciters']));print(json.dumps(d['reciters'][0])[:300])"
+      - shell: bash
+        run: |
+          set +e
+          UA="Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
+          curl -sL -A "$UA" -D - -o r.json "https://mp3quran.net/api/v3/reciters?language=eng" | head -20
+          head -c 300 r.json; echo
+          python3 - <<'P'
+          import json
+          try:
+            d=json.load(open('r.json'));R=d['reciters'];print('reciters',len(R),'moshafs',sum(len(r['moshaf']) for r in R),'full114',sum(1 for r in R for m in r['moshaf'] if m.get('surah_total')==114));print(json.dumps(R[0],ensure_ascii=False)[:700])
+          except Exception as e:print('ERR',e)
+          P
+          echo "== cors"; curl -sL -A "$UA" -o /dev/null -D - -H "Origin: https://localhost" "https://mp3quran.net/api/v3/reciters?language=eng" | grep -i -E "^HTTP|access-control|location"
+          echo "== languages"; curl -sL -A "$UA" "https://mp3quran.net/api/v3/languages" | head -c 1500; echo
+          echo "== quranicaudio"; curl -sL "https://quranicaudio.com/api/qaris" | head -c 400; echo; curl -s -o /dev/null -D - -H "Origin: https://localhost" "https://quranicaudio.com/api/qaris" | grep -i -E "^HTTP|access-control"
+          echo "== qdc"; curl -s "https://api.quran.com/api/v4/resources/chapter_reciters?language=en" | head -c 600; echo
           curl -s "https://api.quran.com/api/v4/chapter_recitations/7/1" | head -c 400; echo
-          echo "== mp3 file head"; curl -s -I "https://server8.mp3quran.net/afs/001.mp3" | grep -i -E "^HTTP|content-type|access-control|accept-ranges"
+          echo "== mp3 head"; curl -sI "https://server8.mp3quran.net/afs/001.mp3" | grep -i -E "^HTTP|content-type|access-control|accept-ranges"
