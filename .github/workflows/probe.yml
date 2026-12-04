@@ -7,6 +7,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in "https://api.qurancdn.com/api/qdc/verses/by_chapter/1?words=true&per_page=300&word_translation_language=ur" "https://api.quran.com/api/v4/verses/by_chapter/1?words=true&per_page=300&word_translation_language=ur"; do
-            echo "== $u"; curl -s -o /dev/null -D - -H "Origin: https://localhost" "$u" | grep -i -E "^HTTP|access-control|content-length|content-encoding"; 
-            curl -s -o /dev/null -D - -X OPTIONS -H "Origin: https://localhost" -H "Access-Control-Request-Method: GET" "$u" | grep -i -E "^HTTP|access-control"; done
+          curl -s "https://api.quran.com/api/v4/resources/tafsirs" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(t['id'],'|',t['language_name'],'|',t['name'],'|',t.get('author_name'),'|',t.get('slug')) for t in d['tafsirs']]"
+          echo "== by_chapter sample"
+          curl -s "https://api.qurancdn.com/api/qdc/tafsirs/en-tafisr-ibn-kathir/by_chapter/1?per_page=50" | head -c 1500; echo
+          echo "== v4 by_chapter"
+          curl -s "https://api.quran.com/api/v4/tafsirs/169/by_chapter/1?per_page=50" | head -c 1200; echo
+          echo "== cors"
+          curl -s -o /dev/null -D - -H "Origin: https://localhost" "https://api.quran.com/api/v4/tafsirs/169/by_chapter/1" | grep -i -E "^HTTP|access-control"
+          curl -s -o /dev/null -D - -H "Origin: https://localhost" "https://api.qurancdn.com/api/qdc/tafsirs/en-tafisr-ibn-kathir/by_chapter/1" | grep -i -E "^HTTP|access-control"
+          echo "== sizes per surah 2"
+          for id in 169 170 14 91; do curl -s "https://api.quran.com/api/v4/tafsirs/$id/by_chapter/2?per_page=300" | wc -c; done
