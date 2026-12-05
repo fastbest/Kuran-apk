@@ -10,7 +10,7 @@ DIR,SS,OUT=sys.argv[1],sys.argv[2],sys.argv[3]
 SUR=[];[SUR.extend(range(int(p.split('-')[0]),int(p.split('-')[-1])+1)) for p in SS.split(',')]
 model,tok=load_alignment_model("cpu",dtype=torch.float32)
 VOC={k.lower():v for k,v in tok.get_vocab().items()};BLANK=VOC.get("<blank>",tok.pad_token_id)
-LAM=float(os.environ.get('LAM','4'));MINSIL=float(os.environ.get('MINSIL','0.25'));DB=float(os.environ.get('DB','30'))
+LAM=float(os.environ.get('LAM','8'));MINSIL=float(os.environ.get('MINSIL','0.25'));DB=float(os.environ.get('DB','30'))
 out={};os.makedirs('w',exist_ok=True);NREP=[];NSIL=[]
 def dur(f):return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
 def ids(toks):return [VOC[c] for c in " ".join(toks).split(" ") if c in VOC]
@@ -51,6 +51,7 @@ for s in SUR:
   TW=[x for x in ts if x!='<star>'];TX=[x for x in txs if x!='<star>']
   seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=[w for w in postprocess_results(txs,sp,stride,sc) if w['text']!='<star>']
   if len(wt)!=len(words) or len(TW)!=len(words):print('UYUSMAZLIK',s,len(wt),len(TW),len(words),flush=True);continue
+  RATE=sorted((w['end']-w['start'])/max(1,len(TW[i].split(' '))) for i,w in enumerate(wt))[len(wt)//2];LONG=[0]
   k0=0
   for a in range(n):
     m=len([1 for v in vi if v[0]==a]);G=list(range(k0,k0+m));k0+=m
@@ -67,9 +68,19 @@ for s in SUR:
           if (j-i)*fs>=MINSIL:runs.append((i,j))
           i=j
         else:i+=1
-      NSIL.append(len(runs))
-      if runs:
-        cuts=[0]+[(u+v)//2 for u,v in runs]+[f1-f0]
+      cs=[(u+v)//2 for u,v in runs]
+      for q,g in enumerate(G[:-1]):
+        d=wt[g]['end']-wt[g]['start'];nt=len(TW[g].split(' '))
+        if d>RATE*nt*2.5+0.7:
+          u=int((wt[g]['start']-offs[a])/fs);v=int((wt[g]['end']-offs[a])/fs);u2=u+(v-u)//4;v2=v-(v-u)//4
+          if v2-u2>3:
+            sm=torch.nn.functional.avg_pool1d(r[None,None,:],9,1,4)[0,0]
+            c=u2+int(torch.argmin(sm[u2:v2]))
+            if all(abs(c-z)>15 for z in cs):cs.append(c);LONG[0]+=1
+      cs=sorted(z for z in cs if 10<z<f1-f0-10)
+      if cs:
+        runs=cs
+        cuts=[0]+cs+[f1-f0]
         C=len(cuts)-1
         # global hizalamaya gore her parcanin son kelimesi (tahmin)
         est=[]
@@ -106,7 +117,7 @@ for s in SUR:
             ws=words_in(em[f0+cuts[c]:f0+cuts[c+1]],TW[G[0]+a_:G[0]+b_+1],TX[G[0]+a_:G[0]+b_+1],stride,cuts[c]*stride)
             for q,(st,en) in enumerate(ws):segs.append((a_+q,st,en))
           rep=sum(max(0,path[c-1][2]-path[c][1]+1) for c in range(1,len(path)))
-          if rep:NREP.append(('%d:%d'%(s,a+1),rep,[(p[1],p[2]) for p in path]))
+          if rep:NREP.append(('%d:%d'%(s,a+1),rep,[(p[1],p[2]) for p in path],[round(z*fs,1) for z in cuts[1:-1]]))
           if not rep:segs=None
     if segs is None:segs=[(q,round((wt[g]['start']-offs[a])*1000),round((wt[g]['end']-offs[a])*1000)) for q,g in enumerate(G)]
     L=round((offs[a+1]-offs[a])*1000);o=[]
@@ -116,5 +127,5 @@ for s in SUR:
   NSIL.clear()
   for f in os.listdir('w'):os.remove('w/'+f)
   json.dump(out,open(OUT,'w'),separators=(',',':'))
-  print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),'duraklamali_ayet',sum(1 for z in NSIL if z),'tekrarli_ayet',sum(1 for z in NREP if z[0].startswith('%d:'%s)),flush=True)
+  print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),'uzun_kelime',LONG[0],'tekrarli_ayet',sum(1 for z in NREP if z[0].startswith('%d:'%s)),flush=True)
 print('TEKRAR ORNEKLERI');[print(z) for z in NREP[:60]]

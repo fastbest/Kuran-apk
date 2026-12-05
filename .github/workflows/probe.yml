@@ -10,8 +10,7 @@ jobs:
       matrix:
         include:
           - {d: MaherAlMuaiqly128kbps, r: '2', db: '30'}
-          - {d: MaherAlMuaiqly128kbps, r: '2', db: '22'}
-          - {d: Alafasy_128kbps, r: '1,67,103-114', db: '30'}
+          - {d: MaherAlMuaiqly128kbps, r: '3,67', db: '30'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
