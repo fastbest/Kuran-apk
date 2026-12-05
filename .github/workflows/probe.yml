@@ -6,10 +6,9 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with: {ref: probe}
       - shell: bash
         run: |
-          cd t && npm i -s playwright@1.49.1 >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1
-          (python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1
-          node run.js
+          set +e
+          for u in "https://mirrors.quranicaudio.com/quran/mohammad_altablawi/001.mp3" "https://download.quranicaudio.com/quran/mohammad_altablawi/001.mp3" "http://download.quranicaudio.com/quran/mohammad_altablawi/001.mp3"; do echo "== $u"; curl -s -I "$u" | grep -i -E "^HTTP|content-type|server|location|alt-svc|via"; done
+          curl -sI "https://server12.mp3quran.net/tblawi/001.mp3" | grep -i -E "^HTTP|server|location"
+          dig +short download.quranicaudio.com; dig +short everyayah.com; dig +short cdn.mp3quran.net
