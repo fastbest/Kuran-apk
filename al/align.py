@@ -4,7 +4,7 @@ Q=json.load(open('al/q.json',encoding='utf-8'));REF=json.loads(gzip.open('al/ref
 dev="cuda" if torch.cuda.is_available() else "cpu"
 model,tok=load_alignment_model(dev,dtype=torch.float32)
 SUR=[int(x) for x in sys.argv[1].split(',')]
-errs=[];aerr=[];out={}
+errs=[];aerr=[];out={};ER=[]
 for s in SUR:
   n=len(Q[s-1]);os.makedirs('w',exist_ok=True)
   files=[];
@@ -32,6 +32,12 @@ for s in SUR:
     r=REF.get(key);
     if r:
       for x in range(0,len(r),4):
-        if r[x]<=j<r[x+1]:errs.append(abs(st-r[x+2]));break
+        if r[x]<=j<r[x+1]:
+          errs.append(abs(st-r[x+2]));ER.append((key,j,round(st-r[x+2]),round((w['end']-offs[a])*1000-r[x+3]),len(Q[s-1][a].split(' '))));break
     out.setdefault(key,[]).append([j,round(w['start']*1000),round(w['end']*1000)])
 e=sorted(errs);print('N',len(e),'median ms',round(statistics.median(e)),'p90',round(e[int(len(e)*.9)]),'<100ms %',round(sum(x<100 for x in e)/len(e)*100,1),'<200ms %',round(sum(x<200 for x in e)/len(e)*100,1),'<500 %',round(sum(x<500 for x in e)/len(e)*100,1))
+
+big=[x for x in ER if abs(x[2])>500]
+print('big',len(big),'first-word',sum(1 for x in big if x[1]==0),'last-word',sum(1 for x in big if x[1]==x[4]-1))
+print('signed median',statistics.median([x[2] for x in ER]),'end err median',statistics.median([abs(x[3]) for x in ER]))
+for x in big[:40]:print(x)
