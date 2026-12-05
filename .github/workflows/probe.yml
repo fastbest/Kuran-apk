@@ -1,8 +1,7 @@
 name: probe
 on:
-  workflow_dispatch:
-    inputs:
-      r: {default: '["34-41"]'}
+  push:
+    branches: [probe]
 env:
   DIR: MaherAlMuaiqly128kbps
 jobs:
@@ -12,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        r: ${{ fromJSON(inputs.r) }}
+        r: ['34-41']
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
