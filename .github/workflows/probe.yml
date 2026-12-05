@@ -10,11 +10,6 @@ jobs:
         with: {ref: probe}
       - shell: bash
         run: |
-          set +e
-          ok=0;bad=0
-          while read p; do c=$(curl -s -o /dev/null -w "%{http_code}" -I "https://download.quranicaudio.com/quran/${p}001.mp3"); if [ "$c" = "200" ]; then ok=$((ok+1)); else bad=$((bad+1)); echo "BAD $c $p"; fi; done < qapaths.txt
-          echo "OK $ok BAD $bad"
-          curl -s -I "https://download.quranicaudio.com/quran/mohammad_altablawi/001.mp3" | head -12
-          curl -s "https://quranicaudio.com/api/qaris/91" | head -c 600; echo
-          curl -s "https://quranicaudio.com/api/audio_files/91" | head -c 600; echo
-          curl -s "https://quranicaudio.com/api/qaris/91/audio_files/mp3" | head -c 800; echo
+          cd t && npm i -s playwright@1.49.1 >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1
+          (python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1
+          node run.js
