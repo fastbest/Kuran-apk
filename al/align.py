@@ -1,3 +1,5 @@
+import unicodedata
+MK=lambda x:all(unicodedata.category(c) in('Mn','Mc','Me','Po','So') or 0x6D6<=ord(c)<=0x6ED for c in x)
 import json,gzip,os,sys,subprocess,statistics,time,torch
 from ctc_forced_aligner import load_audio,load_alignment_model,generate_emissions,preprocess_text,get_alignments,get_spans,postprocess_results
 Q=json.load(open('al/q.json',encoding='utf-8'));REF=json.loads(gzip.open('al/ref.bin').read())
@@ -22,7 +24,7 @@ for s in SUR:
   em,stride=generate_emissions(model,audio,batch_size=4)
   words=[];vi=[]
   for a in range(n):
-    ws=Q[s-1][a].split(' ');words+=ws;vi+=[(a,j) for j in range(len(ws))]
+    ws=[x for x in Q[s-1][a].split(' ') if not MK(x)];words+=ws;vi+=[(a,j) for j in range(len(ws))]
   text=' '.join(words)
   ts,txs=preprocess_text(text,romanize=True,language="ara")
   seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=postprocess_results(txs,sp,stride,sc)
@@ -33,7 +35,7 @@ for s in SUR:
     if r:
       for x in range(0,len(r),4):
         if r[x]<=j<r[x+1]:
-          errs.append(abs(st-r[x+2]));ER.append((key,j,round(st-r[x+2]),round((w['end']-offs[a])*1000-r[x+3]),len(Q[s-1][a].split(' '))));break
+          errs.append(abs(st-r[x+2]));ER.append((key,j,round(st-r[x+2]),round((w['end']-offs[a])*1000-r[x+3]),len(ws)));break
     out.setdefault(key,[]).append([j,round(w['start']*1000),round(w['end']*1000)])
 e=sorted(errs);print('N',len(e),'median ms',round(statistics.median(e)),'p90',round(e[int(len(e)*.9)]),'<100ms %',round(sum(x<100 for x in e)/len(e)*100,1),'<200ms %',round(sum(x<200 for x in e)/len(e)*100,1),'<500 %',round(sum(x<500 for x in e)/len(e)*100,1))
 
