@@ -2,16 +2,13 @@ name: probe
 on:
   push:
     branches: [probe]
-env:
-  DIR: MaherAlMuaiqly128kbps
 jobs:
-  al:
+  t:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
     strategy:
       fail-fast: false
       matrix:
-        r: ['9-12']
+        d: [MaherAlMuaiqly128kbps, Alafasy_128kbps]
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
@@ -20,18 +17,5 @@ jobs:
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          python3 al/ayah.py $DIR ${{ matrix.r }} p.json
-      - uses: actions/upload-artifact@v4
-        with: {name: 'p-${{ matrix.r }}', path: p.json}
-  merge:
-    needs: al
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with: {ref: probe}
-      - uses: actions/download-artifact@v4
-        with: {path: parts}
-      - run: python3 al/merge.py $DIR.bin && ls -la $DIR.bin
-      - uses: actions/upload-artifact@v4
-        with: {name: timings2, path: '*.bin'}
+          python3 al/ayah.py ${{ matrix.d }} 1,67,103-114 p.json
+          python3 al/ev.py p.json al/ref.bin || true
