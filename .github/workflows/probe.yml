@@ -6,9 +6,11 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with: {ref: probe}
       - shell: bash
         run: |
-          set +e
-          for u in "https://mirrors.quranicaudio.com/quran/mohammad_altablawi/001.mp3" "https://download.quranicaudio.com/quran/mohammad_altablawi/001.mp3" "http://download.quranicaudio.com/quran/mohammad_altablawi/001.mp3"; do echo "== $u"; curl -s -I "$u" | grep -i -E "^HTTP|content-type|server|location|alt-svc|via"; done
-          curl -sI "https://server12.mp3quran.net/tblawi/001.mp3" | grep -i -E "^HTTP|server|location"
-          dig +short download.quranicaudio.com; dig +short everyayah.com; dig +short cdn.mp3quran.net
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
+          pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
+          python3 al/align.py 1,67,112,113,114,36
