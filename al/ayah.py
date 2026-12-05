@@ -13,8 +13,11 @@ for s in SUR:
   t0=time.time();n=len(Q[s-1]);files=[]
   for a in range(1,n+1):
     f='w/%03d%03d.mp3'%(s,a)
-    subprocess.run(['curl','-sfL','--retry','5','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)])
+    for k in range(6):
+      if subprocess.run(['curl','-sfL','--retry','5','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
+      time.sleep(10*(k+1))
     files.append(f)
+  if not all(os.path.exists(f) for f in files):print('INDIRILEMEDI',s,flush=True);continue
   # her ayet ayri wav -> birlestir (ofsetler kesin olsun diye once wav'a cevir)
   offs=[];t=0.0;lst=open('w/l.txt','w')
   for k,f in enumerate(files):
@@ -34,5 +37,6 @@ for s in SUR:
     st=max(0,round((w['start']-o)*1000));en=min(round(e*1000),max(st+1,round((w['end']-o)*1000)))
     out.setdefault('%d:%d'%(s,a+1),[]).extend([j,j+1,st,en])
   for f in os.listdir('w'):os.remove('w/'+f)
+  json.dump(out,open(OUT,'w'),separators=(',',':'))
   print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),flush=True)
 json.dump(out,open(OUT,'w'),separators=(',',':'))

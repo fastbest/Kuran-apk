@@ -1,7 +1,8 @@
 name: probe
 on:
-  push:
-    branches: [probe]
+  workflow_dispatch:
+    inputs:
+      r: {default: '["34-41"]'}
 env:
   DIR: MaherAlMuaiqly128kbps
 jobs:
@@ -11,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        r: ['1-3','4-5','6-8','9-12','13-18','19-24','25-33','34-41','42-57','58-114']
+        r: ${{ fromJSON(inputs.r) }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
@@ -34,4 +35,4 @@ jobs:
         with: {path: parts}
       - run: python3 al/merge.py $DIR.bin && ls -la $DIR.bin
       - uses: actions/upload-artifact@v4
-        with: {name: timings, path: '*.bin'}
+        with: {name: timings2, path: '*.bin'}
