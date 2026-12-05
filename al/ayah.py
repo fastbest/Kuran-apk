@@ -11,7 +11,7 @@ SUR=[];[SUR.extend(range(int(p.split('-')[0]),int(p.split('-')[-1])+1)) for p in
 model,tok=load_alignment_model("cpu",dtype=torch.float32)
 VOC={k.lower():v for k,v in tok.get_vocab().items()};BLANK=VOC.get("<blank>",tok.pad_token_id)
 LAM=float(os.environ.get('LAM','4'));MINSIL=float(os.environ.get('MINSIL','0.25'));DB=float(os.environ.get('DB','30'))
-out={};os.makedirs('w',exist_ok=True);NREP=[]
+out={};os.makedirs('w',exist_ok=True);NREP=[];NSIL=[]
 def dur(f):return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
 def ids(toks):return [VOC[c] for c in " ".join(toks).split(" ") if c in VOC]
 def score(em,toks):
@@ -67,6 +67,7 @@ for s in SUR:
           if (j-i)*fs>=MINSIL:runs.append((i,j))
           i=j
         else:i+=1
+      NSIL.append(len(runs))
       if runs:
         cuts=[0]+[(u+v)//2 for u,v in runs]+[f1-f0]
         C=len(cuts)-1
@@ -106,12 +107,14 @@ for s in SUR:
             for q,(st,en) in enumerate(ws):segs.append((a_+q,st,en))
           rep=sum(max(0,path[c-1][2]-path[c][1]+1) for c in range(1,len(path)))
           if rep:NREP.append(('%d:%d'%(s,a+1),rep,[(p[1],p[2]) for p in path]))
+          if not rep:segs=None
     if segs is None:segs=[(q,round((wt[g]['start']-offs[a])*1000),round((wt[g]['end']-offs[a])*1000)) for q,g in enumerate(G)]
     L=round((offs[a+1]-offs[a])*1000);o=[]
     for q,st,en in sorted(segs,key=lambda z:z[1]):
       st=max(0,min(st,L-1));en=min(L,max(st+1,en));o+=[q,q+1,st,en]
     out['%d:%d'%(s,a+1)]=o
+  NSIL.clear()
   for f in os.listdir('w'):os.remove('w/'+f)
   json.dump(out,open(OUT,'w'),separators=(',',':'))
-  print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),'tekrarli_ayet',sum(1 for z in NREP if z[0].startswith('%d:'%s)),flush=True)
+  print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),'duraklamali_ayet',sum(1 for z in NSIL if z),'tekrarli_ayet',sum(1 for z in NREP if z[0].startswith('%d:'%s)),flush=True)
 print('TEKRAR ORNEKLERI');[print(z) for z in NREP[:60]]

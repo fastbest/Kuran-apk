@@ -8,7 +8,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        d: [MaherAlMuaiqly128kbps, Alafasy_128kbps]
+        include:
+          - {d: MaherAlMuaiqly128kbps, r: '2', db: '30'}
+          - {d: MaherAlMuaiqly128kbps, r: '2', db: '22'}
+          - {d: Alafasy_128kbps, r: '1,67,103-114', db: '30'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
@@ -17,5 +20,5 @@ jobs:
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          python3 al/ayah.py ${{ matrix.d }} 1,67,103-114 p.json
-          python3 al/ev.py p.json al/ref.bin || true
+          DB=${{ matrix.db }} python3 al/ayah.py ${{ matrix.d }} ${{ matrix.r }} p.json
+          echo JOB ${{ matrix.d }} ${{ matrix.db }}; python3 al/ev.py p.json al/ref.bin || true
