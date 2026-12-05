@@ -1,0 +1,23 @@
+name: collect
+on:
+  push:
+    branches: [collect]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: collect}
+      - shell: bash
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          mkdir -p parts
+          for r in $(cat al/runs.txt); do gh run download $r -R ${{ github.repository }} -D parts/$r -p 'p-*' || true; done
+          find parts -name p.json | sort
+          python3 al/merge.py tim.bin
+          python3 -c "import json,gzip;d=json.loads(gzip.open('tim.bin').read());print('surah',len({k.split(':')[0] for k in d}));m=[s for s in range(1,115) if '%d:1'%s not in d];print('missing',m)"
+          git config user.name ci; git config user.email ci@users.noreply.github.com
+          git add -f tim.bin && git commit -qm tim && git push -q origin HEAD:collect
