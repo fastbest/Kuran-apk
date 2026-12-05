@@ -73,6 +73,7 @@ for s in SUR:
         d=wt[g]['end']-wt[g]['start'];nt=len(TW[g].split(' '))
         if d>RATE*nt*2.5+0.7:
           u=int((wt[g]['start']-offs[a])/fs);v=int((wt[g]['end']-offs[a])/fs);u2=u+(v-u)//4;v2=v-(v-u)//4
+          v2=min(v2,len(r)-1);u2=max(0,u2)
           if v2-u2>3:
             sm=torch.nn.functional.avg_pool1d(r[None,None,:],9,1,4)[0,0]
             c=u2+int(torch.argmin(sm[u2:v2]))
