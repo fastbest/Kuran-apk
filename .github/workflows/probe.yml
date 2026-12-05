@@ -6,16 +6,15 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with: {ref: probe}
       - shell: bash
         run: |
           set +e
-          echo "== locales"; curl -sL "https://www.mp3quran.net/api/v3/languages" | python3 -c "import json,sys;print([x['locale'] for x in json.load(sys.stdin)['language']])"
-          echo "== QA"; curl -sL "https://quranicaudio.com/api/qaris" | python3 -c "
-          import json,sys;d=json.load(sys.stdin);print(len(d));print('SECTIONS',sorted(set(x['section_id'] for x in d)))
-          print('QAJSON'+json.dumps([[x['id'],x['name'],x.get('arabic_name') or '',x['relative_path'],x['section_id']] for x in d],ensure_ascii=False,separators=(',',':')))"
-          curl -s "https://quranicaudio.com/api/sections" | head -c 600; echo
-          echo "== QA audio"; curl -sI "https://download.quranicaudio.com/quran/abdullaah_3awwaad_al-juhaynee/001.mp3" | grep -i -E "^HTTP|content-type|location"
-          curl -sI "https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/001.mp3" | grep -i -E "^HTTP|content-type"
-          echo "== mp3q audio"; curl -sI "https://cdn.mp3quran.net/audio/ibrahim-akhdar/r1/001.mp3" | grep -i -E "^HTTP|content-type|location"
-          echo "== tr names"; curl -sL "https://www.mp3quran.net/api/v3/reciters?language=tr" | head -c 300; echo
-          curl -sL "https://www.mp3quran.net/api/v3/riwayat?language=eng" | head -c 1500; echo
+          ok=0;bad=0
+          while read p; do c=$(curl -s -o /dev/null -w "%{http_code}" -I "https://download.quranicaudio.com/quran/${p}001.mp3"); if [ "$c" = "200" ]; then ok=$((ok+1)); else bad=$((bad+1)); echo "BAD $c $p"; fi; done < qapaths.txt
+          echo "OK $ok BAD $bad"
+          curl -s -I "https://download.quranicaudio.com/quran/mohammad_altablawi/001.mp3" | head -12
+          curl -s "https://quranicaudio.com/api/qaris/91" | head -c 600; echo
+          curl -s "https://quranicaudio.com/api/audio_files/91" | head -c 600; echo
+          curl -s "https://quranicaudio.com/api/qaris/91/audio_files/mp3" | head -c 800; echo
