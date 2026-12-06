@@ -29,7 +29,7 @@ def proc(s):
   for a in range(1,n+1):
     f='w/%03d%03d.mp3'%(s,a)
     for k in range(6):
-      if subprocess.run(['curl','-sfL','--retry','5','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
+      if subprocess.run(['curl','-sfL','--max-time','90','--retry','5','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
       time.sleep(10*(k+1))
     files.append(f)
   if not all(os.path.exists(f) for f in files):print('INDIRILEMEDI',s,flush=True);return
