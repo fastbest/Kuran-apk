@@ -24,7 +24,7 @@ def score(em,toks):
 def words_in(em,toks,wds,stride,off):
   seg,sc,blank=get_alignments(em,toks,tok);sp=get_spans(toks,seg,blank)
   return [(round((w['start'])*1000+off),round((w['end'])*1000+off)) for w in postprocess_results(wds,sp,stride,sc)]
-for s in SUR:
+def proc(s):
   t0=time.time();n=len(Q[s-1]);files=[]
   for a in range(1,n+1):
     f='w/%03d%03d.mp3'%(s,a)
@@ -32,7 +32,7 @@ for s in SUR:
       if subprocess.run(['curl','-sfL','--retry','5','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
       time.sleep(10*(k+1))
     files.append(f)
-  if not all(os.path.exists(f) for f in files):print('INDIRILEMEDI',s,flush=True);continue
+  if not all(os.path.exists(f) for f in files):print('INDIRILEMEDI',s,flush=True);return
   offs=[];t=0.0;lst=open('w/l.txt','w')
   for k,f in enumerate(files):
     wv='w/a%03d.wav'%(k+1);subprocess.run(['ffmpeg','-y','-v','error','-i',f,'-ar','16000','-ac','1',wv])
@@ -50,7 +50,7 @@ for s in SUR:
   ts,txs=preprocess_text(' '.join(words),romanize=True,language="ara",star_frequency="edges")
   TW=[x for x in ts if x!='<star>'];TX=[x for x in txs if x!='<star>']
   seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=[w for w in postprocess_results(txs,sp,stride,sc) if w['text']!='<star>']
-  if len(wt)!=len(words) or len(TW)!=len(words):print('UYUSMAZLIK',s,len(wt),len(TW),len(words),flush=True);continue
+  if len(wt)!=len(words) or len(TW)!=len(words):print('UYUSMAZLIK',s,len(wt),len(TW),len(words),flush=True);return
   RATE=sorted((w['end']-w['start'])/max(1,len(TW[i].split(' '))) for i,w in enumerate(wt))[len(wt)//2];LONG=[0]
   k0=0
   for a in range(n):
@@ -129,4 +129,9 @@ for s in SUR:
   for f in os.listdir('w'):os.remove('w/'+f)
   json.dump(out,open(OUT,'w'),separators=(',',':'))
   print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),'uzun_kelime',LONG[0],'tekrarli_ayet',sum(1 for z in NREP if z[0].startswith('%d:'%s)),flush=True)
+for s in SUR:
+  try:proc(s)
+  except Exception as ex:
+    print("HATA",s,repr(ex)[:200],flush=True)
+    for f in os.listdir("w"):os.remove("w/"+f)
 print('TEKRAR ORNEKLERI');[print(z) for z in NREP[:60]]
