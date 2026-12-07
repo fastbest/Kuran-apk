@@ -10,29 +10,38 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '1-2'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '3-4'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '5-7'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '8-11'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '12-16'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '17-22'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '23-29'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '30-36'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '37-45'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '46-60'}
-          - {d: 'Ibrahim_Akhdar_32kbps', r: '61-114'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '3', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '4', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '5', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '6-7', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '8-10', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '11-14', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '15-18', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '19-24', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '25-30', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '31-39', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '40-48', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '74,78', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
+          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '2', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
+          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '4', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
+          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '11,17,18', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
+          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '20,21,22,24', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
+          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '30,31,36,38,39', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
+          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '40,41,42,44,45,46', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
+          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '52,53,55,57,58,73,74,75,79,101,107', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
+          - {d: 'Nabil_Rifa3i_48kbps', r: '27,41,72,74,102', f: 'https://download.quranicaudio.com/quran/nabil_rifa3i/'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
       - id: n
         shell: bash
-        run: echo "n=p--$(echo '${{ matrix.d }}' | tr '/' '~')--x$(echo '${{ matrix.r }}' | tr ',' '_')-0" >> $GITHUB_OUTPUT
+        run: echo "n=p--$(echo '${{ matrix.d }}' | tr '/' '~')--x$(echo '${{ matrix.r }}' | tr ',' '_')-1" >> $GITHUB_OUTPUT
       - shell: bash
         run: |
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          python3 al/ayah.py '${{ matrix.d }}' '${{ matrix.r }}' p.json
+          FULL='${{ matrix.f }}' python3 al/ayah.py '${{ matrix.d }}' '${{ matrix.r }}' p.json
       - if: always()
         uses: actions/upload-artifact@v4
         with: {name: '${{ steps.n.outputs.n }}', path: p.json, if-no-files-found: ignore}

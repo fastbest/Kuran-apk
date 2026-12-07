@@ -12,6 +12,8 @@ model,tok=load_alignment_model("cpu",dtype=torch.float32)
 VOC={k.lower():v for k,v in tok.get_vocab().items()};BLANK=VOC.get("<blank>",tok.pad_token_id)
 LAM=float(os.environ.get('LAM','8'));MINSIL=float(os.environ.get('MINSIL','0.25'));DB=float(os.environ.get('DB','30'))
 out={};os.makedirs('w',exist_ok=True);NREP=[];NSIL=[]
+# FULL=<taban_url/>: ayet dosyasi yerine tam sure dosyasi (NNN.mp3); ayet sinirlari da cikarilir -> out['~s']
+FULL=os.environ.get('FULL','');BSM=[x for x in Q[0][0].split(' ') if not MK(x)]
 def dur(f):return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
 def ids(toks):return [VOC[c] for c in " ".join(toks).split(" ") if c in VOC]
 def score(em,toks):
@@ -26,25 +28,35 @@ def words_in(em,toks,wds,stride,off):
   return [(round((w['start'])*1000+off),round((w['end'])*1000+off)) for w in postprocess_results(wds,sp,stride,sc)]
 def proc(s):
   t0=time.time();n=len(Q[s-1]);files=[]
-  for a in range(1,n+1):
+  if FULL:
+    f='w/full.mp3'
+    for k in range(3):
+      if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','900','--retry','2','-o',f,FULL+'%03d.mp3'%s]).returncode==0 and os.path.getsize(f)>5000:break
+      time.sleep(10*(k+1))
+    else:
+      print('INDIRILEMEDI',s,flush=True);return
+    subprocess.run(['ffmpeg','-y','-v','error','-i',f,'-ar','16000','-ac','1','w/s.wav']);offs=None
+  for a in (range(1,n+1) if not FULL else []):
     f='w/%03d%03d.mp3'%(s,a)
     for k in range(3):
       if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','60','--retry','2','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
       time.sleep(10*(k+1))
     files.append(f)
-  if not all(os.path.exists(f) for f in files):print('INDIRILEMEDI',s,flush=True);return
-  offs=[];t=0.0;lst=open('w/l.txt','w')
-  for k,f in enumerate(files):
+  if not FULL:
+   if not all(os.path.exists(f) for f in files):print('INDIRILEMEDI',s,flush=True);return
+   offs=[];t=0.0;lst=open('w/l.txt','w')
+   for k,f in enumerate(files):
     wv='w/a%03d.wav'%(k+1);subprocess.run(['ffmpeg','-y','-v','error','-i',f,'-ar','16000','-ac','1',wv])
     offs.append(t);t+=dur(wv);lst.write("file '%s'\n"%os.path.abspath(wv))
-  offs.append(t)
-  lst.close();subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i','w/l.txt','-c','copy','w/s.wav'])
+   offs.append(t)
+   lst.close();subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i','w/l.txt','-c','copy','w/s.wav'])
   audio=load_audio('w/s.wav',model.dtype,model.device)
   em,stride=generate_emissions(model,audio,batch_size=4)
   fs=stride/1000.0;NF=em.shape[0];hop=int(round(16000*fs))
   x=audio[:NF*hop].reshape(-1,hop) if audio.shape[0]>=NF*hop else torch.nn.functional.pad(audio,(0,NF*hop-audio.shape[0])).reshape(-1,hop)
   rms=20*torch.log10(x.pow(2).mean(1).sqrt()+1e-7)
   words=[];vi=[];TW=[]
+  if FULL and s not in(1,9):words+=BSM;vi+=[(-1,j) for j in range(len(BSM))]
   for a in range(n):
     ws=[w for w in Q[s-1][a].split(' ') if not MK(w)];words+=ws;vi+=[(a,j) for j in range(len(ws))]
   ts,txs=preprocess_text(' '.join(words),romanize=True,language="ara",star_frequency="edges")
@@ -52,7 +64,16 @@ def proc(s):
   seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=[w for w in postprocess_results(txs,sp,stride,sc) if w['text']!='<star>']
   if len(wt)!=len(words) or len(TW)!=len(words):print('UYUSMAZLIK',s,len(wt),len(TW),len(words),flush=True);return
   RATE=sorted((w['end']-w['start'])/max(1,len(TW[i].split(' '))) for i,w in enumerate(wt))[len(wt)//2];LONG=[0]
-  k0=0
+  k0=len([1 for v in vi if v[0]<0])
+  if FULL:
+    t=audio.shape[0]/16000.0;offs=[]
+    for a in range(n):
+      gi=next(i for i,v in enumerate(vi) if v[0]==a)
+      st=wt[gi]['start']-0.25
+      if gi>0:st=max(st,wt[gi-1]['end'])
+      offs.append(max(0.0,st) if a>0 or gi>0 else max(0.0,st))
+    offs.append(t)
+    out.setdefault('~s',{})[str(s)]=[[round(offs[a]*1000),round(offs[a+1]*1000)] for a in range(n)]
   for a in range(n):
     m=len([1 for v in vi if v[0]==a]);G=list(range(k0,k0+m));k0+=m
     f0,f1=int(offs[a]/fs),min(NF,int(offs[a+1]/fs))
