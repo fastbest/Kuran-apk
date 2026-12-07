@@ -10,26 +10,17 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {d: 'Mustafa_Ismail_48kbps', r: '3', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '4', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '5', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '6-7', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '8-10', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '11-14', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '15-18', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '19-24', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '25-30', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '31-39', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '40-48', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '74,78', f: 'https://download.quranicaudio.com/quran/mostafa_ismaeel/'}
-          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '2', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
-          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '4', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
-          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '11,17,18', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
-          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '20,21,22,24', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
-          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '30,31,36,38,39', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
-          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '40,41,42,44,45,46', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
-          - {d: 'warsh/warsh_Abdul_Basit_128kbps', r: '52,53,55,57,58,73,74,75,79,101,107', f: 'https://download.quranicaudio.com/quran/abdulbaset_warsh/'}
-          - {d: 'Nabil_Rifa3i_48kbps', r: '27,41,72,74,102', f: 'https://download.quranicaudio.com/quran/nabil_rifa3i/'}
+          - {d: 'Mansour_Al-Salemi', r: '1-2', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '3-4', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '5-7', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '8-11', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '12-16', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '17-22', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '23-29', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '30-36', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '37-45', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '46-60', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Mansour_Al-Salemi', r: '61-114', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
