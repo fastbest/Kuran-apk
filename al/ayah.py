@@ -28,8 +28,8 @@ def proc(s):
   t0=time.time();n=len(Q[s-1]);files=[]
   for a in range(1,n+1):
     f='w/%03d%03d.mp3'%(s,a)
-    for k in range(6):
-      if subprocess.run(['curl','-sfL','--max-time','90','--retry','5','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
+    for k in range(3):
+      if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','60','--retry','2','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
       time.sleep(10*(k+1))
     files.append(f)
   if not all(os.path.exists(f) for f in files):print('INDIRILEMEDI',s,flush=True);return

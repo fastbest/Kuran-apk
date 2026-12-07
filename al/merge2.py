@@ -2,7 +2,7 @@
 import json,gzip,glob,os,re
 G={}
 for f in glob.glob('parts/**/p.json',recursive=True):
-  m=re.search(r'p--(.+)--\d+-\d+',f)
+  m=re.search(r'p--(.+?)--x?[0-9_-]+/p\.json',f)
   if not m:continue
   G.setdefault(m.group(1).replace('~','/'),{}).update(json.load(open(f)))
 os.makedirs('tim',exist_ok=True)

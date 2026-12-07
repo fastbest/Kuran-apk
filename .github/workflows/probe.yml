@@ -9,20 +9,50 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        d: [Abdurrahmaan_As-Sudais_192kbps, Yasser_Ad-Dussary_128kbps, Nasser_Alqatami_128kbps, Ghamadi_40kbps, Hudhaify_128kbps, Muhammad_Ayyoub_128kbps, Muhammad_Jibreel_128kbps, Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net, Salaah_AbdulRahman_Bukhatir_128kbps, Abdullah_Basfar_192kbps, Khaalid_Abdullaah_al-Qahtaanee_192kbps, Salah_Al_Budair_128kbps, Muhsin_Al_Qasim_192kbps, Abdullaah_3awwaad_Al-Juhaynee_128kbps, Fares_Abbad_64kbps, Akram_AlAlaqimy_128kbps, Mustafa_Ismail_48kbps, Ali_Jaber_64kbps, Yaser_Salamah_128kbps, aziz_alili_128kbps, Husary_128kbps_Mujawwad, Abdullah_Matroud_128kbps, Ahmed_Neana_128kbps, Ali_Hajjaj_AlSuesy_128kbps, Ibrahim_Akhdar_64kbps, Karim_Mansoori_40kbps, khalefa_al_tunaiji_64kbps, mahmoud_ali_al_banna_32kbps, Muhammad_AbdulKareem_128kbps, Nabil_Rifa3i_48kbps, Parhizgar_48kbps, Sahl_Yassin_128kbps, warsh/warsh_Abdul_Basit_128kbps, warsh/warsh_ibrahim_aldosary_128kbps, warsh/warsh_yassin_al_jazaery_64kbps]
-        r: ['1-4','5-7','8-14','15-23','24-34','35-48','49-114']
+        include:
+          - {d: 'Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net', r: '9-11'}
+          - {d: 'Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net', r: '12-14'}
+          - {d: 'Ghamadi_40kbps', r: '3'}
+          - {d: 'Ghamadi_40kbps', r: '4'}
+          - {d: 'Sahl_Yassin_128kbps', r: '1-2'}
+          - {d: 'Sahl_Yassin_128kbps', r: '3'}
+          - {d: 'Sahl_Yassin_128kbps', r: '4'}
+          - {d: 'Ali_Jaber_64kbps', r: '19'}
+          - {d: 'Fares_Abbad_64kbps', r: '98'}
+          - {d: 'Muhsin_Al_Qasim_192kbps', r: '15'}
+          - {d: 'Muhammad_AbdulKareem_128kbps', r: '2'}
+          - {d: 'Muhammad_AbdulKareem_128kbps', r: '26,30'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '3-4'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '5-7'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '8-11'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '12-16'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '17-22'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '23-29'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '30-36'}
+          - {d: 'Mustafa_Ismail_48kbps', r: '37-48'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '1-2'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '3-4'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '5-7'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '8-11'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '12-16'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '17-22'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '23-29'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '30-36'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '37-45'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '46-60'}
+          - {d: 'Ibrahim_Akhdar_64kbps', r: '61-114'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
       - id: n
         shell: bash
-        run: echo "n=p--$(echo '${{ matrix.d }}' | tr '/' '~')--${{ matrix.r }}" >> $GITHUB_OUTPUT
+        run: echo "n=p--$(echo '${{ matrix.d }}' | tr '/' '~')--x$(echo '${{ matrix.r }}' | tr ',' '_')-0" >> $GITHUB_OUTPUT
       - shell: bash
         run: |
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          python3 al/ayah.py '${{ matrix.d }}' ${{ matrix.r }} p.json
+          python3 al/ayah.py '${{ matrix.d }}' '${{ matrix.r }}' p.json
       - if: always()
         uses: actions/upload-artifact@v4
         with: {name: '${{ steps.n.outputs.n }}', path: p.json, if-no-files-found: ignore}
