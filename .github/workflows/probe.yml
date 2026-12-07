@@ -10,17 +10,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {d: 'Mansour_Al-Salemi', r: '1-2', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '3-4', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '5-7', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '8-11', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '12-16', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '17-22', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '23-29', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '30-36', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '37-45', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '46-60', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
-          - {d: 'Mansour_Al-Salemi', r: '61-114', f: 'https://cdn.mp3quran.net/audio/mansour-salimi/r1/'}
+          - {d: 'Ghamadi_40kbps', r: '3', f: 'https://download.quranicaudio.com/quran/sa3d_al-ghaamidi/complete/'}
+          - {d: 'Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net', r: '9', f: 'https://download.quranicaudio.com/quran/ahmed_ibn_3ali_al-3ajamy/'}
+          - {d: 'Muhammad_AbdulKareem_128kbps', r: '2', f: 'https://download.quranicaudio.com/quran/muhammad_abdulkareem/'}
+          - {d: 'Muhammad_AbdulKareem_128kbps', r: '26,30', f: 'https://download.quranicaudio.com/quran/muhammad_abdulkareem/'}
+          - {d: 'Ali_Jaber_64kbps', r: '19', f: 'https://download.quranicaudio.com/quran/ali_jaber/'}
+          - {d: 'Fares_Abbad_64kbps', r: '98', f: 'https://download.quranicaudio.com/quran/fares/'}
+          - {d: 'Muhsin_Al_Qasim_192kbps', r: '15', f: 'https://download.quranicaudio.com/quran/abdul_muhsin_alqasim/'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
