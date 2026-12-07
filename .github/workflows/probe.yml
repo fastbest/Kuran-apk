@@ -10,37 +10,17 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {d: 'Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net', r: '9-11'}
-          - {d: 'Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net', r: '12-14'}
-          - {d: 'Ghamadi_40kbps', r: '3'}
-          - {d: 'Ghamadi_40kbps', r: '4'}
-          - {d: 'Sahl_Yassin_128kbps', r: '1-2'}
-          - {d: 'Sahl_Yassin_128kbps', r: '3'}
-          - {d: 'Sahl_Yassin_128kbps', r: '4'}
-          - {d: 'Ali_Jaber_64kbps', r: '19'}
-          - {d: 'Fares_Abbad_64kbps', r: '98'}
-          - {d: 'Muhsin_Al_Qasim_192kbps', r: '15'}
-          - {d: 'Muhammad_AbdulKareem_128kbps', r: '2'}
-          - {d: 'Muhammad_AbdulKareem_128kbps', r: '26,30'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '3-4'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '5-7'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '8-11'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '12-16'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '17-22'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '23-29'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '30-36'}
-          - {d: 'Mustafa_Ismail_48kbps', r: '37-48'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '1-2'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '3-4'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '5-7'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '8-11'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '12-16'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '17-22'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '23-29'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '30-36'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '37-45'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '46-60'}
-          - {d: 'Ibrahim_Akhdar_64kbps', r: '61-114'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '1-2'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '3-4'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '5-7'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '8-11'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '12-16'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '17-22'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '23-29'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '30-36'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '37-45'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '46-60'}
+          - {d: 'Ibrahim_Akhdar_32kbps', r: '61-114'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
