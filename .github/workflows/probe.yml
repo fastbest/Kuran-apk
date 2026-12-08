@@ -5,100 +5,38 @@ on:
 jobs:
   al:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 200
     strategy:
       fail-fast: false
       matrix:
         include:
-          - {d: 'Alafasy_128kbps', r: '1-4', f: ''}
-          - {d: 'Alafasy_128kbps', r: '5-7', f: ''}
-          - {d: 'Alafasy_128kbps', r: '8-14', f: ''}
-          - {d: 'Alafasy_128kbps', r: '15-23', f: ''}
-          - {d: 'Alafasy_128kbps', r: '24-34', f: ''}
-          - {d: 'Alafasy_128kbps', r: '35-48', f: ''}
-          - {d: 'Alafasy_128kbps', r: '49-114', f: ''}
-          - {d: 'Abdul_Basit_Murattal_192kbps', r: '1-4', f: ''}
-          - {d: 'Abdul_Basit_Murattal_192kbps', r: '5-7', f: ''}
-          - {d: 'Abdul_Basit_Murattal_192kbps', r: '8-14', f: ''}
-          - {d: 'Abdul_Basit_Murattal_192kbps', r: '15-23', f: ''}
-          - {d: 'Abdul_Basit_Murattal_192kbps', r: '24-34', f: ''}
-          - {d: 'Abdul_Basit_Murattal_192kbps', r: '35-48', f: ''}
-          - {d: 'Abdul_Basit_Murattal_192kbps', r: '49-114', f: ''}
-          - {d: 'Husary_128kbps', r: '1-4', f: ''}
-          - {d: 'Husary_128kbps', r: '5-7', f: ''}
-          - {d: 'Husary_128kbps', r: '8-14', f: ''}
-          - {d: 'Husary_128kbps', r: '15-23', f: ''}
-          - {d: 'Husary_128kbps', r: '24-34', f: ''}
-          - {d: 'Husary_128kbps', r: '35-48', f: ''}
-          - {d: 'Husary_128kbps', r: '49-114', f: ''}
-          - {d: 'Minshawy_Murattal_128kbps', r: '1-4', f: ''}
-          - {d: 'Minshawy_Murattal_128kbps', r: '5-7', f: ''}
-          - {d: 'Minshawy_Murattal_128kbps', r: '8-14', f: ''}
-          - {d: 'Minshawy_Murattal_128kbps', r: '15-23', f: ''}
-          - {d: 'Minshawy_Murattal_128kbps', r: '24-34', f: ''}
-          - {d: 'Minshawy_Murattal_128kbps', r: '35-48', f: ''}
-          - {d: 'Minshawy_Murattal_128kbps', r: '49-114', f: ''}
-          - {d: 'Saood_ash-Shuraym_128kbps', r: '1-4', f: ''}
-          - {d: 'Saood_ash-Shuraym_128kbps', r: '5-7', f: ''}
-          - {d: 'Saood_ash-Shuraym_128kbps', r: '8-14', f: ''}
-          - {d: 'Saood_ash-Shuraym_128kbps', r: '15-23', f: ''}
-          - {d: 'Saood_ash-Shuraym_128kbps', r: '24-34', f: ''}
-          - {d: 'Saood_ash-Shuraym_128kbps', r: '35-48', f: ''}
-          - {d: 'Saood_ash-Shuraym_128kbps', r: '49-114', f: ''}
-          - {d: 'Abu_Bakr_Ash-Shaatree_128kbps', r: '1-4', f: ''}
-          - {d: 'Abu_Bakr_Ash-Shaatree_128kbps', r: '5-7', f: ''}
-          - {d: 'Abu_Bakr_Ash-Shaatree_128kbps', r: '8-14', f: ''}
-          - {d: 'Abu_Bakr_Ash-Shaatree_128kbps', r: '15-23', f: ''}
-          - {d: 'Abu_Bakr_Ash-Shaatree_128kbps', r: '24-34', f: ''}
-          - {d: 'Abu_Bakr_Ash-Shaatree_128kbps', r: '35-48', f: ''}
-          - {d: 'Abu_Bakr_Ash-Shaatree_128kbps', r: '49-114', f: ''}
-          - {d: 'Hani_Rifai_192kbps', r: '1-4', f: ''}
-          - {d: 'Hani_Rifai_192kbps', r: '5-7', f: ''}
-          - {d: 'Hani_Rifai_192kbps', r: '8-14', f: ''}
-          - {d: 'Hani_Rifai_192kbps', r: '15-23', f: ''}
-          - {d: 'Hani_Rifai_192kbps', r: '24-34', f: ''}
-          - {d: 'Hani_Rifai_192kbps', r: '35-48', f: ''}
-          - {d: 'Hani_Rifai_192kbps', r: '49-114', f: ''}
-          - {d: 'Mohammad_al_Tablaway_128kbps', r: '1-4', f: ''}
-          - {d: 'Mohammad_al_Tablaway_128kbps', r: '5-7', f: ''}
-          - {d: 'Mohammad_al_Tablaway_128kbps', r: '8-14', f: ''}
-          - {d: 'Mohammad_al_Tablaway_128kbps', r: '15-23', f: ''}
-          - {d: 'Mohammad_al_Tablaway_128kbps', r: '24-34', f: ''}
-          - {d: 'Mohammad_al_Tablaway_128kbps', r: '35-48', f: ''}
-          - {d: 'Mohammad_al_Tablaway_128kbps', r: '49-114', f: ''}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', r: '1-4', f: ''}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', r: '5-7', f: ''}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', r: '8-14', f: ''}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', r: '15-23', f: ''}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', r: '24-34', f: ''}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', r: '35-48', f: ''}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', r: '49-114', f: ''}
-          - {d: 'Minshawy_Mujawwad_192kbps', r: '1-4', f: ''}
-          - {d: 'Minshawy_Mujawwad_192kbps', r: '5-7', f: ''}
-          - {d: 'Minshawy_Mujawwad_192kbps', r: '8-14', f: ''}
-          - {d: 'Minshawy_Mujawwad_192kbps', r: '15-23', f: ''}
-          - {d: 'Minshawy_Mujawwad_192kbps', r: '24-34', f: ''}
-          - {d: 'Minshawy_Mujawwad_192kbps', r: '35-48', f: ''}
-          - {d: 'Minshawy_Mujawwad_192kbps', r: '49-114', f: ''}
-          - {d: 'Husary_Muallim_128kbps', r: '1-4', f: ''}
-          - {d: 'Husary_Muallim_128kbps', r: '5-7', f: ''}
-          - {d: 'Husary_Muallim_128kbps', r: '8-14', f: ''}
-          - {d: 'Husary_Muallim_128kbps', r: '15-23', f: ''}
-          - {d: 'Husary_Muallim_128kbps', r: '24-34', f: ''}
-          - {d: 'Husary_Muallim_128kbps', r: '35-48', f: ''}
-          - {d: 'Husary_Muallim_128kbps', r: '49-114', f: ''}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: ''}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '20'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '28'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '36'}
+          - {d: 'Minshawy_Mujawwad_192kbps', t: ''}
+          - {d: 'Minshawy_Mujawwad_192kbps', t: '20'}
+          - {d: 'Minshawy_Mujawwad_192kbps', t: '28'}
+          - {d: 'Minshawy_Mujawwad_192kbps', t: '36'}
+          - {d: 'Husary_128kbps', t: ''}
+          - {d: 'Husary_128kbps', t: '20'}
+          - {d: 'Husary_128kbps', t: '28'}
+          - {d: 'Husary_128kbps', t: '36'}
+          - {d: 'Alafasy_128kbps', t: ''}
+          - {d: 'Alafasy_128kbps', t: '20'}
+          - {d: 'Alafasy_128kbps', t: '28'}
+          - {d: 'Alafasy_128kbps', t: '36'}
+          - {d: 'Saood_ash-Shuraym_128kbps', t: ''}
+          - {d: 'Saood_ash-Shuraym_128kbps', t: '20'}
+          - {d: 'Saood_ash-Shuraym_128kbps', t: '28'}
+          - {d: 'Saood_ash-Shuraym_128kbps', t: '36'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
-      - id: n
-        shell: bash
-        run: echo "n=p--$(echo '${{ matrix.d }}' | tr '/' '~')--x$(echo '${{ matrix.r }}' | tr ',' '_')-1" >> $GITHUB_OUTPUT
       - shell: bash
         run: |
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          FULL='${{ matrix.f }}' python3 al/ayah.py '${{ matrix.d }}' '${{ matrix.r }}' p.json
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with: {name: '${{ steps.n.outputs.n }}', path: p.json, if-no-files-found: ignore}
+          TRIM='${{ matrix.t }}' python3 al/ayah.py '${{ matrix.d }}' '1,67,78-80' p.json
+          python3 al/ev2.py p.json 'al/ref/${{ matrix.d }}.bin' '${{ matrix.d }} TRIM=${{ matrix.t }}'

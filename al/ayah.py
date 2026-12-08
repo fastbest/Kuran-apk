@@ -13,7 +13,7 @@ VOC={k.lower():v for k,v in tok.get_vocab().items()};BLANK=VOC.get("<blank>",tok
 LAM=float(os.environ.get('LAM','8'));MINSIL=float(os.environ.get('MINSIL','0.25'));DB=float(os.environ.get('DB','30'))
 out={};os.makedirs('w',exist_ok=True);NREP=[];NSIL=[]
 # FULL=<taban_url/>: ayet dosyasi yerine tam sure dosyasi (NNN.mp3); ayet sinirlari da cikarilir -> out['~s']
-FULL=os.environ.get('FULL','');BSM=[x for x in Q[0][0].split(' ') if not MK(x)]
+FULL=os.environ.get('FULL','');TRIM=float(os.environ['TRIM']) if os.environ.get('TRIM') else None;BSM=[x for x in Q[0][0].split(' ') if not MK(x)]
 def dur(f):return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
 def ids(toks):return [VOC[c] for c in " ".join(toks).split(" ") if c in VOC]
 def score(em,toks):
@@ -143,6 +143,14 @@ def proc(s):
           if not rep:segs=None
     if segs is None:segs=[(q,round((wt[g]['start']-offs[a])*1000),round((wt[g]['end']-offs[a])*1000)) for q,g in enumerate(G)]
     L=round((offs[a+1]-offs[a])*1000);o=[]
+    # kelime basini sesin gercekten basladigi ana kaydir (sessizlik kelimeye dahil edilmesin)
+    if TRIM is not None and f1-f0>5:
+      ra=rms[f0:f1];thr=float(torch.quantile(ra,0.95))-TRIM;sm=ra.tolist();ns=[]
+      for q,st,en in segs:
+        fa=int(st/stride);fb=max(fa+1,int(en/stride)-2)
+        while fa<fb and fa<len(sm) and sm[fa]<thr:fa+=1
+        ns.append((q,max(st,min(int(fa*stride),en-20)),en))
+      segs=ns
     for q,st,en in sorted(segs,key=lambda z:z[1]):
       st=max(0,min(st,L-1));en=min(L,max(st+1,en));o+=[q,q+1,st,en]
     out['%d:%d'%(s,a+1)]=o
