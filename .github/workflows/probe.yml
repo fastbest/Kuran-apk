@@ -10,22 +10,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '1-4'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '5-8'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '9-12'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '13-16'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '17-20'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '21-24'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '25-28'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '29-32'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '33-36'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '37-40'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '41-44'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '45-48'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '49-52'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '53-56'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '57-60'}
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '61-64'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '9-9'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '10-10'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '11-11'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '12-12'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '49-49'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '50-50'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '51-51'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '52-52'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
