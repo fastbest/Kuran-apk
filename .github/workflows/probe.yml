@@ -5,12 +5,27 @@ on:
 jobs:
   al:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
         include:
-          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: ''}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '1-4'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '5-8'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '9-12'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '13-16'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '17-20'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '21-24'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '25-28'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '29-32'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '33-36'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '37-40'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '41-44'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '45-48'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '49-52'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '53-56'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '57-60'}
+          - {d: 'Abdul_Basit_Mujawwad_128kbps', t: '61-64'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: probe}
@@ -19,7 +34,7 @@ jobs:
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          SUB='24:1-22,23-44,45-64' python3 al/ayah.py '${{ matrix.d }}' '24' p.json; python3 -c "import json;d=json.load(open('p.json'));print('AYET',len(d),sorted(d,key=lambda k:int(k.split(':')[1]))[-1])"
+          SUB='24:${{ matrix.t }}' python3 al/ayah.py '${{ matrix.d }}' '24' p.json; python3 -c "import json;d=json.load(open('p.json'));print('AYET',len(d),sorted(d,key=lambda k:int(k.split(':')[1]))[-1])"
       - if: always()
         uses: actions/upload-artifact@v4
-        with: {name: 'p--Abdul_Basit_Mujawwad_128kbps--x24-0', path: p.json, if-no-files-found: ignore}
+        with: {name: 'p--Abdul_Basit_Mujawwad_128kbps--x24_${{ matrix.t }}', path: p.json, if-no-files-found: ignore}
