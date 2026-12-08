@@ -39,7 +39,7 @@ def proc(s):
   for a in (range(1,n+1) if not FULL else []):
     f='w/%03d%03d.mp3'%(s,a)
     for k in range(3):
-      if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','60','--retry','2','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a)]).returncode==0 and os.path.getsize(f)>500:break
+      if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','60','--retry','2','--retry-all-errors','-o',f,'https://everyayah.com/data/%s/%03d%03d.mp3'%(DIR,s,a+AOFF)]).returncode==0 and os.path.getsize(f)>500:break
       time.sleep(10*(k+1))
     files.append(f)
   if not FULL:
@@ -158,6 +158,19 @@ def proc(s):
   for f in os.listdir('w'):os.remove('w/'+f)
   json.dump(out,open(OUT,'w'),separators=(',',':'))
   print('sure',s,'ayet',n,'kelime',len(words),'sn',round(time.time()-t0),'uzun_kelime',LONG[0],'tekrarli_ayet',sum(1 for z in NREP if z[0].startswith('%d:'%s)),flush=True)
+AOFF=0
+# SUB="24:1-30,31-64": cok uzun sureyi ayet gruplari halinde isle (bellek siniri)
+SUB=os.environ.get('SUB','')
+if SUB:
+  ss,rg=SUB.split(':');ss=int(ss);SUR=[];full=Q[ss-1];SAVED={}
+  for part in rg.split(','):
+    a0,a1=map(int,part.split('-'));AOFF=a0-1;Q[ss-1]=full[a0-1:a1]
+    try:proc(ss)
+    except Exception as ex:print("HATA",ss,part,repr(ex)[:200],flush=True)
+    for k in [k for k in out if k.startswith('%d:'%ss)]:
+      v=out.pop(k);a=int(k.split(':')[1]);SAVED['%d:%d'%(ss,a+AOFF)]=v
+    json.dump(SAVED,open(OUT,'w'),separators=(',',':'))
+  Q[ss-1]=full;AOFF=0;out.update(SAVED)
 for s in SUR:
   try:proc(s)
   except Exception as ex:
