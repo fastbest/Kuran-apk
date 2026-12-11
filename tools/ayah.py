@@ -35,6 +35,10 @@ def windowed(em,stride,TW,TX,maxw=int(os.environ.get('WMAX','400'))):
     j=min(len(TW),i+maxw);need=sum(nch[i:j])*rate
     f1=NF if j==len(TW) else min(NF,int(f0+need*1.6+60/fs))
     toks=['<star>']+TW[i:j]+(['<star>'] if j<len(TW) else []);txt=['<star>']+TX[i:j]+(['<star>'] if j<len(TW) else [])
+    nt=sum(len(t.split(' ')) for t in toks)+sum(nch[i:j])
+    # pencere jeton sayisindan kisa kalirsa (onceki pencere ileri kaydi) geriye genislet
+    if f1-f0<nt*2:f0=max(0,f1-int(max(nt*2,need*1.3)))
+    print('PENCERE',i,j,len(TW),f0,f1,NF,nt,flush=True)
     seg,sc,blank=get_alignments(em[f0:f1],toks,tok);sp=get_spans(toks,seg,blank)
     ws=[w for w in postprocess_results(txt,sp,stride,sc) if w['text']!='<star>']
     for w in ws:w['start']+=f0*fs;w['end']+=f0*fs

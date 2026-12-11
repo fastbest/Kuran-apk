@@ -9,8 +9,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {id: Ahmad_Al_Nufais_mq259, s: 'https://cdn.mp3quran.net/audio/ahmad-nufais/r1/', r: '20', w: '150'}
-          - {id: Ahmad_Al_Nufais_mq259, s: 'https://cdn.mp3quran.net/audio/ahmad-nufais/r1/', r: '20', w: '60'}
+          - {id: Ahmad_Al_Nufais_mq259, s: 'https://cdn.mp3quran.net/audio/ahmad-nufais/r1/', r: '20', w: '150', k: 'd'}
     steps:
       - uses: actions/checkout@v4
       - shell: bash
@@ -18,12 +17,12 @@ jobs:
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          WMAX='${{ matrix.w }}' TB=1 FULL='${{ matrix.s }}' QTEXT=text/quran-simple-tanzil.json python3 tools/ayah.py '${{ matrix.id }}' '${{ matrix.r }}' p.json 2>&1 | tee run.log | grep -vE "^\s*$" | grep -E "^(sure|HATA|INDIR|UYUS|PARCALI|YEDEK)|Error|line [0-9]+|File " || true
+          WMAX='${{ matrix.w }}' TB=1 FULL='${{ matrix.s }}' QTEXT=text/quran-simple-tanzil.json python3 tools/ayah.py '${{ matrix.id }}' '${{ matrix.r }}' p.json 2>&1 | tee run.log | grep -vE "^\s*$" | grep -E "^(sure|HATA|INDIR|UYUS|PARCALI|YEDEK)|Error|line [0-9]+|File |^PENCERE" || true
       - if: always()
         shell: bash
         run: |
           git config --global user.name "github-actions[bot]"; git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p /tmp/o; cp p.json /tmp/o/${{ matrix.id }}_${{ matrix.r }}_w${{ matrix.w }}.json 2>/dev/null || true; grep -vE '^\s*$' run.log | tail -60 > /tmp/o/${{ matrix.id }}_${{ matrix.r }}_w${{ matrix.w }}.log
+          mkdir -p /tmp/o; cp p.json /tmp/o/${{ matrix.id }}_${{ matrix.r }}_w${{ matrix.w }}${{ matrix.k }}.json 2>/dev/null || true; grep -vE '^\s*$' run.log | tail -300 > /tmp/o/${{ matrix.id }}_${{ matrix.r }}_w${{ matrix.w }}${{ matrix.k }}.log
           for i in $(seq 1 15); do
             rm -rf /tmp/r && git clone -q --depth 1 -b probe2 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/r && cd /tmp/r
             mkdir -p out && cp /tmp/o/* out/; git add -A && git commit -qm "sonuc ${{ matrix.id }} [skip ci]" || exit 0
