@@ -27,7 +27,7 @@ def words_in(em,toks,wds,stride,off):
   seg,sc,blank=get_alignments(em,toks,tok);sp=get_spans(toks,seg,blank)
   return [(round((w['start'])*1000+off),round((w['end'])*1000+off)) for w in postprocess_results(wds,sp,stride,sc)]
 
-def windowed(em,stride,TW,TX,maxw=400):
+def windowed(em,stride,TW,TX,maxw=int(os.environ.get('WMAX','400'))):
   # uzun ses: kelimeleri gruplara bol, her grubu onceki grubun bittigi yerden baslayan pencerede hizala
   fs=stride/1000.0;NF=em.shape[0];nch=[max(1,len(t.replace(' ',''))) for t in TW];tot=sum(nch);rate=NF/tot
   out=[];i=0;f0=0
@@ -85,7 +85,7 @@ def proc(s):
   try:
     seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=[w for w in postprocess_results(txs,sp,stride,sc) if w['text']!='<star>']
   except Exception as ex:
-    print('PARCALI',s,repr(ex)[:80],flush=True);wt=windowed(em,stride,TW,TX)
+    print('PARCALI',s,repr(ex)[:80],'kare',em.shape[0],'jeton',len(ts),flush=True);wt=windowed(em,stride,TW,TX)
   if len(wt)!=len(words) or len(TW)!=len(words):print('UYUSMAZLIK',s,len(wt),len(TW),len(words),flush=True);return
   RATE=sorted((w['end']-w['start'])/max(1,len(TW[i].split(' '))) for i,w in enumerate(wt))[len(wt)//2];LONG=[0]
   k0=len([1 for v in vi if v[0]<0])
