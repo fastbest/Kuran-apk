@@ -1,0 +1,18 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 12724.87it/s]
+/home/runner/.local/lib/python3.14/site-packages/ctc_forced_aligner/alignment_utils.py:133: UserWarning: The given buffer is not writable, and PyTorch does not support non-writable tensors. This means you can write to the underlying (supposedly non-writable) buffer using the tensor. You may want to copy the buffer to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:1568.)
+  return torch.frombuffer(out, dtype=torch.int16).flatten().to(dtype).to(device) / 32768.0
+BOS_EMISYON 20 29759948 0 pad 8000
+sure 20 ayet 135 kelime 1357 sn 1080 uzun_kelime 28 tekrarli_ayet 11
+TEKRAR ORNEKLERI
+('20:24', 2, [(0, 1), (0, 4)], [6.2])
+('20:37', 1, [(0, 0), (0, 4)], [2.6])
+('20:58', 2, [(0, 4), (3, 13)], [7.5])
+('20:74', 1, [(0, 0), (1, 4), (5, 6), (6, 12)], [2.2, 7.9, 13.1])
+('20:75', 1, [(0, 6), (6, 9)], [12.6])
+('20:81', 2, [(0, 6), (5, 16)], [9.8])
+('20:88', 1, [(0, 6), (6, 11)], [11.8])
+('20:98', 1, [(0, 0), (0, 11)], [6.4])
+('20:104', 4, [(0, 3), (0, 11)], [7.2])
+('20:105', 3, [(0, 6), (4, 6)], [12.3])
+('20:113', 1, [(0, 8), (8, 13)], [16.5])
