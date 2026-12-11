@@ -1,0 +1,60 @@
+[vvc @ 0x5f9b27667a80] can't find slice in picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 0 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 1).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 0 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 3 (type 1).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 0 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 1 (type 9).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 0 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 1 (type 2).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 0 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 7).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] rbsp_alignment_zero_bit out of range: 1, but must be in [0,0].
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 20).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] can't find slice in picture unit.
+[vvc @ 0x5f9b27667a80] SPS id 10 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 16).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] rbsp_alignment_zero_bit out of range: 1, but must be in [0,0].
+[vvc @ 0x5f9b27667a80] Failed to read unit 1 (type 20).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] SPS id 4 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 16).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 4 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 1 (type 19).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 0 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 4 (type 2).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] gci_alignment_zero_bit out of range: 1, but must be in [0,0].
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 15).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] can't find slice in picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 2 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 8).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 2 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 0 (type 2).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] PPS id 0 not available.
+[vvc @ 0x5f9b27667a80] Failed to read unit 2 (type 3).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[vvc @ 0x5f9b27667a80] vps_max_sublayers_minus1 out of range: 7, but must be in [0,6].
+[vvc @ 0x5f9b27667a80] Failed to read unit 7 (type 14).
+[vvc @ 0x5f9b27667a80] Failed to parse picture unit.
+[out#0/wav @ 0x5f9b276abd00] Output file does not contain any stream
+Error opening output file w/s.wav.
+Error opening output files: Invalid argument
+/home/runner/.local/lib/python3.14/site-packages/ctc_forced_aligner/alignment_utils.py:133: UserWarning: The given buffer is not writable, and PyTorch does not support non-writable tensors. This means you can write to the underlying (supposedly non-writable) buffer using the tensor. You may want to copy the buffer to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:1568.)
+  return torch.frombuffer(out, dtype=torch.int16).flatten().to(dtype).to(device) / 32768.0
+sure 36 ayet 83 kelime 734 sn 269 uzun_kelime 5 tekrarli_ayet 2
+TEKRAR ORNEKLERI
+('36:23', 1, [(0, 12), (12, 14)], [13.6])
+('36:71', 1, [(0, 0), (0, 11)], [0.4])
