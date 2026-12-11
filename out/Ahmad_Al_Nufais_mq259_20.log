@@ -1,0 +1,60 @@
+    seg,sc,blank=get_alignments(em,ts,tok);sp=get_spans(ts,seg,blank);wt=[w for w in postprocess_results(txs,sp,stride,sc) if w['text']!='<star>']
+                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/ctc_forced_aligner/alignment_utils.py", line 269, in get_alignments
+    path, scores = forced_align(
+                   ~~~~~~~~~~~~^
+        emissions.unsqueeze(0).float().numpy(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        targets,
+        ^^^^^^^^
+        blank=blank_id,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/ctc_forced_aligner/alignment_utils.py", line 236, in forced_align
+    paths, scores = forced_align_cpp(
+                    ~~~~~~~~~~~~~~~~^
+        log_probs,
+        ^^^^^^^^^^
+        targets,
+        ^^^^^^^^
+        blank,
+        ^^^^^^
+    )
+    ^
+ValueError: cannot create std::vector larger than max_size()
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+  File "/home/runner/work/Kuran-apk/Kuran-apk/tools/ayah.py", line 199, in <module>
+    try:proc(s)
+        ~~~~^^^
+  File "/home/runner/work/Kuran-apk/Kuran-apk/tools/ayah.py", line 88, in proc
+    print('PARCALI',s,repr(ex)[:80],flush=True);wt=windowed(em,stride,TW,TX)
+                                                   ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Kuran-apk/Kuran-apk/tools/ayah.py", line 38, in windowed
+    seg,sc,blank=get_alignments(em[f0:f1],toks,tok);sp=get_spans(toks,seg,blank)
+                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/ctc_forced_aligner/alignment_utils.py", line 269, in get_alignments
+    path, scores = forced_align(
+                   ~~~~~~~~~~~~^
+        emissions.unsqueeze(0).float().numpy(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        targets,
+        ^^^^^^^^
+        blank=blank_id,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/ctc_forced_aligner/alignment_utils.py", line 236, in forced_align
+    paths, scores = forced_align_cpp(
+                    ~~~~~~~~~~~~~~~~^
+        log_probs,
+        ^^^^^^^^^^
+        targets,
+        ^^^^^^^^
+        blank,
+        ^^^^^^
+    )
+    ^
+ValueError: cannot create std::vector larger than max_size()
+TEKRAR ORNEKLERI
