@@ -3,6 +3,21 @@ on: {push: {branches: [probe2]}}
 jobs:
   t:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {id: Abdulmohsin_Al_Obaikan_mq69, s: 'https://cdn.mp3quran.net/audio/abdulmohsen-obaikan/r1/|https://server12.mp3quran.net/obk/', r: '36'}
+          - {id: Ahmad_Al_Nufais_mq259, s: 'https://cdn.mp3quran.net/audio/ahmad-nufais/r1/', r: '20'}
     steps:
       - uses: actions/checkout@v4
-      - run: bash t.sh
+      - shell: bash
+        run: |
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
+          pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
+          TB=1 FULL='${{ matrix.s }}' QTEXT=text/quran-simple-tanzil.json python3 tools/ayah.py '${{ matrix.id }}' '${{ matrix.r }}' p.json 2>&1 | tee run.log | grep -vE "^\s*$" | grep -E "^(sure|HATA|INDIR|UYUS|PARCALI|YEDEK)|Error|line [0-9]+|File " || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: 'p-${{ matrix.id }}', path: 'p.json'}
