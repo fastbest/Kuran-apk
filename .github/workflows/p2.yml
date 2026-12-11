@@ -23,7 +23,7 @@ jobs:
         shell: bash
         run: |
           git config --global user.name "github-actions[bot]"; git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p /tmp/o; cp p.json /tmp/o/${{ matrix.id }}_${{ matrix.r }}.json 2>/dev/null; grep -vE '^\s*$' run.log | tail -60 > /tmp/o/${{ matrix.id }}_${{ matrix.r }}.log
+          mkdir -p /tmp/o; cp p.json /tmp/o/${{ matrix.id }}_${{ matrix.r }}.json 2>/dev/null || true; grep -vE '^\s*$' run.log | tail -60 > /tmp/o/${{ matrix.id }}_${{ matrix.r }}.log
           for i in $(seq 1 15); do
             rm -rf /tmp/r && git clone -q --depth 1 -b probe2 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/r && cd /tmp/r
             mkdir -p out && cp /tmp/o/* out/; git add -A && git commit -qm "sonuc ${{ matrix.id }} [skip ci]" || exit 0
