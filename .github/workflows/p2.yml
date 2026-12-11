@@ -9,7 +9,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {id: Ahmad_Al_Nufais_mq259, s: 'https://cdn.mp3quran.net/audio/ahmad-nufais/r1/', r: '20', w: '150', k: 'd'}
+          - {id: Ahmad_Al_Nufais_mq259, s: 'https://cdn.mp3quran.net/audio/ahmad-nufais/r1/', r: '20', w: '150', k: 'p'}
     steps:
       - uses: actions/checkout@v4
       - shell: bash
@@ -17,7 +17,7 @@ jobs:
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1
           pip -q install git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git uroman 2>&1 | tail -2
-          WMAX='${{ matrix.w }}' TB=1 FULL='${{ matrix.s }}' QTEXT=text/quran-simple-tanzil.json python3 tools/ayah.py '${{ matrix.id }}' '${{ matrix.r }}' p.json 2>&1 | tee run.log | grep -vE "^\s*$" | grep -E "^(sure|HATA|INDIR|UYUS|PARCALI|YEDEK)|Error|line [0-9]+|File |^PENCERE" || true
+          WMAX='${{ matrix.w }}' TB=1 FULL='${{ matrix.s }}' QTEXT=text/quran-simple-tanzil.json python3 tools/ayah.py '${{ matrix.id }}' '${{ matrix.r }}' p.json 2>&1 | tee run.log | grep -vE "^\s*$" | grep -E "^(sure|HATA|INDIR|UYUS|PARCALI|YEDEK)|Error|line [0-9]+|File |^PENCERE|^BOS_" || true
       - if: always()
         shell: bash
         run: |

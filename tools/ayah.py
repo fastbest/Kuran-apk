@@ -77,6 +77,11 @@ def proc(s):
    lst.close();subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i','w/l.txt','-c','copy','w/s.wav'])
   audio=load_audio('w/s.wav',model.dtype,model.device)
   em,stride=generate_emissions(model,audio,batch_size=4)
+  # bazi ses uzunluklarinda emisyon bos donuyor (pencereleme sinir durumu): sona kisa sessizlik ekleyip tekrar
+  for pad in (8000,24000,40000):
+    if em.shape[0]>=audio.shape[0]/16000/0.03:break
+    print('BOS_EMISYON',s,audio.shape[0],em.shape[0],'pad',pad,flush=True)
+    audio=torch.cat([audio,torch.zeros(pad,dtype=audio.dtype,device=audio.device)]);em,stride=generate_emissions(model,audio,batch_size=4)
   fs=stride/1000.0;NF=em.shape[0];hop=int(round(16000*fs))
   x=audio[:NF*hop].reshape(-1,hop) if audio.shape[0]>=NF*hop else torch.nn.functional.pad(audio,(0,NF*hop-audio.shape[0])).reshape(-1,hop)
   rms=20*torch.log10(x.pow(2).mean(1).sqrt()+1e-7)
