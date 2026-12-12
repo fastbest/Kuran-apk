@@ -1,6 +1,5 @@
 name: p2
 on: {push: {branches: [probe2]}}
-permissions: {contents: write}
 jobs:
   t:
     runs-on: ubuntu-latest
