@@ -1,0 +1,11 @@
+name: ses
+on: {push: {branches: [ses]}}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: python3 s.py
+      - uses: actions/upload-artifact@v4
+        with: {name: ses, path: ses, retention-days: 3}
