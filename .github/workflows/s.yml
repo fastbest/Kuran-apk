@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: for i in 1 2 3; do sudo apt-get -qq update >/dev/null; sudo apt-get -qq install -y ffmpeg >/dev/null && break; sleep 20; done; which ffmpeg
       - run: rm -rf ses && python3 s.py
       - run: |
           ls -la ses; git config user.name "Claude"; git config user.email "noreply@anthropic.com"
