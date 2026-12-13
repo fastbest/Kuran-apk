@@ -1,11 +1,14 @@
 name: ses
 on: {push: {branches: [ses]}}
+permissions: {contents: write, actions: read}
 jobs:
   s:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
-      - run: python3 s.py
-      - uses: actions/upload-artifact@v4
-        with: {name: ses, path: ses, retention-days: 3}
+      - uses: actions/download-artifact@v4
+        with: {name: ses, path: ses, run-id: 49148424994, github-token: "${{ github.token }}"}
+      - run: |
+          ls -la ses; git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add ses && git commit -qm "sesler [skip ci]" && git push
