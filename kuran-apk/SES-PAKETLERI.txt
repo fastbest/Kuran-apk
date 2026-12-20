@@ -1,0 +1,76 @@
+KARI SES PAKETLERI (internetsiz dinlemek icin)
+================================================
+
+1) Bilgisayarda kariyi indir:
+   https://everyayah.com/data/KLASOR_ADI/000_versebyverse.zip
+   (KLASOR_ADI asagidaki listeden; ornek Abu Bakr Ash-Shatri:
+    https://everyayah.com/data/Abu_Bakr_Ash-Shaatree_128kbps/000_versebyverse.zip )
+   Bu baglanti calismazsa everyayah.com sitesinde kariyi bulup 'zip' baglantisini kullan.
+
+2) Zip dosyasini ac (cikart). Icinden 001001.mp3, 001002.mp3 ... gibi dosyalar cikar.
+
+3) Telefonun ic hafizasinda (USB bellekten kopyalayarak) su klasoru olustur:
+   Quran/KLASOR_ADI/
+   Dosyalar dogrudan bu klasorun icinde olmali, ornek:
+   Quran/Abu_Bakr_Ash-Shaatree_128kbps/001001.mp3
+   (Quran/KLASOR_ADI/000_versebyverse/001001.mp3 da olur.
+    Quran klasoru yerine Download/Quran veya Music/Quran da olur.)
+
+4) Uygulamayi ac. Ilk acilista 'ses dosyalarina erisim' izni sorulur: IZIN VER.
+   Bulunan kariler Kiraat listesinde 📁 isaretiyle gorunur; o kari secilince
+   sesler telefondan, internetsiz calar. Eksik ayet olursa internetten calar.
+
+Not: USB bellek takili haldeyken dogrudan okunmaz; dosyalari telefona kopyala.
+Not: Muzik uygulaman bu mp3 dosyalarini da listeleyebilir.
+
+KLASOR ADLARI
+------------------------------------------------
+Mishary Alafasy (Murattal):  Alafasy_128kbps
+Abdul Basit Abdus-Samad (Murattal):  Abdul_Basit_Murattal_192kbps
+Mahmoud Khalil Al-Husary (Murattal):  Husary_128kbps
+Mohamed Siddiq Al-Minshawi (Murattal):  Minshawy_Murattal_128kbps
+Abdurrahman As-Sudais (Murattal):  Abdurrahmaan_As-Sudais_192kbps
+Saud Ash-Shuraim (Murattal):  Saood_ash-Shuraym_128kbps
+Maher Al-Muaiqly (Murattal):  MaherAlMuaiqly128kbps
+Yasser Al-Dosari (Murattal):  Yasser_Ad-Dussary_128kbps
+Nasser Al-Qatami (Murattal):  Nasser_Alqatami_128kbps
+Abu Bakr Ash-Shatri (Murattal):  Abu_Bakr_Ash-Shaatree_128kbps
+Saad Al-Ghamdi (Murattal):  Ghamadi_40kbps
+Ali Al-Hudhaifi (Murattal):  Hudhaify_128kbps
+Muhammad Ayyub (Murattal):  Muhammad_Ayyoub_128kbps
+Muhammad Jibreel (Murattal):  Muhammad_Jibreel_128kbps
+Ahmed Al-Ajmi (Murattal):  Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net
+Salah Bukhatir (Murattal):  Salaah_AbdulRahman_Bukhatir_128kbps
+Abdullah Basfar (Murattal):  Abdullah_Basfar_192kbps
+Hani Ar-Rifai (Murattal):  Hani_Rifai_192kbps
+Khalid Al-Qahtani (Murattal):  Khaalid_Abdullaah_al-Qahtaanee_192kbps
+Salah Al-Budair (Murattal):  Salah_Al_Budair_128kbps
+Muhsin Al-Qasim (Murattal):  Muhsin_Al_Qasim_192kbps
+Abdullah Al-Juhany (Murattal):  Abdullaah_3awwaad_Al-Juhaynee_128kbps
+Fares Abbad (Murattal):  Fares_Abbad_64kbps
+Akram Al-Alaqimi (Murattal):  Akram_AlAlaqimy_128kbps
+Mohammad At-Tablawi (Murattal):  Mohammad_al_Tablaway_128kbps
+Mustafa Ismail (Murattal):  Mustafa_Ismail_48kbps
+Ali Jaber (Murattal):  Ali_Jaber_64kbps
+Yaser Salamah (Murattal):  Yaser_Salamah_128kbps
+Aziz Alili (Murattal):  aziz_alili_128kbps
+Abdul Basit Abdus-Samad (Mujawwad):  Abdul_Basit_Mujawwad_128kbps
+Mahmoud Khalil Al-Husary (Mujawwad):  Husary_128kbps_Mujawwad
+Mohamed Siddiq Al-Minshawi (Mujawwad):  Minshawy_Mujawwad_192kbps
+Al-Husary (Muallim) (Ogretici):  Husary_Muallim_128kbps
+Al-Minshawi (with children) (Ogretici):  Minshawy_Teacher_128kbps
+Abdullah Al-Matrood (Murattal):  Abdullah_Matroud_128kbps
+Ahmed Neana (Murattal):  Ahmed_Neana_128kbps
+Ali Hajjaj Al-Suesy (Murattal):  Ali_Hajjaj_AlSuesy_128kbps
+Ibrahim Al-Akhdar (Murattal):  Ibrahim_Akhdar_64kbps
+Karim Mansoori (Murattal):  Karim_Mansoori_40kbps
+Khalifa Al-Tunaiji (Murattal):  khalefa_al_tunaiji_64kbps
+Mahmoud Ali Al-Banna (Murattal):  mahmoud_ali_al_banna_32kbps
+Muhammad AbdulKareem (Murattal):  Muhammad_AbdulKareem_128kbps
+Nabil Ar-Rifai (Murattal):  Nabil_Rifa3i_48kbps
+Shahriar Parhizgar (Murattal):  Parhizgar_48kbps
+Sahl Yassin (Murattal):  Sahl_Yassin_128kbps
+Ayman Suwayd (Ogretici):  Ayman_Sowaid_64kbps
+Abdul Basit Abdus-Samad (Vars):  warsh/warsh_Abdul_Basit_128kbps
+Ibrahim Al-Dosary (Vars):  warsh/warsh_ibrahim_aldosary_128kbps
+Yassin Al-Jazaery (Vars):  warsh/warsh_yassin_al_jazaery_64kbps

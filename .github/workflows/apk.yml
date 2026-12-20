@@ -8,7 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q kuran-apk.zip
       - uses: actions/setup-node@v4
         with:
           node-version: 22

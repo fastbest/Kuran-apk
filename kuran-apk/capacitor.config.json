@@ -1,0 +1,13 @@
+{
+  "appId": "com.kuran.okuyucu",
+  "appName": "Kuran",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "disable"
+    }
+  }
+}

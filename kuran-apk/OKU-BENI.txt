@@ -1,0 +1,53 @@
+KURAN APK PAKETI
+================
+
+Bu paket, Kuran uygulamasini internetsiz calisan bir Android uygulamasina (APK) cevirir.
+Icinde: Telegram surumunun son hali. Arapca metin, renkli tecvid, 13 meal (Turkce, Ozbekce,
+Rusca, Ingilizce), 4 uygulama dili, sure/cuz/hizb/sayfa/ruku gorunumleri, ezberler ve hedef ayetler,
+yer imleri, 34 okuyucu. Yazi tipleri de icinde, internetsiz duzgun gorunur.
+Mikrofonla ayet arama da internetsiz calisir (Kuran tanima modeli APK'nin icine gomulur).
+Telefonun geri tusu: acik pencereyi kapatir, sonra ana sayfaya doner, ana sayfada uygulamadan cikar.
+
+Sonuc APK yaklasik 150-200 MB olur.
+
+
+YOL 1 - LAPTOPTA YAPMAK (Windows)  [eski laptopta yavas olabilir, YOL 2 daha kolay]
+---------------------------------
+1. Bu zip dosyasini bir klasore cikar (ornegin Masaustu\kuran-apk).
+2. KURULUM.bat dosyasina cift tikla.
+3. Program sirayla Node.js, Java ve Android araclarini kurar. "Pencereyi kapat ve tekrar calistir"
+   derse, pencereyi kapatip KURULUM.bat'i tekrar calistir.
+4. Bitince ayni klasorde Kuran.apk olusur. Telefonuna gonder ve kur
+   (Ayarlar'dan "bilinmeyen kaynaklardan yukleme" iznini ac).
+
+Gerekenler: Windows 10 veya 11, internet, yaklasik 8 GB bos disk, en az 4 GB RAM.
+Eski laptopta ilk derleme uzun surebilir (30 dakikaya kadar). Normal.
+
+
+YOL 2 - LAPTOPA HIC PROGRAM KURMADAN (GitHub uzerinde)
+------------------------------------------------------
+Laptop cok eskiyse bu yol daha rahat. Bilgisayarin sadece dosya yuklemesi icin gerekir.
+1. github.com'da ucretsiz hesap ac, yeni bir "private" repo olustur.
+2. Bu klasordeki dosyalari (KURULUM.bat dahil, node_modules ve android klasorleri olmadan)
+   repoya yukle. ".github" klasorunu da yuklemeyi unutma.
+3. Repo sayfasinda Actions sekmesine gir, "APK olustur" calismasini baslat (Run workflow).
+4. Yaklasik 15 dakika sonra calisma bitince, calismaya tikla; en altta "Kuran-APK" adli dosyayi indir.
+   Zip'in icinden app-debug.apk cikar. Bu senin APK'n.
+
+
+TELEFONDA KURDUKTAN SONRA
+-------------------------
+- Ilk acilista mikrofon izni sorar, bir kez izin ver. Bir daha sormaz.
+- Ayet ara sayfasinda mikrofon ilk kullanimda modeli hazirlar (birkac saniye).
+  Sonra mikrofona basili tutup ayeti oku, birakinca ayeti bulur.
+- Yer imleri ve ezberlerin uygulamanin icinde saklanir. Uygulamayi silersen gider.
+  (Telegram'daki ezberlerinle ayri tutulur; APK Telegram bulutuna baglanmaz.)
+- Ayet sesi (cal simgesi): Ilk dinlemede internet gerekir. Dinledigin ayetler telefona kaydedilir,
+  sonra internetsiz de calar. Tum Kuran sesi APK'nin icinde degildir (cok buyuk olurdu).
+
+
+SORUN OLURSA
+------------
+- Herhangi bir adimda hata olursa, pencerede cikan son hata mesajinin ekran goruntusunu gonder.
+- "winget bulunamadi" derse Node.js (nodejs.org, LTS) ve Java 17 (adoptium.net) programlarini elle kur.
+- Telefonda "uygulama yuklenemedi" derse once eski surum varsa sil, sonra tekrar dene.
