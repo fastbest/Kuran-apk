@@ -6,5 +6,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 disc3.py
-      - run: git config user.name Claude; git config user.email noreply@anthropic.com; git add disc3.json; git commit -qm "d3 [skip ci]"; git push origin HEAD:tw-d
+      - run: python3 disc4.py
+      - run: git config user.name Claude; git config user.email noreply@anthropic.com; git add disc4.json; git commit -qm "d3 [skip ci]"; git push origin HEAD:tw-d
