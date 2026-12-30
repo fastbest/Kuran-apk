@@ -1,0 +1,3383 @@
+{
+ "qa": [
+  {
+   "id": 1,
+   "name": "Abdullah Awad al-Juhani",
+   "arabic": "عبدالله عواد الجهني",
+   "path": "abdullaah_3awwaad_al-juhaynee/",
+   "section": 1
+  },
+  {
+   "id": 2,
+   "name": "Abdullah Basfar",
+   "arabic": "عبدالله بصفر",
+   "path": "abdullaah_basfar/",
+   "section": 1
+  },
+  {
+   "id": 3,
+   "name": "Abu Bakr al-Shatri",
+   "arabic": "أبو بكر الشاطرى",
+   "path": "abu_bakr_ash-shaatree/",
+   "section": 1
+  },
+  {
+   "id": 4,
+   "name": "Sa`ud ash-Shuraym",
+   "arabic": "سعود الشريم",
+   "path": "sa3ood_al-shuraym/",
+   "section": 1
+  },
+  {
+   "id": 5,
+   "name": "Mishari Rashid al-`Afasy",
+   "arabic": "مشاري راشد العفاسي",
+   "path": "mishaari_raashid_al_3afaasee/",
+   "section": 1
+  },
+  {
+   "id": 6,
+   "name": "Muhammad Siddiq al-Minshawi",
+   "arabic": "محمد صديق المنشاوي",
+   "path": "muhammad_siddeeq_al-minshaawee/",
+   "section": 1
+  },
+  {
+   "id": 7,
+   "name": "Abdur-Rahman as-Sudais",
+   "arabic": "عبدالرحمن السديس",
+   "path": "abdurrahmaan_as-sudays/",
+   "section": 1
+  },
+  {
+   "id": 8,
+   "name": "Ali Abdur-Rahman al-Huthaify",
+   "arabic": "علي عبدالرحمن الحذيفي",
+   "path": "huthayfi/",
+   "section": 1
+  },
+  {
+   "id": 9,
+   "name": "Khalid al-Qahtani",
+   "arabic": "خالد القحطاني",
+   "path": "khaalid_al-qahtaanee/",
+   "section": 1
+  },
+  {
+   "id": 10,
+   "name": "Nabil ar-Rifai",
+   "arabic": "نبيل الرفاعي",
+   "path": "nabil_rifa3i/",
+   "section": 1
+  },
+  {
+   "id": 11,
+   "name": "AbdulMuhsin al-Qasim",
+   "arabic": "عبد المحسن القاسم",
+   "path": "abdul_muhsin_alqasim/",
+   "section": 1
+  },
+  {
+   "id": 12,
+   "name": "Muhammad Jibreel",
+   "arabic": "محمد جبريل",
+   "path": "muhammad_jibreel/complete/",
+   "section": 1
+  },
+  {
+   "id": 13,
+   "name": "Saad al-Ghamdi",
+   "arabic": "سعد الغامدي",
+   "path": "sa3d_al-ghaamidi/complete/",
+   "section": 1
+  },
+  {
+   "id": 14,
+   "name": "Fares Abbad",
+   "arabic": "فارس عباد",
+   "path": "fares/",
+   "section": 1
+  },
+  {
+   "id": 15,
+   "name": "AbdulBari ath-Thubaity",
+   "arabic": "عبدالباري الثبيتي",
+   "path": "thubaity/",
+   "section": 1
+  },
+  {
+   "id": 16,
+   "name": "Mahmoud Khaleel Al-Husary",
+   "arabic": "محمود خليل الحصري",
+   "path": "mahmood_khaleel_al-husaree/",
+   "section": 1
+  },
+  {
+   "id": 17,
+   "name": "Sahl Yasin",
+   "arabic": "سهل ياسين",
+   "path": "sahl_yaaseen/",
+   "section": 1
+  },
+  {
+   "id": 18,
+   "name": "Salah Bukhatir",
+   "arabic": "صلح بوخاطر",
+   "path": "salaah_bukhaatir/",
+   "section": 1
+  },
+  {
+   "id": 19,
+   "name": "Ahmed ibn Ali al-Ajmy",
+   "arabic": "أحمد بن علي العجمي",
+   "path": "ahmed_ibn_3ali_al-3ajamy/",
+   "section": 1
+  },
+  {
+   "id": 20,
+   "name": "Sudais and Shuraym",
+   "arabic": "السديس والشريم",
+   "path": "sodais_and_shuraim/",
+   "section": 1
+  },
+  {
+   "id": 21,
+   "name": "AbdulAzeez al-Ahmad",
+   "arabic": "عبدالعزيز الحمد",
+   "path": "abdulazeez_al-ahmad/",
+   "section": 1
+  },
+  {
+   "id": 22,
+   "name": "Muhammad Ayyoob",
+   "arabic": "محمد أيوب",
+   "path": "muhammad_ayyoob/",
+   "section": 1
+  },
+  {
+   "id": 23,
+   "name": "Tawfeeq ibn Sa`id as-Sawa'igh",
+   "arabic": "توفيق بن سعيد الصائغ",
+   "path": "tawfeeq_bin_saeed-as-sawaaigh/",
+   "section": 1
+  },
+  {
+   "id": 24,
+   "name": "Abdullah Ali Jabir [Taraweeh]",
+   "arabic": "عبدالله علي جابر",
+   "path": "abdullaah_alee_jaabir/",
+   "section": 1
+  },
+  {
+   "id": 25,
+   "name": "Madinah Taraweeh 1419",
+   "arabic": "تراويح المدينة ١٤١٩",
+   "path": "madinah_1419/",
+   "section": 2
+  },
+  {
+   "id": 26,
+   "name": "Muhammad al-Mehysni",
+   "arabic": "محمد المحيسني",
+   "path": "mehysni/",
+   "section": 1
+  },
+  {
+   "id": 27,
+   "name": "Hani ar-Rifai",
+   "arabic": "هاني الرفاعي",
+   "path": "rifai/",
+   "section": 1
+  },
+  {
+   "id": 28,
+   "name": "Ibrahim Al-Jibrin",
+   "arabic": "إبراهيم الجبرين",
+   "path": "jibreen/",
+   "section": 1
+  },
+  {
+   "id": 29,
+   "name": "Makkah Taraweeh 1426",
+   "arabic": "تراويح مكة ١٤٢٦",
+   "path": "makkah_1426/",
+   "section": 2
+  },
+  {
+   "id": 30,
+   "name": "Madinah Taraweeh 1426",
+   "arabic": "تراويح المدينة ١٤٢٦",
+   "path": "madinah_1426/",
+   "section": 2
+  },
+  {
+   "id": 31,
+   "name": "Saad al-Ghamdi (Partial)",
+   "arabic": "سعد الغامدي - غير مكتمل",
+   "path": "sa3d_al-ghaamidi/hidayah/",
+   "section": 1
+  },
+  {
+   "id": 32,
+   "name": "Muhammad Jibreel (Partial)",
+   "arabic": "محمد جبريل - غير مكتمل",
+   "path": "muhammad_jibreel/hidayah/",
+   "section": 1
+  },
+  {
+   "id": 33,
+   "name": "Madinah Taraweeh 1427",
+   "arabic": "تراويح المدينة ١٤٢٧",
+   "path": "madinah_1427/",
+   "section": 2
+  },
+  {
+   "id": 34,
+   "name": "Makkah Taraweeh 1427",
+   "arabic": "تراويح مكة ١٤٢٧",
+   "path": "makkah_1427/",
+   "section": 2
+  },
+  {
+   "id": 35,
+   "name": "Saleh al Taleb",
+   "arabic": "صالح آل طالب",
+   "path": "saleh_al_taleb/",
+   "section": 1
+  },
+  {
+   "id": 36,
+   "name": "Sudais and Shuraym with Aslam Athar [Pickthall Translation]",
+   "arabic": "السديس والشريم مع اسلم اظهر - ترجمة معاني القران الكريم باللغة النجليزية - بيكثال",
+   "path": "sudais_shuraim_and_english/",
+   "section": 4
+  },
+  {
+   "id": 37,
+   "name": "AbdulBaset AbdulSamad [Murattal]",
+   "arabic": "عبد الباسط عبد الصمد - مرتل",
+   "path": "abdul_basit_murattal/",
+   "section": 1
+  },
+  {
+   "id": 39,
+   "name": "Muhammad Ayyub with Mikaal Waters [Muhsin Khan Translation]",
+   "arabic": "محمد أيوب مع ميكال وترز - ترجمة معاني القران الكريم باللغة النجليزية - محسن خان",
+   "path": "muhammad_ayub_and_mikaal_waters/",
+   "section": 4
+  },
+  {
+   "id": 40,
+   "name": "AbdulWadud Haneef",
+   "arabic": "عبد الودود حنيف",
+   "path": "abdulwadood_haneef/",
+   "section": 1
+  },
+  {
+   "id": 41,
+   "name": "Muhammad Siddiq al-Minshawi [Mujawwad]",
+   "arabic": "محمد صديق المنشاوي - مجود",
+   "path": "minshawi_mujawwad/",
+   "section": 1
+  },
+  {
+   "id": 42,
+   "name": "Shakir Qasami with Aslam Athar [Pickthall Translation]",
+   "arabic": "شاكر قاسمى مع اسلم اظهر - ترجمة معاني القران الكريم باللغة النجليزية - بيكثال",
+   "path": "shakir_qasami_with_english/",
+   "section": 4
+  },
+  {
+   "id": 43,
+   "name": "Salah al-Budair",
+   "arabic": "صلح البدير",
+   "path": "salahbudair/",
+   "section": 1
+  },
+  {
+   "id": 44,
+   "name": "Aziz Alili",
+   "arabic": "عزيز عليلى",
+   "path": "aziz_alili/",
+   "section": 1
+  },
+  {
+   "id": 45,
+   "name": "Makkah Taraweeh 1425",
+   "arabic": "تراويح مكة ١٤٢٥",
+   "path": "makkah_1425/",
+   "section": 2
+  },
+  {
+   "id": 46,
+   "name": "Madinah Taraweeh 1423",
+   "arabic": "تراويح المدينة ١٤٢٣",
+   "path": "madinah_1423/",
+   "section": 2
+  },
+  {
+   "id": 47,
+   "name": "AbdulBaset AbdulSamad with Naeem Sultan [Pickthall Translation]",
+   "arabic": "عبد الباسط عبد الصمد مع نعيم سلطان - ترجمة معاني القران الكريم باللغة النجليزية - بيكثال",
+   "path": "abdulbaset_with_naeem_sultan_pickthall/",
+   "section": 4
+  },
+  {
+   "id": 48,
+   "name": "Sudais and Shuraym with Naeem Sultan [Pickthall Translation]",
+   "arabic": "السديس والشريم مع نعيم سلطان - ترجمة معاني القران الكريم باللغة النجليزية - بيكثال",
+   "path": "sudais_shuraim_with_naeem_sultan_pickthall/",
+   "section": 4
+  },
+  {
+   "id": 49,
+   "name": "Mishari ibn Rashid al-`Afasy with Saabir [Muhsin Khan Translation]",
+   "arabic": "مشارى راشد مع صابر - ترجمة معاني القران الكريم باللغة النجليزية - محسن خان",
+   "path": "mishaari_with_saabir_mkhan/",
+   "section": 4
+  },
+  {
+   "id": 50,
+   "name": "AbdulBaset AbdulSamad [Mujawwad]",
+   "arabic": "عبد الباسط عبد الصمد - مجود",
+   "path": "abdulbaset_mujawwad/",
+   "section": 1
+  },
+  {
+   "id": 51,
+   "name": "Maher al-Muaiqly [Assorted]",
+   "arabic": "ماهر المعيقلى - متنوعة",
+   "path": "maher_almu3aiqly/year1424-1425/",
+   "section": 1
+  },
+  {
+   "id": 52,
+   "name": "Maher al-Muaiqly [1422-1423]",
+   "arabic": "ماهر المعيقلى - ١٤٢٢-١٤٢٣",
+   "path": "maher_almu3aiqly/year1422-1423/",
+   "section": 1
+  },
+  {
+   "id": 53,
+   "name": "Muhammad al-Luhaidan",
+   "arabic": "محمد اللحيدان",
+   "path": "muhammad_alhaidan/",
+   "section": 1
+  },
+  {
+   "id": 54,
+   "name": "AbdulBaset AbdulSamad [Warsh]",
+   "arabic": "عبد الباسط عبد الصمد - ورش",
+   "path": "abdulbaset_warsh/",
+   "section": 3
+  },
+  {
+   "id": 55,
+   "name": "Al-Hussayni Al-'Azazy (with Children)",
+   "arabic": "الحسيني العزازي مع اطفال",
+   "path": "alhusaynee_al3azazee_with_children/",
+   "section": 1
+  },
+  {
+   "id": 56,
+   "name": "Ibrahim Al-Jibreen [1426-1427]",
+   "arabic": "إبراهيم الجبرين - ١٤٢٦-١٤٢٧",
+   "path": "jibreen/jibreen_1426-1427/",
+   "section": 1
+  },
+  {
+   "id": 57,
+   "name": "AbdulBaset AbdulSamad with Ibrahim Walk [Saheeh Intl Translation]",
+   "arabic": "عبد الباسط عبد الصمد مع إبراهيم واق - ترجمة معاني القران الكريم باللغة النجليزية - صحيح الدولي",
+   "path": "abdulbasit_w_ibrahim_walk_si/",
+   "section": 4
+  },
+  {
+   "id": 58,
+   "name": "Mishari ibn Rashid al-`Afasy with Ibrahim Walk [Saheeh Intl Translation]",
+   "arabic": "مشارى راشد مع إبراهيم واق - ترجمة معاني القران الكريم باللغة النجليزية - صحيح الدولي",
+   "path": "mishaari_w_ibrahim_walk_si/",
+   "section": 4
+  },
+  {
+   "id": 59,
+   "name": "Makkah Taraweeh 1428",
+   "arabic": "تراويح مكة ١٤٢٨",
+   "path": "makkah_1428/",
+   "section": 2
+  },
+  {
+   "id": 60,
+   "name": "Abdur-Rashid Sufi [Soosi]",
+   "arabic": "عبد الرشيد صوفي - السوسي",
+   "path": "abdurrashid_sufi_soosi_rec/",
+   "section": 3
+  },
+  {
+   "id": 61,
+   "name": "Sadaqat `Ali",
+   "arabic": "صدقات علي",
+   "path": "sadaqat_ali/",
+   "section": 1
+  },
+  {
+   "id": 62,
+   "name": "Abdur-Rashid Sufi [Khalaf]",
+   "arabic": "عبد الرشيد صوفي - خلف",
+   "path": "abdurrashid_sufi_-_khalaf_3an_7amza_recitation/",
+   "section": 3
+  },
+  {
+   "id": 63,
+   "name": "Makkah Taraweeh 1424",
+   "arabic": "تراويح مكة ١٤٢٤",
+   "path": "makkah_1424/",
+   "section": 2
+  },
+  {
+   "id": 64,
+   "name": "Hamad Sinan",
+   "arabic": "حامد سنان",
+   "path": "hamad_sinan/",
+   "section": 1
+  },
+  {
+   "id": 65,
+   "name": "Maher al-Muaiqly",
+   "arabic": "ماهر المعيقلى",
+   "path": "maher_256/",
+   "section": 1
+  },
+  {
+   "id": 66,
+   "name": "Abdullah Basfar with Ibrahim Walk [Saheeh Intl Translation]",
+   "arabic": "عبد الله بصفر مع إبراهيم واق - ترجمة معاني القران الكريم باللغة النجليزية - صحيح الدولي",
+   "path": "abdullah_basfar_w_ibrahim_walk_si/",
+   "section": 4
+  },
+  {
+   "id": 67,
+   "name": "Sudais and Shuraym [Urdu Translation]",
+   "arabic": "السديس والشريم - ترجمة معاني القران الكريم باللغة الردية",
+   "path": "sudais_and_shuraim_with_urdu/",
+   "section": 4
+  },
+  {
+   "id": 68,
+   "name": "Abdur-Razaq bin Abtan al-Dulaimi [Mujawwad]",
+   "arabic": "عبد الرزاق بن عبطان الدليمي - مجود",
+   "path": "abdulrazaq_bin_abtan_al_dulaimi/",
+   "section": 1
+  },
+  {
+   "id": 69,
+   "name": "Abdullah Ali Jabir",
+   "arabic": "عبدالله علي جابر - ستديو",
+   "path": "abdullaah_alee_jaabir_studio/",
+   "section": 1
+  },
+  {
+   "id": 70,
+   "name": "Muhammad Abdul-Kareem",
+   "arabic": "محمد عبدالكريم",
+   "path": "muhammad_abdulkareem/",
+   "section": 1
+  },
+  {
+   "id": 71,
+   "name": "Mustafa al-`Azawi",
+   "arabic": "مصطفى العزاوى",
+   "path": "mustafa_al3azzawi/",
+   "section": 1
+  },
+  {
+   "id": 72,
+   "name": "Abdullah Khayat",
+   "arabic": "عبدالله خياط",
+   "path": "khayat/",
+   "section": 1
+  },
+  {
+   "id": 73,
+   "name": "Madinah Taraweeh 1428",
+   "arabic": "تراويح المدينة ١٤٢٨",
+   "path": "madinah_1428/",
+   "section": 2
+  },
+  {
+   "id": 74,
+   "name": "Dr. Shawqy Hamed [Murattal]",
+   "arabic": "الدكتور شوقي حامد - مرتل",
+   "path": "dr.shawqy_7amed/murattal/",
+   "section": 1
+  },
+  {
+   "id": 75,
+   "name": "Dr. Shawqy Hamed [Mujawwad]",
+   "arabic": "الدكتور شوقي حامد - مجود",
+   "path": "dr.shawqy_7amed/mujawwad/",
+   "section": 1
+  },
+  {
+   "id": 77,
+   "name": "Makkah Taraweeh 1429",
+   "arabic": "تراويح مكة ١٤٢٩",
+   "path": "makkah_1429/",
+   "section": 2
+  },
+  {
+   "id": 78,
+   "name": "Mahmoud Khalil Al-Husary [Doori]",
+   "arabic": "محمود خليل الحصري - دوري",
+   "path": "mahmood_khaleel_al-husaree_doori/",
+   "section": 3
+  },
+  {
+   "id": 79,
+   "name": "Muhammad Hassan",
+   "arabic": "محمد حسان",
+   "path": "mu7ammad_7assan/",
+   "section": 1
+  },
+  {
+   "id": 80,
+   "name": "Salah Al-Hashim",
+   "arabic": "صلح الهاشم",
+   "path": "salah_alhashim/",
+   "section": 1
+  },
+  {
+   "id": 81,
+   "name": "Adel Kalbani",
+   "arabic": null,
+   "path": "adel_kalbani/",
+   "section": 1
+  },
+  {
+   "id": 82,
+   "name": "Makkah Taraweeh 1430",
+   "arabic": null,
+   "path": "makkah_1430/",
+   "section": 2
+  },
+  {
+   "id": 83,
+   "name": "Makkah Taraweeh 1431",
+   "arabic": "تراويح مكة",
+   "path": "makkah_1431/",
+   "section": 2
+  },
+  {
+   "id": 84,
+   "name": "Madinah Taraweeh 1431",
+   "arabic": null,
+   "path": "madinah_1431/",
+   "section": 2
+  },
+  {
+   "id": 85,
+   "name": "Hatem Farid",
+   "arabic": "حاتم فريد",
+   "path": "hatem_farid/collection/",
+   "section": 1
+  },
+  {
+   "id": 86,
+   "name": "Hatem Farid - Taraweeh 1432",
+   "arabic": "حاتم فريد",
+   "path": "hatem_farid/taraweeh1432/",
+   "section": 1
+  },
+  {
+   "id": 87,
+   "name": "Hatem Farid - Taraweeh 1431",
+   "arabic": null,
+   "path": "hatem_farid/taraweeh1431/",
+   "section": 1
+  },
+  {
+   "id": 88,
+   "name": "Mostafa Ismaeel",
+   "arabic": "مصطفى إسماعيل",
+   "path": "mostafa_ismaeel/",
+   "section": 1
+  },
+  {
+   "id": 90,
+   "name": "Muhammad Sulaiman Patel",
+   "arabic": null,
+   "path": "muhammad_patel/",
+   "section": 1
+  },
+  {
+   "id": 91,
+   "name": "Mohammad Al-Tablawi",
+   "arabic": "محمد الطبلاوي",
+   "path": "mohammad_altablawi/",
+   "section": 1
+  },
+  {
+   "id": 92,
+   "name": "Mohammad Ismaeel Al-Muqaddim",
+   "arabic": null,
+   "path": "mohammad_ismaeel_almuqaddim/",
+   "section": 1
+  },
+  {
+   "id": 93,
+   "name": "Imad Zuhair Hafez",
+   "arabic": "عماد زهير حافظ",
+   "path": "imad_zuhair_hafez/",
+   "section": 1
+  },
+  {
+   "id": 94,
+   "name": "Makkah Taraweeh 1432",
+   "arabic": "تراويح مكة",
+   "path": "makkah_1432/",
+   "section": 2
+  },
+  {
+   "id": 95,
+   "name": "Mishari al-`Afasy - Taraweeh 1430",
+   "arabic": "مشاري بن راشد العفاسي",
+   "path": "mishaari_california/",
+   "section": 1
+  },
+  {
+   "id": 96,
+   "name": "Hatem Farid - Taraweeh 1433",
+   "arabic": "حاتم فريد",
+   "path": "hatem_farid/taraweeh1433/",
+   "section": 1
+  },
+  {
+   "id": 97,
+   "name": "Yasser ad-Dussary",
+   "arabic": null,
+   "path": "yasser_ad-dussary/",
+   "section": 1
+  },
+  {
+   "id": 98,
+   "name": "Makkah Taraweeh 1433",
+   "arabic": "تراويح مكة",
+   "path": "makkah_1433/",
+   "section": 2
+  },
+  {
+   "id": 99,
+   "name": "Madinah Taraweeh 1429",
+   "arabic": null,
+   "path": "madinah_1429/",
+   "section": 2
+  },
+  {
+   "id": 100,
+   "name": "Madinah Taraweeh 1430",
+   "arabic": null,
+   "path": "madinah_1430/",
+   "section": 2
+  },
+  {
+   "id": 101,
+   "name": "Madinah Taraweeh 1432",
+   "arabic": null,
+   "path": "madinah_1432/",
+   "section": 2
+  },
+  {
+   "id": 102,
+   "name": "Madinah Taraweeh 1433",
+   "arabic": null,
+   "path": "madinah_1433/",
+   "section": 2
+  },
+  {
+   "id": 103,
+   "name": "Ibrahim Al Akhdar",
+   "arabic": null,
+   "path": "ibrahim_al_akhdar/",
+   "section": 1
+  },
+  {
+   "id": 104,
+   "name": "Nasser Al Qatami",
+   "arabic": null,
+   "path": "nasser_bin_ali_alqatami/",
+   "section": 1
+  },
+  {
+   "id": 105,
+   "name": "Khalid Al Ghamdi",
+   "arabic": null,
+   "path": "khalid_alghamdi/",
+   "section": 1
+  },
+  {
+   "id": 106,
+   "name": "AbdulKareem Al Hazmi",
+   "arabic": null,
+   "path": "abdulkareem_al_hazmi/",
+   "section": 1
+  },
+  {
+   "id": 107,
+   "name": "Muhammad Ayyoob [Taraweeh]",
+   "arabic": null,
+   "path": "muhammad_ayyoob_hq/",
+   "section": 1
+  },
+  {
+   "id": 108,
+   "name": "Abdul-Mun'im Abdul-Mubdi'",
+   "arabic": null,
+   "path": "abdulmun3im_abdulmubdi2/",
+   "section": 1
+  },
+  {
+   "id": 109,
+   "name": "Abdur-Rashid Sufi",
+   "arabic": null,
+   "path": "abdurrashid_sufi/",
+   "section": 1
+  },
+  {
+   "id": 110,
+   "name": "Abdur-Rashid Sufi [Abi al-Haarith an al-Kasaa'ee]",
+   "arabic": null,
+   "path": "abdurrashid_sufi_abi_al7arith/",
+   "section": 3
+  },
+  {
+   "id": 111,
+   "name": "Abdur-Rashid Sufi [ad-Doori an Abi Amr]",
+   "arabic": null,
+   "path": "abdurrashid_sufi_doori/",
+   "section": 3
+  },
+  {
+   "id": 112,
+   "name": "Abdur-Rashid Sufi [Shu'bah an Asim]",
+   "arabic": null,
+   "path": "abdurrashid_sufi_shu3ba/",
+   "section": 3
+  },
+  {
+   "id": 113,
+   "name": "Ahmad al-Huthaify",
+   "arabic": null,
+   "path": "ahmad_alhuthayfi/",
+   "section": 1
+  },
+  {
+   "id": 114,
+   "name": "Ali al-Huthaify [Qaloon]",
+   "arabic": null,
+   "path": "huthayfi_qaloon/",
+   "section": 3
+  },
+  {
+   "id": 115,
+   "name": "Abu Bakr al-Shatri [Taraweeh]",
+   "arabic": null,
+   "path": "abu_bakr_ash-shatri_tarawee7/",
+   "section": 1
+  },
+  {
+   "id": 116,
+   "name": "Idrees Abkar",
+   "arabic": null,
+   "path": "idrees_abkar/",
+   "section": 1
+  },
+  {
+   "id": 117,
+   "name": "Bandar Baleela",
+   "arabic": null,
+   "path": "bandar_baleela/",
+   "section": 1
+  },
+  {
+   "id": 118,
+   "name": "Masjid Quba Taraweeh 1434",
+   "arabic": null,
+   "path": "masjid_quba_1434/",
+   "section": 1
+  },
+  {
+   "id": 119,
+   "name": "Muhammad Khaleel",
+   "arabic": null,
+   "path": "muhammad_khaleel/",
+   "section": 1
+  },
+  {
+   "id": 120,
+   "name": "Makkah Taraweeh 1434",
+   "arabic": null,
+   "path": "makkah_1434/",
+   "section": 2
+  },
+  {
+   "id": 121,
+   "name": "Muhammad al-Mehysni - Taraweeh 1435",
+   "arabic": null,
+   "path": "muhaisny_1435/",
+   "section": 1
+  },
+  {
+   "id": 122,
+   "name": "Mahmoud Khaleel Al-Husary",
+   "arabic": null,
+   "path": "mahmood_khaleel_al-husaree_iza3a/",
+   "section": 1
+  },
+  {
+   "id": 123,
+   "name": "Madinah Taraweeh 1435",
+   "arabic": null,
+   "path": "madinah_1435/",
+   "section": 2
+  },
+  {
+   "id": 124,
+   "name": "Abdullah Matroud",
+   "arabic": null,
+   "path": "abdullah_matroud/",
+   "section": 1
+  },
+  {
+   "id": 125,
+   "name": "AbdulWadood Haneef",
+   "arabic": null,
+   "path": "abdul_wadood_haneef_rare/",
+   "section": 1
+  },
+  {
+   "id": 126,
+   "name": "Ahmad Nauina",
+   "arabic": null,
+   "path": "ahmad_nauina/",
+   "section": 1
+  },
+  {
+   "id": 127,
+   "name": "Akram Al-Alaqmi",
+   "arabic": null,
+   "path": "akram_al_alaqmi/",
+   "section": 1
+  },
+  {
+   "id": 128,
+   "name": "Ali Hajjaj Alsouasi",
+   "arabic": null,
+   "path": "ali_hajjaj_alsouasi/",
+   "section": 1
+  },
+  {
+   "id": 129,
+   "name": "Mahmood Ali Al-Bana",
+   "arabic": null,
+   "path": "mahmood_ali_albana/",
+   "section": 1
+  },
+  {
+   "id": 130,
+   "name": "Wadee Hammadi Al Yamani",
+   "arabic": null,
+   "path": "wadee_hammadi_al-yamani/",
+   "section": 1
+  },
+  {
+   "id": 131,
+   "name": "Makkah Taraweeh 1435",
+   "arabic": null,
+   "path": "makkah_1435/",
+   "section": 2
+  },
+  {
+   "id": 132,
+   "name": "Makkah Taraweeh 1436",
+   "arabic": null,
+   "path": "makkah_1436/",
+   "section": 2
+  },
+  {
+   "id": 133,
+   "name": "Makkah Taraweeh 1437",
+   "arabic": null,
+   "path": "makkah_1437/",
+   "section": 2
+  },
+  {
+   "id": 135,
+   "name": "Asim Abdul Aleem",
+   "arabic": null,
+   "path": "asim_abdulaleem/",
+   "section": 1
+  },
+  {
+   "id": 136,
+   "name": "Abdallah Abdal",
+   "arabic": null,
+   "path": "abdallah_abdal/",
+   "section": 1
+  },
+  {
+   "id": 137,
+   "name": "Abdur-Rashid Sufi [Soosi, 2020]",
+   "arabic": "عبد الرشيد صوفي - السوسي",
+   "path": "abdurrashid_sufi_soosi_2020/",
+   "section": 3
+  },
+  {
+   "id": 138,
+   "name": "Adel Kalbani",
+   "arabic": null,
+   "path": "adel_kalbani_1437/",
+   "section": 1
+  },
+  {
+   "id": 139,
+   "name": "Hatem Farid - Taraweeh 1430",
+   "arabic": "حاتم فريد",
+   "path": "hatem_farid/taraweeh1430/",
+   "section": 1
+  },
+  {
+   "id": 140,
+   "name": "Hatem Farid - Taraweeh 1434",
+   "arabic": "حاتم فريد",
+   "path": "hatem_farid/taraweeh1434/",
+   "section": 1
+  },
+  {
+   "id": 141,
+   "name": "Mahmoud Khaleel Al-Husary (Muallam)",
+   "arabic": "محمود خليل الحصري (معلم)",
+   "path": "husary_muallim/",
+   "section": 1
+  },
+  {
+   "id": 142,
+   "name": "Mahmoud Khaleel Al-Husary (with Children)",
+   "arabic": "محمود خليل الحصري (المعلم للاطفال)",
+   "path": "husary_muallim_kids_repeat/",
+   "section": 1
+  },
+  {
+   "id": 143,
+   "name": "Madinah Taraweeh 1434",
+   "arabic": "تراويح المدينة ١٤٣٤",
+   "path": "madinah_1434/",
+   "section": 2
+  },
+  {
+   "id": 144,
+   "name": "Madinah Taraweeh 1436",
+   "arabic": "تراويح المدينة ١٤٣٦",
+   "path": "madinah_1436/",
+   "section": 2
+  },
+  {
+   "id": 145,
+   "name": "Madinah Taraweeh 1437",
+   "arabic": "تراويح المدينة ١٤٣٧",
+   "path": "madinah_1437/",
+   "section": 2
+  },
+  {
+   "id": 146,
+   "name": "Madinah Taraweeh 1439",
+   "arabic": "تراويح المدينة ١٤٣٩",
+   "path": "madinah_1439/",
+   "section": 2
+  },
+  {
+   "id": 147,
+   "name": "Madinah Taraweeh 1440",
+   "arabic": "تراويح المدينة ١٤٤٠",
+   "path": "madinah_1440/",
+   "section": 2
+  },
+  {
+   "id": 148,
+   "name": "Madinah Taraweeh 1441",
+   "arabic": "تراويح المدينة ١٤٤١",
+   "path": "madinah_1441/",
+   "section": 2
+  },
+  {
+   "id": 149,
+   "name": "Madinah Taraweeh 1442",
+   "arabic": "تراويح المدينة ١٤٤١",
+   "path": "madinah_1442/",
+   "section": 2
+  },
+  {
+   "id": 150,
+   "name": "Makkah Taraweeh 1438",
+   "arabic": "تراويح مكة ١٤٣٨",
+   "path": "makkah_1438/",
+   "section": 2
+  },
+  {
+   "id": 151,
+   "name": "Makkah Taraweeh 1439",
+   "arabic": "تراويح مكة ١٤٣٩",
+   "path": "makkah_1439/",
+   "section": 2
+  },
+  {
+   "id": 152,
+   "name": "Makkah Taraweeh 1440",
+   "arabic": "تراويح مكة ١٤٤٠",
+   "path": "makkah_1440/",
+   "section": 2
+  },
+  {
+   "id": 153,
+   "name": "Makkah Taraweeh 1441",
+   "arabic": "تراويح مكة ١٤٤١",
+   "path": "makkah_1441/",
+   "section": 2
+  },
+  {
+   "id": 154,
+   "name": "Makkah Taraweeh 1442",
+   "arabic": "تراويح مكة ١٤٤٢",
+   "path": "makkah_1442/",
+   "section": 2
+  },
+  {
+   "id": 155,
+   "name": "Noreen Siddiq [ad-Doori an Abi Amr]",
+   "arabic": "الشيخ نورين محمد صديق رواية الدوري عن ابي عامر",
+   "path": "noreen_siddiq/",
+   "section": 3
+  },
+  {
+   "id": 156,
+   "name": "Sa`ud ash-Shuraym [older recitation]",
+   "arabic": "سعود الشريم",
+   "path": "sa3ood_al-shuraym/older/",
+   "section": 1
+  },
+  {
+   "id": 157,
+   "name": "Sudais and Shuraym [older recitation]",
+   "arabic": "سعود الشريم",
+   "path": "sodais_and_shuraim/older/",
+   "section": 1
+  },
+  {
+   "id": 158,
+   "name": "Abdullah Ali Jabir",
+   "arabic": "عبدالله علي جابر",
+   "path": "ali_jaber/",
+   "section": 1
+  },
+  {
+   "id": 159,
+   "name": "Maher al-Muaiqly",
+   "arabic": "ماهر المعيقلى",
+   "path": "maher_almu3aiqly/year1440/",
+   "section": 1
+  },
+  {
+   "id": 160,
+   "name": "Bandar Baleela",
+   "arabic": null,
+   "path": "bandar_baleela/complete/",
+   "section": 1
+  },
+  {
+   "id": 161,
+   "name": "Khalifah Taniji",
+   "arabic": null,
+   "path": "khalifah_taniji/",
+   "section": 1
+  },
+  {
+   "id": 162,
+   "name": "Abdulrahman al-Shahat",
+   "arabic": null,
+   "path": "abdulrahman_al_shahat/",
+   "section": 1
+  },
+  {
+   "id": 163,
+   "name": "Abdulaziz bin Saleh al-Zahrani",
+   "arabic": null,
+   "path": "abdulaziz_bin_saleh_alzahrani/",
+   "section": 1
+  },
+  {
+   "id": 164,
+   "name": "Mahmoud Khaleel Al-Husary [Mujawwad]",
+   "arabic": null,
+   "path": "generated/husary_mujawwad/",
+   "section": 1
+  },
+  {
+   "id": 165,
+   "name": "Ibrahim Walk",
+   "arabic": null,
+   "path": "ibrahim_walk/",
+   "section": 4
+  },
+  {
+   "id": 166,
+   "name": "Alijon Qari",
+   "arabic": null,
+   "path": "alijon_qari/mp3/",
+   "section": 1
+  },
+  {
+   "id": 167,
+   "name": "Badr Al Turki",
+   "arabic": null,
+   "path": "badr_al_turki/mp3/",
+   "section": 1
+  },
+  {
+   "id": 168,
+   "name": "Raad Mohammad al-Kurdi",
+   "arabic": null,
+   "path": "raad_mohammad_al_kurdi/mp3/",
+   "section": 1
+  },
+  {
+   "id": 169,
+   "name": "Peshawa Qadir al-Kurdi",
+   "arabic": null,
+   "path": "peshawa_qadir_al-kurdi/mp3/",
+   "section": 1
+  },
+  {
+   "id": 170,
+   "name": "Farman Shawani",
+   "arabic": null,
+   "path": "farman_shawani/mp3/",
+   "section": 1
+  },
+  {
+   "id": 171,
+   "name": "Madinah Taraweeh 1443",
+   "arabic": null,
+   "path": "madinah_1443/mp3/",
+   "section": 2
+  },
+  {
+   "id": 172,
+   "name": "Madinah Taraweeh 1444",
+   "arabic": null,
+   "path": "madinah_1444/mp3/",
+   "section": 2
+  },
+  {
+   "id": 173,
+   "name": "Madinah Taraweeh 1445",
+   "arabic": null,
+   "path": "madinah_1445/mp3/",
+   "section": 2
+  },
+  {
+   "id": 174,
+   "name": "Madinah Taraweeh 1446",
+   "arabic": null,
+   "path": "madinah_1446/mp3/",
+   "section": 2
+  },
+  {
+   "id": 175,
+   "name": "Makkah Taraweeh 1443",
+   "arabic": null,
+   "path": "makkah_1443/mp3/",
+   "section": 2
+  },
+  {
+   "id": 176,
+   "name": "Makkah Taraweeh 1444",
+   "arabic": null,
+   "path": "makkah_1444/mp3/",
+   "section": 2
+  },
+  {
+   "id": 177,
+   "name": "Makkah Taraweeh 1445",
+   "arabic": null,
+   "path": "makkah_1445/mp3/",
+   "section": 2
+  },
+  {
+   "id": 178,
+   "name": "Makkah Taraweeh 1446",
+   "arabic": null,
+   "path": "makkah_1446/mp3/",
+   "section": 2
+  },
+  {
+   "id": 179,
+   "name": "Makkah Taraweeh 1447",
+   "arabic": null,
+   "path": "makkah_1447/mp3/",
+   "section": 2
+  },
+  {
+   "id": 180,
+   "name": "Madinah Taraweeh 1447",
+   "arabic": null,
+   "path": "madinah_1447/mp3/",
+   "section": 2
+  },
+  {
+   "id": 181,
+   "name": "Ahmad Tahoun",
+   "arabic": null,
+   "path": "ahmad_tahoun/mp3/",
+   "section": 1
+  }
+ ],
+ "pod": {
+  "Islam Sobhi": [
+   {
+    "title": "Islam Sobhi",
+    "author": "Quran Central",
+    "feed": "https://rss.qurancentral.com/islam-sobhi.rss",
+    "n_eps": 48,
+    "surahs": {
+     "2": [
+      "002 Al-Baqarah",
+      "https://podcasts.qurancentral.com/islam-sobhi/002.mp3"
+     ],
+     "12": [
+      "012 Yusuf",
+      "https://podcasts.qurancentral.com/islam-sobhi/012.mp3"
+     ],
+     "13": [
+      "013 Ar-Rad",
+      "https://podcasts.qurancentral.com/islam-sobhi/013.mp3"
+     ],
+     "14": [
+      "014 Ibrahim",
+      "https://podcasts.qurancentral.com/islam-sobhi/014.mp3"
+     ],
+     "15": [
+      "015 Al-Hijr",
+      "https://podcasts.qurancentral.com/islam-sobhi/015.mp3"
+     ],
+     "17": [
+      "017 Al-Isra",
+      "https://podcasts.qurancentral.com/islam-sobhi/017.mp3"
+     ],
+     "18": [
+      "018 Al-Kahf",
+      "https://podcasts.qurancentral.com/islam-sobhi/018.mp3"
+     ],
+     "19": [
+      "019 Maryam",
+      "https://podcasts.qurancentral.com/islam-sobhi/019.mp3"
+     ],
+     "29": [
+      "029 Al-Ankaboot",
+      "https://podcasts.qurancentral.com/islam-sobhi/029.mp3"
+     ],
+     "32": [
+      "032 As-Sajda",
+      "https://podcasts.qurancentral.com/islam-sobhi/032.mp3"
+     ],
+     "34": [
+      "034 Saba",
+      "https://podcasts.qurancentral.com/islam-sobhi/034.mp3"
+     ],
+     "35": [
+      "035 Fatir",
+      "https://podcasts.qurancentral.com/islam-sobhi/035.mp3"
+     ],
+     "36": [
+      "036 Ya-Seen",
+      "https://podcasts.qurancentral.com/islam-sobhi/036.mp3"
+     ],
+     "41": [
+      "041 Fussilat",
+      "https://podcasts.qurancentral.com/islam-sobhi/041.mp3"
+     ],
+     "42": [
+      "042 Ash-Shura",
+      "https://podcasts.qurancentral.com/islam-sobhi/042.mp3"
+     ],
+     "44": [
+      "044 Ad-Dukhan",
+      "https://podcasts.qurancentral.com/islam-sobhi/044.mp3"
+     ],
+     "46": [
+      "046 Al-Ahqaf",
+      "https://podcasts.qurancentral.com/islam-sobhi/046.mp3"
+     ],
+     "51": [
+      "051 Adh-Dhariyat",
+      "https://podcasts.qurancentral.com/islam-sobhi/051.mp3"
+     ],
+     "53": [
+      "053 An-Najm",
+      "https://podcasts.qurancentral.com/islam-sobhi/053.mp3"
+     ],
+     "55": [
+      "055 Ar-Rahman",
+      "https://podcasts.qurancentral.com/islam-sobhi/055.mp3"
+     ],
+     "56": [
+      "056 Al-Waqia",
+      "https://podcasts.qurancentral.com/islam-sobhi/056.mp3"
+     ],
+     "58": [
+      "058 Al-Mujadila",
+      "https://podcasts.qurancentral.com/islam-sobhi/058.mp3"
+     ],
+     "61": [
+      "061 As-Saff",
+      "https://podcasts.qurancentral.com/islam-sobhi/061.mp3"
+     ],
+     "63": [
+      "063 Al-Munafiqoon",
+      "https://podcasts.qurancentral.com/islam-sobhi/063.mp3"
+     ],
+     "64": [
+      "064 At-Taghabun",
+      "https://podcasts.qurancentral.com/islam-sobhi/064.mp3"
+     ],
+     "68": [
+      "068 Al-Qalam",
+      "https://podcasts.qurancentral.com/islam-sobhi/068.mp3"
+     ],
+     "70": [
+      "070 Al-Maarij",
+      "https://podcasts.qurancentral.com/islam-sobhi/070.mp3"
+     ],
+     "72": [
+      "072 Al-Jinn",
+      "https://podcasts.qurancentral.com/islam-sobhi/072.mp3"
+     ],
+     "73": [
+      "073 Al-Muzzammil",
+      "https://podcasts.qurancentral.com/islam-sobhi/073.mp3"
+     ],
+     "75": [
+      "075 Al-Qiyama",
+      "https://podcasts.qurancentral.com/islam-sobhi/075.mp3"
+     ],
+     "76": [
+      "076 Al-Insan",
+      "https://podcasts.qurancentral.com/islam-sobhi/076.mp3"
+     ],
+     "79": [
+      "079 An-Naziat",
+      "https://podcasts.qurancentral.com/islam-sobhi/079.mp3"
+     ],
+     "83": [
+      "083 Al-Mutaffifin",
+      "https://podcasts.qurancentral.com/islam-sobhi/083.mp3"
+     ],
+     "88": [
+      "088 Al-Ghashiya",
+      "https://podcasts.qurancentral.com/islam-sobhi/088.mp3"
+     ],
+     "89": [
+      "089 Al-Fajr",
+      "https://podcasts.qurancentral.com/islam-sobhi/089.mp3"
+     ],
+     "90": [
+      "090 Al-Balad",
+      "https://podcasts.qurancentral.com/islam-sobhi/090.mp3"
+     ],
+     "91": [
+      "091 Ash-Shams",
+      "https://podcasts.qurancentral.com/islam-sobhi/091.mp3"
+     ],
+     "92": [
+      "092 Al-Lail",
+      "https://podcasts.qurancentral.com/islam-sobhi/092.mp3"
+     ],
+     "93": [
+      "093 Ad-Dhuha",
+      "https://podcasts.qurancentral.com/islam-sobhi/093.mp3"
+     ],
+     "94": [
+      "094 Al-Inshirah",
+      "https://podcasts.qurancentral.com/islam-sobhi/094.mp3"
+     ],
+     "95": [
+      "095 At-Tin",
+      "https://podcasts.qurancentral.com/islam-sobhi/095.mp3"
+     ],
+     "98": [
+      "098 Al-Bayyina",
+      "https://podcasts.qurancentral.com/islam-sobhi/098.mp3"
+     ],
+     "99": [
+      "099 Az-Zalzala",
+      "https://podcasts.qurancentral.com/islam-sobhi/099.mp3"
+     ],
+     "100": [
+      "100 Al-Adiyat",
+      "https://podcasts.qurancentral.com/islam-sobhi/100.mp3"
+     ],
+     "101": [
+      "101 Al-Qaria",
+      "https://podcasts.qurancentral.com/islam-sobhi/101.mp3"
+     ],
+     "104": [
+      "104 Al-Humaza",
+      "https://podcasts.qurancentral.com/islam-sobhi/104.mp3"
+     ],
+     "105": [
+      "105 Al-Fil",
+      "https://podcasts.qurancentral.com/islam-sobhi/105.mp3"
+     ],
+     "107": [
+      "107 Al-Maun",
+      "https://podcasts.qurancentral.com/islam-sobhi/107.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Islam Sobhi - إسلام صبحي",
+    "author": "القرآن الكريم - The Noble Quran",
+    "feed": "https://storage.googleapis.com/cvsender/rss/rss_29.rss",
+    "n_eps": 114,
+    "surahs": {}
+   }
+  ],
+  "Abdulrahman Mossad": [
+   {
+    "title": "Abdul Rahman Mossad",
+    "author": "Quran Central",
+    "feed": "https://rss.qurancentral.com/abdul-rahman-mossad.rss",
+    "n_eps": 7,
+    "surahs": {
+     "10": [
+      "010 Yunus",
+      "https://podcasts.qurancentral.com/abdul-rahman-mossad/010.mp3"
+     ],
+     "23": [
+      "023 Al-Muminoon",
+      "https://podcasts.qurancentral.com/abdul-rahman-mossad/023.mp3"
+     ],
+     "29": [
+      "029 Al-Ankaboot",
+      "https://podcasts.qurancentral.com/abdul-rahman-mossad/029.mp3"
+     ],
+     "32": [
+      "032 As-Sajda",
+      "https://podcasts.qurancentral.com/abdul-rahman-mossad/032.mp3"
+     ],
+     "73": [
+      "073 Al-Muzzammil",
+      "https://podcasts.qurancentral.com/abdul-rahman-mossad/073.mp3"
+     ],
+     "100": [
+      "100 Al-Adiyat",
+      "https://podcasts.qurancentral.com/abdul-rahman-mossad/100.mp3"
+     ],
+     "107": [
+      "107 Al-Maun",
+      "https://podcasts.qurancentral.com/abdul-rahman-mossad/107.mp3"
+     ]
+    }
+   }
+  ],
+  "Hazza Al Balushi": [
+   {
+    "title": "Hazza Al Balushi",
+    "author": "Muslim Central",
+    "feed": "https://rss.qurancentral.com/hazza-al-balushi.rss",
+    "n_eps": 7,
+    "surahs": {
+     "52": [
+      "052 At-Tur",
+      "https://podcasts.qurancentral.com/hazza-al-balushi/hazza-al-balushi-qurancentral.com-052-at-tur-2019-07-04-04-49-33.mp3"
+     ],
+     "51": [
+      "051 Adh-Dhariyat",
+      "https://podcasts.qurancentral.com/hazza-al-balushi/hazza-al-balushi-qurancentral.com-051-adh-dhariyat-2019-07-04-04-49-16.mp3"
+     ],
+     "19": [
+      "019 Maryam",
+      "https://podcasts.qurancentral.com/hazza-al-balushi/hazza-al-balushi-qurancentral.com-019-maryam-2019-07-04-04-48-54.mp3"
+     ],
+     "15": [
+      "015 Al-Hijr",
+      "https://podcasts.qurancentral.com/hazza-al-balushi/hazza-al-balushi-qurancentral.com-015-al-hijr-2019-07-04-04-48-43.mp3"
+     ],
+     "14": [
+      "014 Ibrahim",
+      "https://podcasts.qurancentral.com/hazza-al-balushi/hazza-al-balushi-qurancentral.com-014-ibrahim-2019-07-04-04-48-32.mp3"
+     ],
+     "13": [
+      "013 Ar-Rad",
+      "https://podcasts.qurancentral.com/hazza-al-balushi/hazza-al-balushi-qurancentral.com-013-ar-rad-2019-07-04-04-48-10.mp3"
+     ],
+     "1": [
+      "001 Al-Fatihah",
+      "https://podcasts.qurancentral.com/hazza-al-balushi/hazza-al-balushi-qurancentral.com-001-al-fatihah-2019-07-04-04-43-03.mp3"
+     ]
+    }
+   },
+   {
+    "title": "القارئ هزاع البلوشي - رواية حفص عن عاصم -  Hazza Al-Balushi - Rewayat Hafs A'n Assem |",
+    "author": "موقع المكتبة الصوتية للقرآن الكريم",
+    "feed": "https://www.mp3quran.net/podcast/hazza.rss",
+    "n_eps": 75,
+    "surahs": {
+     "1": [
+      "001 - سورة الفاتحة",
+      "https://server11.mp3quran.net/hazza/001.mp3"
+     ],
+     "13": [
+      "013 - سورة الرعد",
+      "https://server11.mp3quran.net/hazza/013.mp3"
+     ],
+     "14": [
+      "014 - سورة إبراهيم",
+      "https://server11.mp3quran.net/hazza/014.mp3"
+     ],
+     "15": [
+      "015 - سورة الحجر",
+      "https://server11.mp3quran.net/hazza/015.mp3"
+     ],
+     "18": [
+      "018 - سورة الكهف",
+      "https://server11.mp3quran.net/hazza/018.mp3"
+     ],
+     "19": [
+      "019 - سورة مريم",
+      "https://server11.mp3quran.net/hazza/019.mp3"
+     ],
+     "25": [
+      "025 - سورة الفرقان",
+      "http://server11.mp3quran.net/hazza/025.mp3"
+     ],
+     "29": [
+      "029 - سورة العنكبوت",
+      "http://server11.mp3quran.net/hazza/029.mp3"
+     ],
+     "30": [
+      "030 - سورة الرّوم",
+      "http://server11.mp3quran.net/hazza/030.mp3"
+     ],
+     "31": [
+      "031 - سورة لقمان",
+      "https://server11.mp3quran.net/hazza/031.mp3"
+     ],
+     "36": [
+      "036 - سورة يس",
+      "https://server11.mp3quran.net/hazza/036.mp3"
+     ],
+     "37": [
+      "037 - سورة الصافات",
+      "https://server11.mp3quran.net/hazza/037.mp3"
+     ],
+     "38": [
+      "038 - سورة ص",
+      "https://server11.mp3quran.net/hazza/038.mp3"
+     ],
+     "39": [
+      "039 - سورة الزمر",
+      "http://server11.mp3quran.net/hazza/039.mp3"
+     ],
+     "40": [
+      "040 - سورة غافر",
+      "http://server11.mp3quran.net/hazza/040.mp3"
+     ],
+     "42": [
+      "042 - سورة الشورى",
+      "https://server11.mp3quran.net/hazza/042.mp3"
+     ],
+     "44": [
+      "044 - سورة الدّخان",
+      "https://server11.mp3quran.net/hazza/044.mp3"
+     ],
+     "47": [
+      "047 - سورة محمد",
+      "https://server11.mp3quran.net/hazza/047.mp3"
+     ],
+     "49": [
+      "049 - سورة الحجرات",
+      "https://server11.mp3quran.net/hazza/049.mp3"
+     ],
+     "50": [
+      "050 - سورة ق",
+      "https://server11.mp3quran.net/hazza/050.mp3"
+     ],
+     "51": [
+      "051 - سورة الذاريات",
+      "https://server11.mp3quran.net/hazza/051.mp3"
+     ],
+     "52": [
+      "052 - سورة الطور",
+      "https://server11.mp3quran.net/hazza/052.mp3"
+     ],
+     "53": [
+      "053 - سورة النجم",
+      "https://server11.mp3quran.net/hazza/053.mp3"
+     ],
+     "54": [
+      "054 - سورة القمر",
+      "https://server11.mp3quran.net/hazza/054.mp3"
+     ],
+     "55": [
+      "055 - سورة الرحمن",
+      "https://server11.mp3quran.net/hazza/055.mp3"
+     ],
+     "56": [
+      "056 - سورة الواقعة",
+      "https://server11.mp3quran.net/hazza/056.mp3"
+     ],
+     "57": [
+      "057 - سورة الحديد",
+      "https://server11.mp3quran.net/hazza/057.mp3"
+     ],
+     "67": [
+      "067 - سورة الملك",
+      "https://server11.mp3quran.net/hazza/067.mp3"
+     ],
+     "68": [
+      "068 - سورة القلم",
+      "https://server11.mp3quran.net/hazza/068.mp3"
+     ],
+     "69": [
+      "069 - سورة الحاقة",
+      "https://server11.mp3quran.net/hazza/069.mp3"
+     ],
+     "70": [
+      "070 - سورة المعارج",
+      "https://server11.mp3quran.net/hazza/070.mp3"
+     ],
+     "71": [
+      "071 - سورة نوح",
+      "https://server11.mp3quran.net/hazza/071.mp3"
+     ],
+     "72": [
+      "072 - سورة الجن",
+      "https://server11.mp3quran.net/hazza/072.mp3"
+     ],
+     "73": [
+      "073 - سورة المزّمّل",
+      "https://server11.mp3quran.net/hazza/073.mp3"
+     ],
+     "74": [
+      "074 - سورة المدّثر",
+      "https://server11.mp3quran.net/hazza/074.mp3"
+     ],
+     "75": [
+      "075 - سورة القيامة",
+      "https://server11.mp3quran.net/hazza/075.mp3"
+     ],
+     "76": [
+      "076 - سورة الإنسان",
+      "https://server11.mp3quran.net/hazza/076.mp3"
+     ],
+     "77": [
+      "077 - سورة المرسلات",
+      "https://server11.mp3quran.net/hazza/077.mp3"
+     ],
+     "78": [
+      "078 - سورة النبأ",
+      "https://server11.mp3quran.net/hazza/078.mp3"
+     ],
+     "79": [
+      "079 - سورة النازعات",
+      "https://server11.mp3quran.net/hazza/079.mp3"
+     ],
+     "80": [
+      "080 - سورة عبس",
+      "https://server11.mp3quran.net/hazza/080.mp3"
+     ],
+     "81": [
+      "081 - سورة التكوير",
+      "https://server11.mp3quran.net/hazza/081.mp3"
+     ],
+     "82": [
+      "082 - سورة الإنفطار",
+      "https://server11.mp3quran.net/hazza/082.mp3"
+     ],
+     "83": [
+      "083 - سورة المطفّفين",
+      "https://server11.mp3quran.net/hazza/083.mp3"
+     ],
+     "84": [
+      "084 - سورة الإنشقاق",
+      "https://server11.mp3quran.net/hazza/084.mp3"
+     ],
+     "85": [
+      "085 - سورة البروج",
+      "https://server11.mp3quran.net/hazza/085.mp3"
+     ],
+     "86": [
+      "086 - سورة الطارق",
+      "https://server11.mp3quran.net/hazza/086.mp3"
+     ],
+     "87": [
+      "087 - سورة الأعلى",
+      "https://server11.mp3quran.net/hazza/087.mp3"
+     ],
+     "88": [
+      "088 - سورة الغاشية",
+      "https://server11.mp3quran.net/hazza/088.mp3"
+     ],
+     "89": [
+      "089 - سورة الفجر",
+      "https://server11.mp3quran.net/hazza/089.mp3"
+     ],
+     "90": [
+      "090 - سورة البلد",
+      "https://server11.mp3quran.net/hazza/090.mp3"
+     ],
+     "91": [
+      "091 - سورة الشمس",
+      "https://server11.mp3quran.net/hazza/091.mp3"
+     ],
+     "92": [
+      "092 - سورة الليل",
+      "https://server11.mp3quran.net/hazza/092.mp3"
+     ],
+     "93": [
+      "093 - سورة الضحى",
+      "https://server11.mp3quran.net/hazza/093.mp3"
+     ],
+     "94": [
+      "094 - سورة الشرح",
+      "https://server11.mp3quran.net/hazza/094.mp3"
+     ],
+     "95": [
+      "095 - سورة التين",
+      "https://server11.mp3quran.net/hazza/095.mp3"
+     ],
+     "96": [
+      "096 - سورة العلق",
+      "https://server11.mp3quran.net/hazza/096.mp3"
+     ],
+     "97": [
+      "097 - سورة القدر",
+      "https://server11.mp3quran.net/hazza/097.mp3"
+     ],
+     "98": [
+      "098 - سورة البينة",
+      "https://server11.mp3quran.net/hazza/098.mp3"
+     ],
+     "99": [
+      "099 - سورة الزلزلة",
+      "https://server11.mp3quran.net/hazza/099.mp3"
+     ],
+     "100": [
+      "100 - سورة العاديات",
+      "https://server11.mp3quran.net/hazza/100.mp3"
+     ],
+     "101": [
+      "101 - سورة القارعة",
+      "https://server11.mp3quran.net/hazza/101.mp3"
+     ],
+     "102": [
+      "102 - سورة التكاثر",
+      "https://server11.mp3quran.net/hazza/102.mp3"
+     ],
+     "103": [
+      "103 - سورة العصر",
+      "https://server11.mp3quran.net/hazza/103.mp3"
+     ],
+     "104": [
+      "104 - سورة الهمزة",
+      "https://server11.mp3quran.net/hazza/104.mp3"
+     ],
+     "105": [
+      "105 - سورة الفيل",
+      "https://server11.mp3quran.net/hazza/105.mp3"
+     ],
+     "106": [
+      "106 - سورة قريش",
+      "https://server11.mp3quran.net/hazza/106.mp3"
+     ],
+     "107": [
+      "107 - سورة الماعون",
+      "https://server11.mp3quran.net/hazza/107.mp3"
+     ],
+     "108": [
+      "108 - سورة الكوثر",
+      "https://server11.mp3quran.net/hazza/108.mp3"
+     ],
+     "109": [
+      "109 - سورة الكافرون",
+      "https://server11.mp3quran.net/hazza/109.mp3"
+     ],
+     "110": [
+      "110 - سورة النصر",
+      "https://server11.mp3quran.net/hazza/110.mp3"
+     ],
+     "111": [
+      "111 - سورة المسد",
+      "https://server11.mp3quran.net/hazza/111.mp3"
+     ],
+     "112": [
+      "112 - سورة الإخلاص",
+      "https://server11.mp3quran.net/hazza/112.mp3"
+     ],
+     "113": [
+      "113 - سورة الفلق",
+      "https://server11.mp3quran.net/hazza/113.mp3"
+     ],
+     "114": [
+      "114 - سورة النّاس",
+      "https://server11.mp3quran.net/hazza/114.mp3"
+     ]
+    }
+   }
+  ],
+  "Omar Hisham Al Arabi": [
+   {
+    "title": "Omar Hisham Al Arabi",
+    "author": "Muslim Central",
+    "feed": "https://rss.qurancentral.com/omar-hisham-al-arabi.rss",
+    "n_eps": 40,
+    "surahs": {
+     "12": [
+      "012 Yusuf",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-012-yusuf-2021-11-10-09-37-51.mp3"
+     ],
+     "17": [
+      "017 Al-Isra",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-017-al-isra-2019-07-08-07-47-01.mp3"
+     ],
+     "18": [
+      "018 Al-Kahf",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-018-al-kahf-2021-11-10-09-38-52.mp3"
+     ],
+     "20": [
+      "020 Ta-Ha",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-020-ta-ha-2021-11-10-09-39-14.mp3"
+     ],
+     "25": [
+      "025 Al-Furqan",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-025-al-furqan-2019-07-08-07-43-57.mp3"
+     ],
+     "32": [
+      "032 As-Sajda",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-032-as-sajda-2021-11-10-09-39-36.mp3"
+     ],
+     "36": [
+      "036 Ya-Seen",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-036-ya-seen-2019-07-08-08-43-59.mp3"
+     ],
+     "40": [
+      "040 Ghafir",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-040-ghafir-2019-07-08-08-43-12.mp3"
+     ],
+     "44": [
+      "044 Ad-Dukhan",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-044-ad-dukhan-2021-11-10-09-40-13.mp3"
+     ],
+     "46": [
+      "046 Al-Ahqaf",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-046-al-ahqaf-2021-11-10-09-40-31.mp3"
+     ],
+     "53": [
+      "053 An-Najm",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-053-an-najm-2019-07-08-08-46-46.mp3"
+     ],
+     "55": [
+      "055 Ar-Rahman",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-055-ar-rahman-2021-11-10-09-40-46.mp3"
+     ],
+     "56": [
+      "056 Al-Waqia",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-056-al-waqia-2021-11-10-09-41-04.mp3"
+     ],
+     "61": [
+      "061 As-Saff",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-061-as-saff-2019-07-08-08-35-26.mp3"
+     ],
+     "59": [
+      "059 Al-Hashr",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-059-al-hashr-2021-11-10-09-41-29.mp3"
+     ],
+     "63": [
+      "063 Al-Munafiqoon",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-063-al-munafiqoon-2019-07-08-08-04-31.mp3"
+     ],
+     "67": [
+      "067 Al-Mulk",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-067-al-mulk-2021-11-10-09-41-46.mp3"
+     ],
+     "72": [
+      "072 Al-Jinn",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-072-al-jinn-2019-07-08-07-47-54.mp3"
+     ],
+     "73": [
+      "073 Al-Muzzammil",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-073-al-muzzammil-2021-11-10-09-42-06.mp3"
+     ],
+     "75": [
+      "075 Al-Qiyama",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-075-al-qiyama-2019-07-08-07-38-55.mp3"
+     ],
+     "76": [
+      "076 Al-Insan",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-076-al-insan-2021-11-10-09-42-32.mp3"
+     ],
+     "78": [
+      "078 An-Naba",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-078-an-naba-2021-11-10-09-42-49.mp3"
+     ],
+     "79": [
+      "079 An-Naziat",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-079-an-naziat-2019-07-08-08-48-50.mp3"
+     ],
+     "80": [
+      "080 Abasa",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-080-abasa-2019-07-08-07-40-10.mp3"
+     ],
+     "86": [
+      "086 At-Tariq",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-086-at-tariq-2019-07-08-08-35-58.mp3"
+     ],
+     "89": [
+      "089 Al-Fajr",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-089-al-fajr-2019-07-08-08-48-34.mp3"
+     ],
+     "90": [
+      "090 Al-Balad",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-090-al-balad-2019-07-08-08-33-37.mp3"
+     ],
+     "91": [
+      "091 Ash-Shams",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-091-ash-shams-2021-11-10-09-43-09.mp3"
+     ],
+     "92": [
+      "092 Al-Lail",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-092-al-lail-2021-11-10-09-43-22.mp3"
+     ],
+     "99": [
+      "099 Az-Zalzala",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-099-az-zalzala-2019-07-08-08-36-23.mp3"
+     ],
+     "100": [
+      "100 Al-Adiyat",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-100-al-adiyat-2019-07-08-07-35-43.mp3"
+     ],
+     "101": [
+      "101 Al-Qaria",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-101-al-qaria-2019-07-08-08-45-56.mp3"
+     ],
+     "102": [
+      "102 At-Takathur",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-102-at-takathur-2019-07-08-08-47-12.mp3"
+     ],
+     "103": [
+      "103 Al-Asr",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-103-al-asr-2019-07-08-07-42-47.mp3"
+     ],
+     "105": [
+      "105 Al-Fil",
+      "https://podcasts.qurancentral.com/omar-hisham-al-arabi/omar-hisham-al-arabi-qurancentral.com-105-al-fil-2019-07-08-07-43-05.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Quran For Lifeline",
+    "author": "Quran For Lifeline",
+    "feed": "https://anchor.fm/s/48cb07f8/podcast/rss",
+    "n_eps": 34,
+    "surahs": {}
+   }
+  ],
+  "Abdullah Humaid": [
+   {
+    "title": "Vibes of Qur’an",
+    "author": "Its Faa’",
+    "feed": "https://anchor.fm/s/18a8c718/podcast/rss",
+    "n_eps": 23,
+    "surahs": {}
+   },
+   {
+    "title": "Equestrian Sport UAE Podcast",
+    "author": "weareTeamUAE",
+    "feed": "https://anchor.fm/s/5569675c/podcast/rss",
+    "n_eps": 8,
+    "surahs": {}
+   },
+   {
+    "title": "Life Beats",
+    "author": "Pulse 95 Radio",
+    "feed": "https://feeds.soundcloud.com/users/soundcloud:users:518459733/sounds.rss",
+    "n_eps": 6,
+    "surahs": {}
+   },
+   {
+    "title": "The Quran Show",
+    "author": "Dr Amir Ahmad",
+    "feed": "https://www.spreaker.com/show/4162296/episodes/feed",
+    "n_eps": 61,
+    "surahs": {}
+   },
+   {
+    "title": "NYUAD Institute",
+    "author": "NYUAD Institute",
+    "feed": "https://feeds.soundcloud.com/users/soundcloud:users:268438826/sounds.rss",
+    "n_eps": 376,
+    "surahs": {}
+   },
+   {
+    "title": "English Hadith Podcast (Sahih Bukhari, Sahih Muslim, Jami At Tirmidhi, and more)",
+    "author": "QNS Academy",
+    "feed": "https://anchor.fm/s/887c8ffc/podcast/rss",
+    "n_eps": 202,
+    "surahs": {
+     "46": [
+      "46 Jami At Tirmidhi The Book on Virtues ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48917291/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F76397229-1994-417c-e165-a9e0df57f399.mp3"
+     ],
+     "45": [
+      "45 Jami At Tirmidhi The Book on Supplica",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48917138/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F09a59721-1615-42f5-ab03-66254dc03e6d.mp3"
+     ],
+     "44": [
+      "44 Jami At Tirmidhi The Book of Tafseer ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916762/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F8fc76e1d-06ff-620b-824e-655397d7c292.mp3"
+     ],
+     "43": [
+      "43 Jami At Tirmidhi The Book on Recitati",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916717/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F56260407-85c7-e6ed-d637-6677c4e82c1c.mp3"
+     ],
+     "42": [
+      "42 Jami At Tirmidhi The Book on The Virt",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916592/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F49c9943e-db00-1610-bda2-d68ce75f180f.mp3"
+     ],
+     "41": [
+      "41 Jami At Tirmidhi The Book on Manners ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916489/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F629e0775-07ef-d476-06da-61b257c3d91a.mp3"
+     ],
+     "40": [
+      "40 Jami At Tirmidhi The Book on Seeking ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916437/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F242efa8c-a7b6-0955-9c87-bc5da0850486.mp3"
+     ],
+     "39": [
+      "39 Jami At Tirmidhi The Book on Knowledg",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916384/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F23836e68-2562-55c4-f568-a5f438e6eaa4.mp3"
+     ],
+     "38": [
+      "38 Jami At Tirmidhi The Book on Faith ha",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916334/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fe3687ebf-5023-5bb0-2350-3120d0783036.mp3"
+     ],
+     "37": [
+      "37 Jami At Tirmidhi The Book on the Desc",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Ff2c78f0c-3df0-1184-bcb9-483cf6a35421.mp3"
+     ],
+     "36": [
+      "36 Jami At Tirmidhi The Book on the desc",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916202/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F589be443-641a-5978-c016-7a6046c1a583.mp3"
+     ],
+     "35": [
+      "35 Jami At Tirmidhi The Book on descript",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916115/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fb1e12b71-85f8-a18f-338c-e9df2e18ba6a.mp3"
+     ],
+     "34": [
+      "34 Jami At Tirmidhi The Book On Zuhd (no",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48916020/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fc8b5a6c7-91d4-dc33-2c55-b79aa9056f17.mp3"
+     ],
+     "33": [
+      "33 Jami At Tirmidhi The Book On Witnesse",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48915907/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F538f9789-adb5-1bf4-db29-8c0029624e3f.mp3"
+     ],
+     "32": [
+      "32 Jami At Tirmidhi The Book On Dreams h",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48915829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F2942efd0-6188-6650-6936-4f947da0b519.mp3"
+     ],
+     "31": [
+      "31 Jami At Tirmidhi The Book on Al-Fitan",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48915685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F6e8a5be1-b515-9349-83f4-2ef188b0dd56.mp3"
+     ],
+     "30": [
+      "30 Jami At Tirmidhi The Book on Al-Qadar",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48915467/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fecf298d5-d3c7-3f1b-a8db-1b69a0aa1b8a.mp3"
+     ],
+     "29": [
+      "29 Jami At Tirmidhi The Book on Wala' An",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48915372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F340aad7b-a4b9-9ff5-dc09-29625f727f08.mp3"
+     ],
+     "28": [
+      "28 Jami At Tirmidhi The Book on Wasaya (",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F7d54f112-285e-4c04-cdb6-ff9d557a9335.mp3"
+     ],
+     "27": [
+      "27 Jami At Tirmidhi The Book on Inherita",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914400/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F24b6f582-81d5-9de8-81ca-a103b9612e74.mp3"
+     ],
+     "26": [
+      "26 Jami At Tirmidhi The Book on Medicine",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914330/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F5a0f9e95-a9f6-b839-779c-77f87a277675.mp3"
+     ],
+     "25": [
+      "25 Jami At Tirmi The Book on Righteousne",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914260/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fcdeb1589-77e4-57b0-ac9d-dc9001bd9cbe.mp3"
+     ],
+     "24": [
+      "24 Jami At Tirmidhi The Book on Drinks h",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914204/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F31ccb5ff-ae63-aca5-2bb9-12faba24d933.mp3"
+     ],
+     "23": [
+      "23 Jami At Tirmidhi The Book on Food had",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914153/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fa46d9ca9-b093-d306-2454-c01042e611af.mp3"
+     ],
+     "22": [
+      "22 Jami At Tirmidhi The Book on Clothing",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F62a0fa3d-0200-1a9b-0294-d338ef546684.mp3"
+     ],
+     "21": [
+      "21 Jami At Tirmidhi The Book on Jihad (s",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48914017/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F357f05ce-6120-50f8-dcc8-c5cc89db85e0.mp3"
+     ],
+     "20": [
+      "20 Jami At Tirmidhi The Book on Virtues ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913781/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F4ba5bb8c-1f26-9c57-27cf-7678f1ed2b63.mp3"
+     ],
+     "19": [
+      "19 Jami At Tirmidhi The Book on Military",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913721/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F4e67054c-414d-3552-25e3-f77ccd3f372c.mp3"
+     ],
+     "18": [
+      "18 Jami At Tirmidhi The Book on Vows and",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913648/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F078948f5-4ad6-66a8-dd31-094be71699af.mp3"
+     ],
+     "17": [
+      "17 Jami At Tirmidhi The Book on Sacrific",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913609/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F9be92bce-6750-48f9-a4c1-bf3536a38df2.mp3"
+     ],
+     "16": [
+      "16 Jami At Tirmidhi The Book on Hunting ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F373196ef-c886-5a5d-3343-1fd0876dc883.mp3"
+     ],
+     "15": [
+      "15 Jami At Tirmidhi The Book on Legal Pu",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913448/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F3f5f3b69-4c78-fc82-7599-ecad4ebd82b8.mp3"
+     ],
+     "14": [
+      "14 Jami At Tirmidhi The Book on Blood Mo",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913389/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fbba266c7-10c2-735b-1a8f-8f1a6b2a2500.mp3"
+     ],
+     "13": [
+      "13 Jami At Tirmidhi The Book On Judgemen",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fff7b3602-c50f-5279-ce3f-545c1520883a.mp3"
+     ],
+     "12": [
+      "12 Jami At Tirmidhi Book The Book on Bus",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48913228/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Ffc6b5450-07ca-0384-02d3-dae7e162c6d9.mp3"
+     ],
+     "11": [
+      "11 Jami At Tirmidhi Book The Book on Div",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48892589/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fb1ee3755-70e8-8d89-f967-90f463736360.mp3"
+     ],
+     "10": [
+      "10 Jami At Tirmidhi Book The Book on Suc",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48892545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Ff802fc02-4495-ce74-0a09-161c76265356.mp3"
+     ],
+     "9": [
+      "9 Jami At Tirmidhi Book The Book on Marr",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48892522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F76daa366-bd94-be4c-71fa-f5287527e1df.mp3"
+     ],
+     "8": [
+      "8 Jami At Tirmidhi Book The Book on Jana",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48892428/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F4f022c4e-885a-d417-335a-6ad596daeaf2.mp3"
+     ],
+     "7": [
+      "7 Jami At Tirmidhi Book The Book on Hajj",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48892372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fe1af0ba6-a472-4f33-4a79-8e35ba3d48a6.mp3"
+     ],
+     "6": [
+      "6 Jami At Tirmidhi The Book on Fasting h",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48892296/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F39cc8eb6-59ac-f5c9-8ca5-b426c3be43a3.mp3"
+     ],
+     "5": [
+      "5 Jami At Tirmidhi The Book on Zakat had",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48891949/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fec009384-c245-78ed-7355-81be3f41f3d0.mp3"
+     ],
+     "4": [
+      "4 Jami At Tirmidhi The Book on al-jumuah",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48891838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F4ff59c87-2a96-6a38-8c13-b923404b50e3.mp3"
+     ],
+     "3": [
+      "3 Jami At Tirmidhi The Book on Al-Witr h",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48891817/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fc10bc47d-8017-4940-b5b1-2cd36655c73a.mp3"
+     ],
+     "2": [
+      "2 Jami At Tirmidhi The Book on Salat (Pr",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48891669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2F8149e6c3-be01-5bbc-9e0d-11e0facdf47d.mp3"
+     ],
+     "1": [
+      "1 Jami At Tirmidhi The Book on Purificat",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48891582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-11%2Fd651739b-101a-773a-4ab7-bd110ffc0cc5.mp3"
+     ],
+     "54": [
+      "54 Sahih Muslim The Book Of Tafsir (Expl",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868846/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F5682ff11-881f-4fa2-6f96-fcc943d1ef4d.mp3"
+     ],
+     "53": [
+      "53 Sahih Muslim The Book Of Asceticism (",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868792/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fd7696d59-d32b-b7a8-9820-dfcce246d062.mp3"
+     ],
+     "52": [
+      "52 Sahih Muslim The Book Of Tribulations",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868729/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F7d917aec-d08e-90ec-abcb-2f9fe95dcb1f.mp3"
+     ],
+     "51": [
+      "51 Sahih Muslim The Book Of Paradise & D",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F1fe1638e-c43a-22b1-7ce8-2d6767bcfa14.mp3"
+     ],
+     "50": [
+      "50 Sahih Muslim The Attributes Of The Hy",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868600/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F46c4ef2a-9d39-bc19-5c7a-3838cf9675e5.mp3"
+     ],
+     "49": [
+      "49 Sahih Muslim The Book Of Repentance H",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868539/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F0fd62eef-5744-28f0-01b9-4903a1db515e.mp3"
+     ],
+     "48": [
+      "48 Sahih Muslim the book of Remembrance,",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868486/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F33b8febb-c4d8-66a2-87b1-2ecfd7542966.mp3"
+     ],
+     "47": [
+      "47 Sahih Muslim The Book Of Knowledge Ha",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48868433/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F14e7ccd2-31b3-3294-ee21-a5285afab4e9.mp3"
+     ],
+     "97": [
+      "97 Sahih Bukhari The Book Of Islamic Mon",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48850573/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Ff055a7b1-0b79-813b-0da6-869baa9e85c5.mp3"
+     ],
+     "96": [
+      "96 Sahih Bukhari The Book Of Holding Fas",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48850319/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F205e5de9-c757-8f17-384a-0670e1fcaa64.mp3"
+     ],
+     "95": [
+      "95 Sahih Bukhari The Book Of The Informa",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48850203/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F0054dde6-341e-2fbd-3f10-50082a3e02bf.mp3"
+     ],
+     "94": [
+      "94 Sahih Bukhari The Book Of Wishes Hadi",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48850013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fb48c26af-7f98-87ea-061d-addf90bfab03.mp3"
+     ],
+     "93": [
+      "93 Sahih Bukhari The Book Of Judgments (",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F109a115f-d31a-7083-e42d-c11db1da47d3.mp3"
+     ],
+     "92": [
+      "92 Sahih Bukhari The Book Of Fitan (Tria",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F429bc521-0def-6c4d-3144-04b198212eca.mp3"
+     ],
+     "91": [
+      "91 Sahih Bukhari The Book Of the Interpr",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fc2420c46-0cc5-b8fc-ee92-0104d1190df7.mp3"
+     ],
+     "90": [
+      "90 Sahih Bukhari The Book Of Tricks Hadi",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F2ebca093-51c3-7155-63d8-7858ee9f76f8.mp3"
+     ],
+     "89": [
+      "89 Sahih Bukhari The Book Of Al-Ikrah (C",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849360/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F7703ee38-f53a-cbb4-1df6-97d2cf36ee67.mp3"
+     ],
+     "88": [
+      "88 Sahih Bukhari The Book Of Obliging th",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849257/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fe9f7fa63-eb13-6fb9-9628-5050a9a008d4.mp3"
+     ],
+     "87": [
+      "87 Sahih Bukhari The Book Of Blood Money",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849181/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Ff89ebd12-5ca6-da58-639c-67bf51f114f4.mp3"
+     ],
+     "86": [
+      "86 Sahih Bukhari The Book Of Limits and ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48849022/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fbcda6264-ebb1-cf73-efc4-90731e1c7ff1.mp3"
+     ],
+     "85": [
+      "85 Sahih Bukhari The Book Of Laws of Inh",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48848588/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F94aa21c3-af58-b6f9-7b23-6aebbd572fb7.mp3"
+     ],
+     "84": [
+      "84 Sahih Bukhari The Book Of Expiation o",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48848469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fa15ca40f-7096-dbc5-87b0-8659ca0f4d73.mp3"
+     ],
+     "83": [
+      "83 Sahih Bukhari The Book Of Oaths and V",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48848235/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F121e785f-5a53-2585-b98e-697d74cb02f1.mp3"
+     ],
+     "82": [
+      "82 Sahih Bukhari The Book Of Divine Preo",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48848167/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F59356a9b-2c86-8497-65d9-2b3f0c07c973.mp3"
+     ],
+     "81": [
+      "81 Sahih Bukhari The Book Of Softening o",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847941/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Ff7c59126-581d-a0fe-9d2c-b75df35a65ac.mp3"
+     ],
+     "80": [
+      "80 Sahih Bukhari The Book Of Invocations",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847779/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fbbbc8ec9-b2ba-1539-6f19-f555f95b0a53.mp3"
+     ],
+     "79": [
+      "79 Sahih Bukhari The Book Of asking perm",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fadc7d689-2a89-e6d8-3fd2-3a61cb81eb04.mp3"
+     ],
+     "78": [
+      "78 Sahih Bukhari The Book Of Good Manner",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847452/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F966cddea-9878-b591-1b35-a3a49f445080.mp3"
+     ],
+     "77": [
+      "77 Sahih Bukhari The Book Of Dress Hadit",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F7d81922c-4d96-fd1c-89c7-a60d869525a8.mp3"
+     ],
+     "76": [
+      "76 Sahih Bukhari The Book Of Medicine Ha",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847231/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F3591c834-fb7b-e48a-4600-aea57db1a305.mp3"
+     ],
+     "75": [
+      "75 Sahih Bukhari The Book Of Patients Ha",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847113/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F41f9f293-998f-811b-e6ab-a67a733170c0.mp3"
+     ],
+     "74": [
+      "74 Sahih Bukhari The Book Of Drinks Hadi",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48847025/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F917ec92f-67f9-36d7-6940-c35e7cfa9efd.mp3"
+     ],
+     "73": [
+      "73 Sahih Bukhari The Book Of Sacrifices ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846917/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F4889188d-e280-d783-3a5c-9a56ac1f7c28.mp3"
+     ],
+     "72": [
+      "72 Sahih Bukhari The Book Of Slaughterin",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846783/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F93747f52-47e3-003a-f719-692be28aa9a0.mp3"
+     ],
+     "71": [
+      "71 Sahih Bukhari The Book Of Sacrifice o",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846709/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F9a84dc3b-340e-5bc1-49b6-636a8c59370c.mp3"
+     ],
+     "70": [
+      "70 Sahih Bukhari The Book Of Foods, Meal",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F69c34e40-931c-dfe7-54e7-275969f5a92a.mp3"
+     ],
+     "69": [
+      "69 Sahih Bukhari The Book Of Provision, ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F1138b6cc-de6f-f5bf-3a32-cb2dbc9cdb11.mp3"
+     ],
+     "68": [
+      "68 Sahih Bukhari The Book Of Divorce Had",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F45cffefb-f9fd-d5fa-ec22-3f8b3c404ca1.mp3"
+     ],
+     "67": [
+      "67 Sahih Bukhari The Book Of The Wedlock",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F088de3c8-bebf-86be-7b30-32f5dab6de90.mp3"
+     ],
+     "66": [
+      "66 Sahih Bukhari The Book Of The Virtues",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48846041/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F16ad1866-1979-8b2d-dd7f-7a77442b3e5e.mp3"
+     ],
+     "65": [
+      "65 Sahih Bukhari The Book Of Commentary ",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48845225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Faa5b7f42-1401-d129-f559-e53ef4a7a913.mp3"
+     ],
+     "64": [
+      "64 Sahih Bukhari The Book Of Holy Battle",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48845027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fc3011196-d48c-a474-75fa-675020b41bb2.mp3"
+     ],
+     "63": [
+      "63 Sahih Bukhari The Book Of Merits of t",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48844566/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F8a521c09-d991-1d7e-03ea-4eb4669dcb52.mp3"
+     ],
+     "62": [
+      "62 Sahih Bukhari The Book Of The Virtues",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48843066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F6c252256-8e0b-6347-ba34-6859b7e860a5.mp3"
+     ],
+     "61": [
+      "61 Sahih Bukhari The Book Of Virtues and",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48842581/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F5d9a0ae1-87e7-559e-75e7-08a7a7296df5.mp3"
+     ],
+     "60": [
+      "60 Sahih Bukhari The Book Of The stories",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48842395/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F33018300-920a-90c0-279f-059fcc56a987.mp3"
+     ],
+     "59": [
+      "59 Sahih Al Bukhari The Book of The Begi",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48842288/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fff5c2208-97d5-c439-ee7c-94d6ac3698ca.mp3"
+     ],
+     "58": [
+      "58 Sahih Bukhari The Book of Al-Jizya an",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48842220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F0fae52a5-11fb-c8e7-af3c-eab5c7510ded.mp3"
+     ],
+     "57": [
+      "57 Sahih Al Bukhari The Book Of One-fift",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48842140/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2Fdd3af744-93cf-e3fc-2b98-bbe51d9b356d.mp3"
+     ],
+     "56": [
+      "56 Sahih Al Bukhari The Book Of Fighting",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48841957/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F53a90734-1fed-587f-8fe2-ce5af852249a.mp3"
+     ],
+     "55": [
+      "55 Sahih Al Bukhari The Book Of Wills an",
+      "https://anchor.fm/s/887c8ffc/podcast/play/48841813/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-10%2F488522df-ac6f-1036-7dc4-a8b0fe4c9b7b.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Jami At Tirmidhi English Hadith",
+    "author": "QNS Academy",
+    "feed": "https://anchor.fm/s/ad3d1f64/podcast/rss",
+    "n_eps": 49,
+    "surahs": {
+     "1": [
+      "1 Jami At Tirmidhi The Book on Purificat",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55639830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F97249e23-10d5-9a5c-26bd-fc6faeba6dfa.mp3"
+     ],
+     "2": [
+      "2 Jami At Tirmidhi The Book on Salat (Pr",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55639522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F9daea612-c531-f540-e1c6-0f8769b217ce.mp3"
+     ],
+     "3": [
+      "3 Jami At Tirmidhi The Book on Al-Witr h",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55639482/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F71343deb-dce6-023e-abad-83b731013ac9.mp3"
+     ],
+     "4": [
+      "4 Jami At Tirmidhi The Book on al-jumuah",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55639344/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F00882e2b-fb7b-bd2f-f9ba-0a1468444f8f.mp3"
+     ],
+     "5": [
+      "5 Jami At Tirmidhi The Book on Zakat had",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638999/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Ff0d04638-d7b3-5447-f7f5-874bfc7ff6bf.mp3"
+     ],
+     "6": [
+      "6 Jami At Tirmidhi The Book on Fasting h",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638885/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F4e1445c8-a098-dffa-9e27-1a646e91c9ad.mp3"
+     ],
+     "7": [
+      "7 Jami At Tirmidhi The Book on Hajj (pil",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638811/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Ff94ebc80-d803-d2cd-8086-d2f1ed40f678.mp3"
+     ],
+     "8": [
+      "8 Jami At Tirmidhi The Book on Jana''iz ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638677/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Faa58d9b7-afdf-a331-5c3d-c67edf991c60.mp3"
+     ],
+     "9": [
+      "9 Jami At Tirmidhi The Book on Marriage ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638640/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F08f3d7fc-f994-4437-4585-82adcc77620b.mp3"
+     ],
+     "10": [
+      "10 Jami At Tirmidhi The Book on Suckling",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638594/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fc4caff77-346d-a65b-5149-8ecb8fa052bd.mp3"
+     ],
+     "11": [
+      "11 Jami At Tirmidhi The Book on Divorce ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F907aa147-04b5-85de-2d00-568742c66179.mp3"
+     ],
+     "12": [
+      "12 Jami At Tirmidhi The Book on Business",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Ff3b1fcf7-0b30-cb90-a196-80695d4a70ec.mp3"
+     ],
+     "13": [
+      "13 Jami At Tirmidhi The Book On Judgemen",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638392/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F0d262f87-8032-6dcc-4475-c7a02328515a.mp3"
+     ],
+     "14": [
+      "14 Jami At Tirmidhi The Book on Blood Mo",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F1d2806b8-6f02-4c60-347f-7151214d78c6.mp3"
+     ],
+     "15": [
+      "15 Jami At Tirmidhi The Book on Legal Pu",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F7a49f6f2-5640-71f3-bd25-81a844fb2901.mp3"
+     ],
+     "16": [
+      "16 Jami At Tirmidhi The Book on Hunting ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55638297/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F58d24e0b-b49a-57e6-8c8a-3ace80909d37.mp3"
+     ],
+     "17": [
+      "17 Jami At Tirmidhi The Book on Sacrific",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637750/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fa561e198-6491-4c24-1fc8-d64798654749.mp3"
+     ],
+     "18": [
+      "18 Jami At Tirmidhi The Book on Vows and",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637731/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F21e5c407-3984-19b3-dfcc-4b775506a7e5.mp3"
+     ],
+     "19": [
+      "19 Jami At Tirmidhi The Book on Military",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637644/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F6ebba24c-bdf1-c891-f4cd-069b5e5a3343.mp3"
+     ],
+     "20": [
+      "20 Jami At Tirmidhi The Book on Virtues ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637611/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fd99201df-e602-25ff-f0d9-cd0bb4cba0a5.mp3"
+     ],
+     "21": [
+      "21 Jami At Tirmidhi The Book on Jihad (s",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fe7c57fb2-00ed-ab27-4b5e-303f3241ba2b.mp3"
+     ],
+     "22": [
+      "22 Jami At Tirmidhi The Book on Clothing",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637326/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fc37f8903-f4aa-c5db-e981-a1ddaf52b6d0.mp3"
+     ],
+     "23": [
+      "23 Jami At Tirmidhi The Book on Food had",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637182/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fd67ab071-736c-95b6-d0d4-e3b089c0d890.mp3"
+     ],
+     "24": [
+      "24 Jami At Tirmidhi The Book on Drinks h",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637143/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F3ff35a65-6e2e-a09e-3900-558e32b80d37.mp3"
+     ],
+     "25": [
+      "25 Jami At Tirmidhi The Book on Righteou",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fa5e6842b-e91f-bd2e-405a-d3d4359fe7d6.mp3"
+     ],
+     "26": [
+      "26 Jami At Tirmidhi The Book on Medicine",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55637024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fc64251ee-47c8-c454-cbf7-dccba0e0c0d5.mp3"
+     ],
+     "27": [
+      "27 Jami At Tirmidhi The Book on Inherita",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636976/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F4c4ba0d7-e496-1250-5f39-1b2427dceb05.mp3"
+     ],
+     "28": [
+      "28 Jami At Tirmidhi The Book on Wasaya (",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636961/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F9275ad3e-c259-576b-177d-68009764be02.mp3"
+     ],
+     "29": [
+      "29 Jami At Tirmidhi The Book on Wala' An",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636941/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F2c641b76-ad57-7250-3472-81151cc55ecf.mp3"
+     ],
+     "30": [
+      "30 Jami At Tirmidhi The Book on Al-Qadar",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636918/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Ff0754d91-8953-29e2-58e5-f6b062dd770e.mp3"
+     ],
+     "31": [
+      "31 Jami At Tirmidhi The Book on Al-Fitan",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636839/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F3f2e883c-a0f5-02da-6ab7-108dad618b19.mp3"
+     ],
+     "32": [
+      "32 Jami At Tirmidhi The Book On Dreams h",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636820/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F67accc1a-c9d7-ee1b-ad41-c04ed8154a11.mp3"
+     ],
+     "33": [
+      "33 Jami At Tirmidhi The Book On Witnesse",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636806/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F5dc4a9db-302e-1272-554d-fc5e6ae01a52.mp3"
+     ],
+     "34": [
+      "34 Jami At Tirmidhi The Book On Zuhd (no",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636747/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F8738752a-947f-4516-a655-bd4522366483.mp3"
+     ],
+     "35": [
+      "35 Jami At Tirmidhi The Book on descript",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Faba474ff-3da6-5454-c23c-82778e5a8693.mp3"
+     ],
+     "36": [
+      "36 Jami At Tirmidhi The Book on the desc",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F72fabc2d-6c1f-fbe4-c473-a6a4d776b2e5.mp3"
+     ],
+     "37": [
+      "37 Jami At Tirmidhi The Book on the Desc",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F20d51045-e5fe-bb1b-bd10-d4dad1c50300.mp3"
+     ],
+     "38": [
+      "38 Jami At Tirmidhi The Book on Faith ha",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636540/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F1495b561-fe3d-db43-30aa-8c19c95bfc16.mp3"
+     ],
+     "39": [
+      "39 Jami At Tirmidhi The Book on Knowledg",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636495/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fa9c0324b-3dd5-6089-4e0d-436074618640.mp3"
+     ],
+     "40": [
+      "40 Jami At Tirmidhi The Book on Seeking ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F4de08083-c0d1-57a8-b040-24976fa96d46.mp3"
+     ],
+     "41": [
+      "41 Jami At Tirmidhi The Book on Manners ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fdd1ab415-2ba2-51ac-84ab-e4e3ff6a2acb.mp3"
+     ],
+     "42": [
+      "42 Jami At Tirmidhi The Book on The Virt",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636288/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F328114ba-ed57-fb46-ab9a-da6292655e00.mp3"
+     ],
+     "43": [
+      "43 Jami At Tirmidhi The Book on Recitati",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55636266/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Fdb406c42-0e5f-a4f2-1205-df5b15fcb899.mp3"
+     ],
+     "44": [
+      "44 Jami At Tirmidhi The Book of Tafseer ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55635653/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2Ffe4a54a1-9fa9-fcc2-0023-f40e30450d47.mp3"
+     ],
+     "45": [
+      "45 Jami At Tirmidhi The Book on Supplica",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55635474/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F397cc36b-643b-1cf8-2f8b-ac7fa73c822b.mp3"
+     ],
+     "46": [
+      "46 Jami At Tirmidhi The Book on Virtues ",
+      "https://anchor.fm/s/ad3d1f64/podcast/play/55635336/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-2%2F6d2a0f6d-e56c-f38e-12ae-b15d1d5b6bc0.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Love Your Life",
+    "author": "Mayya Al Said",
+    "feed": "https://feeds.transistor.fm/love-your-life",
+    "n_eps": 76,
+    "surahs": {}
+   }
+  ],
+  "Egzon Ibrahimi": [
+   {
+    "title": "Egzon Ibrahimi",
+    "author": "Quran Central",
+    "feed": "https://rss.qurancentral.com/egzon-ibrahimi.rss",
+    "n_eps": 25,
+    "surahs": {
+     "2": [
+      "002 Al-Baqarah",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/002.mp3"
+     ],
+     "18": [
+      "018 Al-Kahf",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/018.mp3"
+     ],
+     "33": [
+      "033 Al-Ahzab",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/033.mp3"
+     ],
+     "36": [
+      "036 Ya-Seen",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/036.mp3"
+     ],
+     "50": [
+      "050 Qaaf",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/046.mp3"
+     ],
+     "51": [
+      "051 Adh-Dhariyat",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/051.mp3"
+     ],
+     "55": [
+      "055 Ar-Rahman",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/055.mp3"
+     ],
+     "56": [
+      "056 Al-Waqia",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/056.mp3"
+     ],
+     "61": [
+      "061 As-Saff",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/061.mp3"
+     ],
+     "62": [
+      "062 Al-Jumua",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/062.mp3"
+     ],
+     "66": [
+      "066 At-Tahrim",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/066.mp3"
+     ],
+     "67": [
+      "067 Al-Mulk",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/067.mp3"
+     ],
+     "75": [
+      "075 Al-Qiyama",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/075.mp3"
+     ],
+     "76": [
+      "076 Al-Insan",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/076.mp3"
+     ],
+     "78": [
+      "078 An-Naba",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/078.mp3"
+     ],
+     "87": [
+      "087 Al-Ala",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/087.mp3"
+     ],
+     "89": [
+      "089 Al-Fajr",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/089.mp3"
+     ],
+     "91": [
+      "091 Ash-Shams",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/091.mp3"
+     ],
+     "95": [
+      "095 At-Tin",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/095.mp3"
+     ],
+     "102": [
+      "102 At-Takathur",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/102.mp3"
+     ],
+     "104": [
+      "104 Al-Humaza",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/104.mp3"
+     ],
+     "106": [
+      "106 Quraish",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/106.mp3"
+     ],
+     "108": [
+      "108 Al-Kauther",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/108.mp3"
+     ],
+     "110": [
+      "110 An-Nasr",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/110.mp3"
+     ],
+     "112": [
+      "112 Al-Ikhlas",
+      "https://podcasts.qurancentral.com/egzon-ibrahimi/112.mp3"
+     ]
+    }
+   }
+  ],
+  "Mahmoud Shahat Anwar": [],
+  "Salim Bahanan": [
+   {
+    "title": "Quran Labs",
+    "author": "QL Media",
+    "feed": "https://anchor.fm/s/e6e296b8/podcast/rss",
+    "err": "HTTP Error 404: Not Found"
+   },
+   {
+    "title": "Islamic Knowledge Hub",
+    "author": "Musa Khattab",
+    "feed": "https://media.rss.com/quranrecitations/feed.xml",
+    "n_eps": 215,
+    "surahs": {
+     "12": [
+      "12 Islamic Remedies for Distress, Sadnes",
+      "https://content.rss.com/episodes/222567/3304274/quranrecitations/2026_11_09_04_54_43_0ed92f9e-b369-4695-8c67-c7c65dc93888.mp3"
+     ],
+     "5": [
+      "5 Signs Allah is Guiding You | Sheikh Be",
+      "https://content.rss.com/episodes/222567/3293231/quranrecitations/2026_11_04_12_43_45_ee7a36b7-6324-4705-ae61-856da34d580b.mp3"
+     ],
+     "3": [
+      "3 Levels of Gratitude in Islam | Allah's",
+      "https://content.rss.com/episodes/222567/2893696/quranrecitations/2026_06_07_07_09_22_fcc7af61-5af7-4a1b-a45c-073d6ebbdd89.mp3"
+     ],
+     "24": [
+      "24-Hour Ramadan Schedule | Maximising Bl",
+      "https://content.rss.com/episodes/222567/2568760/quranrecitations/2026_02_22_15_38_47_c474bd7d-206c-4241-844a-698ce4683136.mp3"
+     ],
+     "10": [
+      "10 Ways to Motivate Yourself | Islamic A",
+      "https://content.rss.com/episodes/222567/2224410/quranrecitations/2025_09_20_05_51_17_e98ed9d5-b8c7-42fe-bada-94b15848680e.mp3"
+     ],
+     "7": [
+      "7 Ways Sins Affect You | Ustadh Abdulrah",
+      "https://content.rss.com/episodes/222567/2224397/quranrecitations/2025_09_20_05_18_09_a2e5dc65-8bbb-449e-92f3-4af6d91bdde3.mp3"
+     ],
+     "11": [
+      "11 Mistakes That Turn Your Du'a Into Sin",
+      "https://content.rss.com/episodes/222567/1975765/quranrecitations/2025_04_06_23_34_17_0ee38edd-4a79-475f-b386-46b6de9b60c0.mp3"
+     ],
+     "21": [
+      "21 Years of Marriage: Brutally Honest Ad",
+      "https://content.rss.com/episodes/222567/1963108/quranrecitations/2025_03_29_09_23_05_1982283d-bf2d-4901-8265-85bc8c496f90.mp3"
+     ],
+     "25": [
+      "25 Years of Honest Islamic Wisdom For Me",
+      "https://content.rss.com/episodes/222567/1922025/quranrecitations/2025_03_02_09_14_56_2fba68e8-1cb3-4cc8-b0b0-31e9ff8304f0.mp3"
+     ],
+     "6": [
+      "6 Deeds That Can Save You On The Day Of ",
+      "https://content.rss.com/episodes/222567/1274766/quranrecitations/2023_12_22_04_15_58_b5e336df-174e-4cda-b372-1d72c063f10e.mp3"
+     ]
+    }
+   },
+   {
+    "title": "KAJIAN DAKWAH",
+    "author": "Kajian Dakwah",
+    "feed": "https://anchor.fm/s/2e03a2b8/podcast/rss",
+    "n_eps": 243,
+    "surahs": {
+     "10": [
+      "10 doa singkat sesudah sholat -Bilal Att",
+      "https://anchor.fm/s/2e03a2b8/podcast/play/35064702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2021-5-8%2F194661199-44100-2-bf25bb05694b.mp3"
+     ],
+     "4": [
+      "4 kunci agar hidup lebih tenang - ustadz",
+      "https://anchor.fm/s/2e03a2b8/podcast/play/18120324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-7-16%2F98858391-44100-2-43f40a05fa81b.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Islamic Murrotal",
+    "author": "Dady Setyawan",
+    "feed": "https://anchor.fm/s/5aaf41dc/podcast/rss",
+    "n_eps": 1,
+    "surahs": {}
+   },
+   {
+    "title": "Podcast Nanya Bentar",
+    "author": "Muhammad Yunansha",
+    "feed": "https://anchor.fm/s/28cbde14/podcast/rss",
+    "n_eps": 1,
+    "surahs": {}
+   },
+   {
+    "title": "Islamic Knowledge Hub",
+    "author": "Musa Khattab",
+    "feed": "https://media.rss.com/quranrecitations/feed.xml",
+    "n_eps": 215,
+    "surahs": {
+     "12": [
+      "12 Islamic Remedies for Distress, Sadnes",
+      "https://content.rss.com/episodes/222567/3304274/quranrecitations/2026_11_09_04_54_43_0ed92f9e-b369-4695-8c67-c7c65dc93888.mp3"
+     ],
+     "5": [
+      "5 Signs Allah is Guiding You | Sheikh Be",
+      "https://content.rss.com/episodes/222567/3293231/quranrecitations/2026_11_04_12_43_45_ee7a36b7-6324-4705-ae61-856da34d580b.mp3"
+     ],
+     "3": [
+      "3 Levels of Gratitude in Islam | Allah's",
+      "https://content.rss.com/episodes/222567/2893696/quranrecitations/2026_06_07_07_09_22_fcc7af61-5af7-4a1b-a45c-073d6ebbdd89.mp3"
+     ],
+     "24": [
+      "24-Hour Ramadan Schedule | Maximising Bl",
+      "https://content.rss.com/episodes/222567/2568760/quranrecitations/2026_02_22_15_38_47_c474bd7d-206c-4241-844a-698ce4683136.mp3"
+     ],
+     "10": [
+      "10 Ways to Motivate Yourself | Islamic A",
+      "https://content.rss.com/episodes/222567/2224410/quranrecitations/2025_09_20_05_51_17_e98ed9d5-b8c7-42fe-bada-94b15848680e.mp3"
+     ],
+     "7": [
+      "7 Ways Sins Affect You | Ustadh Abdulrah",
+      "https://content.rss.com/episodes/222567/2224397/quranrecitations/2025_09_20_05_18_09_a2e5dc65-8bbb-449e-92f3-4af6d91bdde3.mp3"
+     ],
+     "11": [
+      "11 Mistakes That Turn Your Du'a Into Sin",
+      "https://content.rss.com/episodes/222567/1975765/quranrecitations/2025_04_06_23_34_17_0ee38edd-4a79-475f-b386-46b6de9b60c0.mp3"
+     ],
+     "21": [
+      "21 Years of Marriage: Brutally Honest Ad",
+      "https://content.rss.com/episodes/222567/1963108/quranrecitations/2025_03_29_09_23_05_1982283d-bf2d-4901-8265-85bc8c496f90.mp3"
+     ],
+     "25": [
+      "25 Years of Honest Islamic Wisdom For Me",
+      "https://content.rss.com/episodes/222567/1922025/quranrecitations/2025_03_02_09_14_56_2fba68e8-1cb3-4cc8-b0b0-31e9ff8304f0.mp3"
+     ],
+     "6": [
+      "6 Deeds That Can Save You On The Day Of ",
+      "https://content.rss.com/episodes/222567/1274766/quranrecitations/2023_12_22_04_15_58_b5e336df-174e-4cda-b372-1d72c063f10e.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Sur le chemin ✨",
+    "author": "Mouns",
+    "feed": "https://anchor.fm/s/102ddbf14/podcast/rss",
+    "n_eps": 25,
+    "surahs": {}
+   },
+   {
+    "title": "The3Muslims",
+    "author": "The3Muslims",
+    "feed": "https://anchor.fm/s/4438f5b0/podcast/rss",
+    "err": "HTTP Error 404: Not Found"
+   }
+  ],
+  "Ahmed Khedr": [
+   {
+    "title": "Ahmed Khedr القارئ أحمد خضر",
+    "author": "Ahmed Khedr تلاوات القارئ أحمد خضر",
+    "feed": "https://anchor.fm/s/f05ee46c/podcast/rss",
+    "n_eps": 24,
+    "surahs": {
+     "1": [
+      "1. Al-Fatihah الفاتحة",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81065840/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-10%2F112583a1-2e71-7f7b-0d1d-d58aa0826f40.m4a"
+     ],
+     "30": [
+      "30 Ar-Rum الروم",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81305803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-15%2Fdd5c52f2-4ff9-ac9f-8524-f9f0979dc845.mp3"
+     ],
+     "43": [
+      "43 Az-zukhruf الزخرف",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81147025/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F1654b40d-3b76-40a5-b64e-20f0c40d22b9.mp3"
+     ],
+     "44": [
+      "44 Ad-Dukhan الدّخان",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81147001/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F7e7aa8a0-83c3-b40c-5748-8b876795a6f1.mp3"
+     ],
+     "46": [
+      "46 Al-Ahqaf الأحقاف",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146974/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F3ba8403c-a3ad-dba3-4d37-ed24916d053a.mp3"
+     ],
+     "47": [
+      "47 Muhammad محمد",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146952/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F12777721-55f9-74bf-d76c-e8f1209c60b8.mp3"
+     ],
+     "48": [
+      "48 AL-fat'h الفتح",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F40ee47c5-9acd-2c6f-702d-9115958d16d2.mp3"
+     ],
+     "55": [
+      "55 Ar-Rahaman الرحمن",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146861/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F372cfc83-6a3f-8036-9d11-4bfd9e229a28.mp3"
+     ],
+     "56": [
+      "56 Al-Waqi'ah الواقعة",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2Fd0e7335c-b684-1d05-84f3-0a31d8f08c0d.mp3"
+     ],
+     "61": [
+      "61 As-saff الصف",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146797/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2Ffa43c0da-e998-0a7b-1dbf-57a15e633021.mp3"
+     ],
+     "67": [
+      "67 Al-Mulk الملك",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146746/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F6898070d-0174-0aad-6e72-8a59aea71040.mp3"
+     ],
+     "70": [
+      "70 Al-Ma'arij المعارج",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146536/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F1e38c75c-b555-d165-8dbb-6bc3b5c940d1.mp3"
+     ],
+     "72": [
+      "72 AL-Jinn الجن",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F4df27b50-eab6-e3d3-f63d-b32089f95df3.mp3"
+     ],
+     "75": [
+      "75 Al-Qiyamah القيامة",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146365/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2Fc44ede31-3129-6a92-156e-08bed94d7c96.mp3"
+     ],
+     "78": [
+      "78 Al-Naba النبأ",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146329/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F2764d5f3-f366-f2e7-636d-18b44b487693.mp3"
+     ],
+     "79": [
+      "79 An-Nazi'at النازعات",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146298/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F11d53514-6aef-a78b-edd9-0aec6d6d632f.mp3"
+     ],
+     "81": [
+      "81 Al-Takwir التكوير",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146245/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2Fe6f54213-d2e0-3dfe-5b17-ed9c22436d3a.mp3"
+     ],
+     "83": [
+      "83 Al-Mutaffifin المطفّفين",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146210/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F091e1979-026b-223e-50f7-372ce4619731.mp3"
+     ],
+     "86": [
+      "86 At-Tariq الطارق",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146146/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F0e73c1ac-0122-9a8e-aad1-92b3db0da9f7.mp3"
+     ],
+     "88": [
+      "88 Al-Gashiyah الغاشية",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146107/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F7001b0dc-df11-e742-0ce4-c4d312ecfb55.mp3"
+     ],
+     "89": [
+      "89 Al-Fajr الفجر",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F543591be-946f-38fb-4cd8-098c53cd531b.mp3"
+     ],
+     "90": [
+      "90 Al-Balad البلد",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81146000/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F1e400978-8e53-0988-c98d-a2f8dc5e31ed.mp3"
+     ],
+     "91": [
+      "91 Ash-Shams الشمس",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81145804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2Fa92b2152-12a8-b27d-47cd-45d5dce23717.mp3"
+     ],
+     "97": [
+      "97 Al-Qadr القدر",
+      "https://anchor.fm/s/f05ee46c/podcast/play/81145745/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-11%2F796d0207-1158-a6cd-76e1-f45125c319b3.mp3"
+     ]
+    }
+   }
+  ],
+  "Noreen Mohamed Siddiq": [
+   {
+    "title": "The Day After TNB",
+    "author": "THE NEW BLXCK",
+    "feed": "https://anchor.fm/s/a80aaf34/podcast/rss",
+    "n_eps": 1016,
+    "surahs": {
+     "20": [
+      "20 Years of Faces and Phases, Black Iden",
+      "https://traffic.megaphone.fm/APO6663417361.mp3"
+     ],
+     "24": [
+      "24 HOURS OF UK MADNESS: ARRESTS, ON-AIR ",
+      "https://traffic.megaphone.fm/APO6834383580.mp3"
+     ],
+     "4": [
+      "4 Cocktails Before Starters | The Day Af",
+      "https://traffic.megaphone.fm/APO4946263068.mp3"
+     ],
+     "6": [
+      "6 Men In 6 Days | The Day After Ep. 278",
+      "https://traffic.megaphone.fm/APO1781840714.mp3"
+     ]
+    }
+   }
+  ],
+  "Haitham Al Dukhain": [],
+  "Muhammad Al Kurdi": [
+   {
+    "title": "Quran",
+    "author": "Quran",
+    "feed": "https://feeds.megaphone.fm/RSAEE4833253240",
+    "n_eps": 626,
+    "surahs": {
+     "28": [
+      "28 Ramadan 1443 - Yasser Al Dossari",
+      "https://traffic.megaphone.fm/RSAEE1840687301.mp3?updated=1778246468"
+     ],
+     "16": [
+      "16 Shawwal 1447 Fajr Salah - Yasser Al D",
+      "https://traffic.megaphone.fm/RSAEE6656665585.mp3?updated=1778246489"
+     ],
+     "30": [
+      "30 Ramadan 1447 Makkah Fajr Salah - Yass",
+      "https://traffic.megaphone.fm/RSAEE6414616612.mp3?updated=1777043213"
+     ],
+     "24": [
+      "24 Shawwal 1446 Fajr Salah - Yasser Al D",
+      "https://traffic.megaphone.fm/RSAEE1800790542.mp3?updated=1775136330"
+     ],
+     "21": [
+      "21 Rabi Al-Thani 1447 Maghrib Salah - Ya",
+      "https://traffic.megaphone.fm/RSAEE7914933515.mp3?updated=1775136330"
+     ],
+     "11": [
+      "11 Safar 1447 Fajr Salah - Yasser Al Dos",
+      "https://traffic.megaphone.fm/RSAEE2685649339.mp3?updated=1774627528"
+     ],
+     "5": [
+      "05 Shaban 1447 Maghrib Salah - Yasser Al",
+      "https://traffic.megaphone.fm/RSAEE6201280390.mp3?updated=1774627529"
+     ],
+     "19": [
+      "19 Ramadan 1447 Makkah Salah - Waleed Al",
+      "https://traffic.megaphone.fm/RSAEE2764256705.mp3?updated=1774473941"
+     ],
+     "3": [
+      "3 Ramadan 1447 Salah - Maher Al Muaiqly",
+      "https://traffic.megaphone.fm/RSAEE1603081529.mp3?updated=1774474507"
+     ],
+     "27": [
+      "27 Mouharram 1440 Salah - Abdullah Al-Ju",
+      "https://traffic.megaphone.fm/RSAEE3337717139.mp3?updated=1774473636"
+     ],
+     "9": [
+      "9 Ramadan 1445 - Maher Al Muaeqly",
+      "https://traffic.megaphone.fm/RSAEE4698864014.mp3?updated=1774474328"
+     ],
+     "17": [
+      "17/12/1446 Salah - Yasser Al Dossari",
+      "https://traffic.megaphone.fm/RSAEE7360979059.mp3?updated=1774474319"
+     ]
+    }
+   },
+   {
+    "title": "Quran",
+    "author": "Quran",
+    "feed": "https://rss.libsyn.com/shows/599110/destinations/5212280.xml",
+    "n_eps": 449,
+    "surahs": {
+     "9": [
+      "9 Ramadan 1445 - Maher Al-Muaiqly",
+      "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/ab32b173-8504-4b12-8ff1-73af29713099/9_1445_youtube.mp3?dest-id=5212280"
+     ],
+     "17": [
+      "17/12/1446 Salah - Yasser Al Dossari",
+      "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/ab32b173-8504-4b12-8ff1-73af29713099/7677368_2025_08_25_200708_128.mp3?dest-id=5212280"
+     ]
+    }
+   },
+   {
+    "title": "Učenje Kur'ana",
+    "author": "Kur'ana",
+    "feed": "https://pinecast.com/feed/ucenjekurana",
+    "n_eps": 64,
+    "surahs": {}
+   },
+   {
+    "title": "Dr Jamal Badawi Islamic Teachings",
+    "author": "Jamal Badawi",
+    "feed": "https://www.spreaker.com/show/5851362/episodes/feed",
+    "n_eps": 350,
+    "surahs": {}
+   },
+   {
+    "title": "Seminars with a Spiritual Master",
+    "author": "Sheikh Babikir",
+    "feed": "https://feed.podbean.com/akefq/feed.xml",
+    "n_eps": 100,
+    "surahs": {
+     "5": [
+      "5. Self and Spirituality: Lesson 5",
+      "https://mcdn.podbean.com/mf/web/2lesmprkjq49n8ee/babikir_self_and_spirituality_self_and_spirituality_005_4kkux5.mp3"
+     ],
+     "4": [
+      "4. Self and Spirituality: Lesson 4",
+      "https://mcdn.podbean.com/mf/web/3a5w7mzhyfm0u3qo/babikir_self_and_spirituality_self_and_spirituality_004.mp3"
+     ],
+     "3": [
+      "3. Self and Spirituality: Lesson 3",
+      "https://mcdn.podbean.com/mf/web/46zl1eyz1rq64h8m/babikir_self_and_spirituality_self_and_spirituality_003.mp3"
+     ],
+     "2": [
+      "2. Self and Spirituality: Early sufis",
+      "https://mcdn.podbean.com/mf/web/3lmvxa6nl6btfikz/babikir_self_and_spirituality_self_and_spirituality_002.mp3"
+     ],
+     "1": [
+      "1. Self and Spirituality: What is Sufism",
+      "https://mcdn.podbean.com/mf/web/hcwbn5u2fvfghmxu/babikir_self_and_spirituality_self_and_spirituality_001.mp3"
+     ],
+     "22": [
+      "22. The Life of the Prophet: After the T",
+      "https://mcdn.podbean.com/mf/web/c7pt3qda6xk06z0m/babikir_2013_06_08_seerah.mp3"
+     ],
+     "21": [
+      "21. The Life of the Prophet: The Battle ",
+      "https://mcdn.podbean.com/mf/web/ud9t23n6ste2rjlg/babikir_2013_05_18_seerah.mp3"
+     ],
+     "20": [
+      "20. The Life of the Prophet: The Martyrs",
+      "https://mcdn.podbean.com/mf/web/tv3dy9vel8s1c3kd/babikir_2013_05_11_seerah.mp3"
+     ],
+     "19": [
+      "19. The Life of the Prophet: The Battle ",
+      "https://mcdn.podbean.com/mf/web/04ljb0jc8n2eb8e1/babikir_2013_04_27_seerah.mp3"
+     ],
+     "18": [
+      "18. The Life of the Prophet: The Battle ",
+      "https://mcdn.podbean.com/mf/web/zlfz3jy84nv43ja5/babikir_2013_04_20_seerah.mp3"
+     ],
+     "16": [
+      "16. The Life of the Prophet: Hypocrisy A",
+      "https://mcdn.podbean.com/mf/web/faul7n22u4o5624a/babikir_2013_03_09_seerah.mp3"
+     ],
+     "15": [
+      "15. The Life of the Prophet: Building th",
+      "https://mcdn.podbean.com/mf/web/j4qieimczwxc3g38/babikir_2013_02_23_seerah.mp3"
+     ],
+     "14": [
+      "14. The Life of the Prophet: The Tribes ",
+      "https://mcdn.podbean.com/mf/web/h8e77qn5av3wt15f/babikir_2013_02_16_seerah.mp3"
+     ],
+     "13": [
+      "13. The Life of the Prophet: The Prophet",
+      "https://mcdn.podbean.com/mf/web/h8mnz9cf7fzp02df/babikir_2013_02_09_seerah.mp3"
+     ],
+     "12": [
+      "12. The Life of the Prophet: The First O",
+      "https://mcdn.podbean.com/mf/web/s9epeyu11hy3r97f/babikir_2013_02_02_seerah.mp3"
+     ],
+     "11": [
+      "11. The Life of the Prophet: The Heavenl",
+      "https://mcdn.podbean.com/mf/web/5wowgmvcrrj3y8u2/babikir_2013_01_26_seerah.mp3"
+     ],
+     "10": [
+      "10. The Life of the Prophet: Tribulation",
+      "https://mcdn.podbean.com/mf/web/k5m57tu2vwgcfkgs/babikir_2013_01_05_seerah.mp3"
+     ],
+     "9": [
+      "9. The Life of the Prophet: The Migratio",
+      "https://mcdn.podbean.com/mf/web/c6o4gs4zontga1vz/babikir_2012_12_29_seerah.mp3"
+     ],
+     "8": [
+      "8. The Life of the Prophet: The Quraysh ",
+      "https://mcdn.podbean.com/mf/web/1d8x08rgmq66k0mj/babikir_2012_12_22_seerah.mp3"
+     ],
+     "7": [
+      "7. The Life of the Prophet: The First Be",
+      "https://mcdn.podbean.com/mf/web/avgty7myj6lesav2/babikir_2012_12_15_seerah.mp3"
+     ],
+     "6": [
+      "6. The Life of the Prophet: The Beginnin",
+      "https://mcdn.podbean.com/mf/web/xyvrvof8j5p0ajt4/babikir_2012_12_08_seerah.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Mufti Menk",
+    "author": "Muslim Central",
+    "feed": "https://rss.muslimcentral.com/mufti-menk.rss",
+    "n_eps": 3155,
+    "surahs": {
+     "20": [
+      "20 Brothers - 1 Advice #Unplugged in a V",
+      "https://podcasts.muslimcentral.com/mufti-menk/mufti-menk-muslimcentral.com-20-brothers-1-advice-unplugged-in-a-villa-2024-07-20.mp3"
+     ],
+     "100": [
+      "100,000 prayers in one prayer",
+      "https://podcasts.muslimcentral.com/mufti-menk/mufti-menk-muslimcentral.com-100-000-prayers-in-one-prayer-2024-05-27.mp3"
+     ],
+     "3": [
+      "3 times when Deeds are not written",
+      "https://podcasts.muslimcentral.com/mufti-menk/mufti-menk-muslimcentral-com-3-times-when-deeds-are-not-written---2021-5-20.mp3"
+     ],
+     "11": [
+      "11 Simple Deeds Everyone can do in the 1",
+      "https://podcasts.muslimcentral.com/mufti-menk/mufti-menk-muslimcentral-com-11-simple-deeds-everyone-can-do-in-the-10-best-days-of-the-year---2021-7-15.mp3"
+     ],
+     "99": [
+      "99 Names of Allah - Ramadan Countdown wi",
+      "https://podcasts.muslimcentral.com/mufti-menk/mufti-menk-muslimcentral-com-99-names-of-allah--ramadan-countdown-with--67-days-to-go-2021-2-3.mp3"
+     ],
+     "4": [
+      "4 Ways You Were Created",
+      "https://podcasts.muslimcentral.com/mufti-menk/mufti-menk-muslimcentral-com-4-ways-you-were-created---2020-12-11.mp3"
+     ]
+    }
+   },
+   {
+    "title": "ZamZamAcademy",
+    "author": "ZamZamAcademy",
+    "feed": "https://feeds.soundcloud.com/users/soundcloud:users:291184022/sounds.rss",
+    "n_eps": 500,
+    "surahs": {
+     "50": [
+      "50 Lessons from Sura Yusuf",
+      "https://feeds.soundcloud.com/stream/1799453263-zamzamacademy-50-lessons-from-sura-yusuf.mp3"
+     ],
+     "25": [
+      "25 Year Brain Drain Finished With Our Sa",
+      "https://feeds.soundcloud.com/stream/1544280544-zamzamacademy-25-year-brain-drain-finished-with-our-salafi-brothers.mp3"
+     ]
+    }
+   }
+  ],
+  "Sherif Mostafa": [
+   {
+    "title": "Sherif Mostafa",
+    "author": "Quran Central",
+    "feed": "https://rss.qurancentral.com/sherif-mostafa.rss",
+    "n_eps": 16,
+    "surahs": {
+     "19": [
+      "019 Maryam",
+      "https://podcasts.qurancentral.com/sherif-mostafa/019.mp3"
+     ],
+     "32": [
+      "032 As-Sajda",
+      "https://podcasts.qurancentral.com/sherif-mostafa/032.mp3"
+     ],
+     "53": [
+      "053 An-Najm",
+      "https://podcasts.qurancentral.com/sherif-mostafa/053.mp3"
+     ],
+     "55": [
+      "055 Ar-Rahman",
+      "https://podcasts.qurancentral.com/sherif-mostafa/055.mp3"
+     ],
+     "56": [
+      "056 Al-Waqia",
+      "https://podcasts.qurancentral.com/sherif-mostafa/056.mp3"
+     ],
+     "57": [
+      "057 Al-Hadid",
+      "https://podcasts.qurancentral.com/sherif-mostafa/057.mp3"
+     ],
+     "62": [
+      "062 Al-Jumua",
+      "https://podcasts.qurancentral.com/sherif-mostafa/062.mp3"
+     ],
+     "63": [
+      "063 Al-Munafiqoon",
+      "https://podcasts.qurancentral.com/sherif-mostafa/063.mp3"
+     ],
+     "64": [
+      "064 At-Taghabun",
+      "https://podcasts.qurancentral.com/sherif-mostafa/064.mp3"
+     ],
+     "65": [
+      "065 At-Talaq",
+      "https://podcasts.qurancentral.com/sherif-mostafa/065.mp3"
+     ],
+     "67": [
+      "067 Al-Mulk",
+      "https://podcasts.qurancentral.com/sherif-mostafa/067.mp3"
+     ],
+     "71": [
+      "071 Nooh",
+      "https://podcasts.qurancentral.com/sherif-mostafa/071.mp3"
+     ],
+     "75": [
+      "075 Al-Qiyama",
+      "https://podcasts.qurancentral.com/sherif-mostafa/075.mp3"
+     ],
+     "76": [
+      "076 Al-Insan",
+      "https://podcasts.qurancentral.com/sherif-mostafa/076.mp3"
+     ],
+     "77": [
+      "077 Al-Mursalat",
+      "https://podcasts.qurancentral.com/sherif-mostafa/077.mp3"
+     ],
+     "89": [
+      "089 Al-Fajr",
+      "https://podcasts.qurancentral.com/sherif-mostafa/089.mp3"
+     ]
+    }
+   }
+  ],
+  "Bader Al Turki": [
+   {
+    "title": "Fuori Da Qui",
+    "author": "Simone Pieranni - Chora Media",
+    "feed": "https://feeds.megaphone.fm/BCS7597999447",
+    "n_eps": 167,
+    "surahs": {}
+   },
+   {
+    "title": "The Mo Show | Presented by BSF",
+    "author": "Mo Islam",
+    "feed": "https://media.podeo.co/rss/OTI1OA",
+    "n_eps": 208,
+    "surahs": {}
+   },
+   {
+    "title": "Journal Monde",
+    "author": "RFI",
+    "feed": "https://apis.rfi.fr/products/get_product/fov-rfi-fr-get-journaux-podcast-v2-monde?token_application=975d23b8-7a07-11e8-9f62-005056a90194",
+    "n_eps": 10,
+    "surahs": {}
+   },
+   {
+    "title": "Área de Combate",
+    "author": "ESPN Deportes, Carlos Contreras Legaspi",
+    "feed": "https://feeds.megaphone.fm/ESP6506306340",
+    "n_eps": 159,
+    "surahs": {}
+   },
+   {
+    "title": "Un Tiro en la Olla",
+    "author": "UTELO",
+    "feed": "https://anchor.fm/s/123a3920/podcast/rss",
+    "n_eps": 185,
+    "surahs": {}
+   },
+   {
+    "title": "The Brian Campbell Experience",
+    "author": "BC",
+    "feed": "https://anchor.fm/s/f9e24830/podcast/rss",
+    "n_eps": 149,
+    "surahs": {
+     "20": [
+      "20 QUESTIONS: Dan Rafael Shares A Wealth",
+      "https://anchor.fm/s/f9e24830/podcast/play/94021577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-5%2Fa376037d-edde-ad48-6922-f515032b9789.mp3"
+     ]
+    }
+   },
+   {
+    "title": "Hablemos MMA",
+    "author": "Danny Segura",
+    "feed": "https://feed.podbean.com/dannyseguratv/feed.xml",
+    "n_eps": 932,
+    "surahs": {}
+   },
+   {
+    "title": "El Vikingo on Fire",
+    "author": "Eduardo Martell",
+    "feed": "https://feeds.simplecast.com/F8_vlcfb",
+    "n_eps": 606,
+    "surahs": {}
+   }
+  ]
+ }
+}
