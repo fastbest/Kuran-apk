@@ -1,0 +1,11 @@
+name: tw
+on: {push: {branches: [tw]}}
+permissions: {contents: write}
+jobs:
+  d:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 disc.py
+      - run: git config user.name Claude; git config user.email noreply@anthropic.com; git add disc.json; git commit -qm "disc [skip ci]"; git push
