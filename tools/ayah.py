@@ -48,7 +48,7 @@ def proc(s):
     # FULL birden fazla adres olabilir (a|b|c): ana kayit inmezse yedek kayitlar denenir
     for base in FULL.split('|'):
       for k in range(3):
-        if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','900','--retry','2','-o',f,(base.replace('{s}','%03d'%s) if '{s}' in base else base+'%03d.mp3'%s)]).returncode==0 and os.path.getsize(f)>5000:used=base;break
+        if subprocess.run(['curl','-sfL','--connect-timeout','20','--max-time','900','--retry','2','-o',f,(json.load(open(base[5:]))[str(s)] if base.startswith('list:') else base.replace('{s}','%03d'%s) if '{s}' in base else base+'%03d.mp3'%s)]).returncode==0 and os.path.getsize(f)>5000:used=base;break
         time.sleep(10*(k+1))
       if used:break
     if not used:

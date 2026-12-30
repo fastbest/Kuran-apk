@@ -2,19 +2,7 @@
  {
   "id": "Omar_Hisham_Al_Arabi_ia",
   "name": "Omar Hisham Al-Arabi",
-  "servers": "https://archive.org/download/al-arabi/Surah%20{s}%20%20Omar%20Hisham%20Al%20Arabi.mp3",
-  "server": "https://archive.org/download/al-arabi/Surah%20{s}%20%20Omar%20Hisham%20Al%20Arabi.mp3"
- },
- {
-  "id": "Abdullah_Al_Humaid_ia",
-  "name": "Abdullah Muhammad Al-Humaid",
-  "servers": "https://archive.org/download/omaooooooooooooooooooil_002_201904/|https://archive.org/download/oiy1o433_gmoail_ooooooooooooooooo/",
-  "server": "https://archive.org/download/omaooooooooooooooooooil_002_201904/"
- },
- {
-  "id": "Shahat_Muhammad_Anwar_ia",
-  "name": "Al-Shahat Muhammad Anwar",
-  "servers": "https://archive.org/download/Shahat_Anwar_uP_bY_mUSLEm/{s}_uP_bY_mUSLEm.mp3",
-  "server": "https://archive.org/download/Shahat_Anwar_uP_bY_mUSLEm/{s}_uP_bY_mUSLEm.mp3"
+  "servers": "list:urls/Omar_Hisham_Al_Arabi_ia.json",
+  "server": "list:urls/Omar_Hisham_Al_Arabi_ia.json"
  }
 ]
